@@ -1,15 +1,4 @@
-﻿deviants_innslut_on_action = {
-	trigger = {
-		has_trait = lustful_inn_slut
-		age >= 18
-		is_incapable = no
-		is_imprisoned = no
-	}
-	effect = {
-		trigger_event = deviants_campslut.8999
-	}	
-}
-random_yearly_everyone_pulse = {
+﻿random_yearly_everyone_pulse = {
 	on_actions = {
 		bci_viet_ruler_on_action
 		bci_viet_health_on_action
@@ -21,7 +10,6 @@ random_yearly_everyone_pulse = {
 
 bci_viet_ruler_on_action = {
 	trigger = {
-		culture = culture:viet
 		is_ai = yes
 		is_ruler = yes
 	}
@@ -29,13 +17,19 @@ bci_viet_ruler_on_action = {
 		add_gold = medium_gold_value
 		add_prestige = medium_gold_value
 		add_piety = medium_gold_value
-		dynasty = { add_dynasty_prestige = medium_dynasty_prestige_gain }
+		if = {
+			limit = { exists = dynasty }
+			dynasty = { add_dynasty_prestige = medium_dynasty_prestige_gain }
+		}
 	}	
 }
 
 bci_viet_health_on_action = {
 	trigger = {
-		culture = culture:viet
+		OR = {
+			culture = culture:viet
+			has_character_modifier = bci_long_life
+		}
 		is_ai = yes
 		bci_has_bad_trait_trigger = yes
 	}
@@ -53,7 +47,7 @@ bci_viet_trait_on_action = {
 	}
 	effect = {
 		random_list = {
-			10 = 0
+			10 = {}
 			0 = {
 				modifier = { has_trait = education_learning  has_trait_rank = { trait = education_learning rank < 5 } add = 10 }
 				change_trait_rank = { trait = education_learning rank = 1 }
@@ -151,6 +145,30 @@ bci_viet_wife_on_action = {
 			gender_female_chance = 100
 			save_scope_as = bci_betrothal_target
 		}
-		marry = scope:bci_betrothal_target
+		if = {
+			limit = { can_marry_character_trigger = { CHARACTER = scope:bci_betrothal_target } }
+			marry = scope:bci_betrothal_target
+		}
+		else = { scope:bci_betrothal_target = { silent_disappearance_effect = yes } }
 	}	
+}
+
+on_game_start = {
+	on_actions = { bci_adamites_doctrines_on_action }
+}
+
+bci_adamites_doctrines_on_action = {
+	effect = {
+		faith:adamites ?= {
+			remove_doctrine = doctrine_concubines
+			add_doctrine = doctrine_polygamy
+			remove_doctrine = doctrine_clerical_marriage_disallowed
+			add_doctrine = doctrine_clerical_marriage_allowed
+			remove_doctrine = doctrine_clerical_function_alms_and_pacification
+			add_doctrine = doctrine_clerical_function_recruitment
+			remove_doctrine = doctrine_alcohol_highborn_only
+			remove_doctrine = special_doctrine_alcohol_forbidden
+			add_doctrine = doctrine_alcohol_permitted
+		}
+	}
 }

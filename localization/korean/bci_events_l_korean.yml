@@ -19,7 +19,7 @@
  bci_short_life: "단명"
  bci_short_life_desc: "$game_concept_life_expectancy$와 가임 기간 -100."
  bci_might: "위력"
- bci_might_desc: "$game_concept_health$ +3. $game_concept_diplomacy$, $game_concept_martial$, $game_concept_stewardship$, $game_concept_intrigue$, $game_concept_learning$, $game_concept_prowess$ +10. $sbs_generals$, 올림."
+ bci_might_desc: "$game_concept_health$ +3. $game_concept_diplomacy$, $game_concept_martial$, $game_concept_stewardship$, $game_concept_intrigue$, $game_concept_learning$, $game_concept_prowess$ +10. $dr_generals$, 올림."
  bci_frailty: "허약"
  bci_frailty_desc: "$bci_might$의 반대."
  bci_monthly_gold: "매월 $game_concept_gold$"

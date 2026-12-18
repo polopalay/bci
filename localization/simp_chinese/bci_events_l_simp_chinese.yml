@@ -19,7 +19,7 @@
  bci_short_life: "短寿"
  bci_short_life_desc: "$game_concept_life_expectancy$与可孕年数 -100。"
  bci_might: "力量"
- bci_might_desc: "$game_concept_health$ +3。$game_concept_diplomacy$、$game_concept_martial$、$game_concept_stewardship$、$game_concept_intrigue$、$game_concept_learning$、$game_concept_prowess$ +10。$sbs_generals$，向上取整。"
+ bci_might_desc: "$game_concept_health$ +3。$game_concept_diplomacy$、$game_concept_martial$、$game_concept_stewardship$、$game_concept_intrigue$、$game_concept_learning$、$game_concept_prowess$ +10。$dr_generals$，向上取整。"
  bci_frailty: "虚弱"
  bci_frailty_desc: "$bci_might$的相反效果。"
  bci_monthly_gold: "每月$game_concept_gold$"

@@ -12,12 +12,14 @@
 	}
 
 	on_send = {
-		scope:recipient = {
-			save_scope_as = currency_scope
-		}
 		scope:actor = {
 			save_scope_as = actor_scope
+		}
+		scope:recipient = {
+			save_scope_as = currency_scope
 			save_scope_as = root
+		}
+		scope:actor = {
 			trigger_event = bci_events.0001
 		}
 	}
@@ -72,26 +74,77 @@ bci_sex = {
 	auto_accept = yes
 	use_diplomatic_range = no
 	ignores_pending_interaction_block = yes
+	send_options_exclusive = no
 
 	is_shown = {
-		scope:actor = {
-			is_ai = no
-		}
+		scope:actor = { is_ai = no is_adult = yes }
+	}
+
+	send_option = {
+		flag = bci_sex_courtiers
+		localization = game_concept_courtiers
+		can_be_changed = { always = yes }
+	}
+	send_option = {
+		flag = bci_sex_vassals
+		localization = game_concept_vassals
+		can_be_changed = { always = yes }
+	}
+	send_option = {
+		flag = bci_sex_vassal_courtiers
+		localization = bci_sex_vassal_courtiers
+		can_be_changed = { always = yes }
+	}
+	send_option = {
+		flag = bci_sex_lowborn
+		localization = LOWBORN
+		can_be_changed = { always = yes }
 	}
 
 	on_send = {
-		if = {
-			limit = {
-				scope:actor = { is_adult = yes }
-				scope:recipient = { is_adult = yes }
-				NOT = { scope:actor = scope:recipient }
+		scope:recipient = {
+			if = {
+				limit = {
+					is_alive = yes
+					is_adult = yes
+					NOT = { this = scope:actor }
+					trigger_if = {
+						limit = { scope:bci_sex_lowborn = yes }
+						is_lowborn = yes
+					}
+				}
+				add_to_list = bci_sex_targets
 			}
-			save_scope_value_as = {
-				name = ignore_cheating_error_check
-				value = yes
+			if = {
+				limit = { scope:bci_sex_courtiers = yes }
+				every_courtier = {
+					limit = { bci_group_sex_partner_trigger = yes }
+					add_to_list = bci_sex_targets
+				}
 			}
+			if = {
+				limit = { scope:bci_sex_vassals = yes }
+				every_vassal_or_below = {
+					limit = { bci_group_sex_partner_trigger = yes }
+					add_to_list = bci_sex_targets
+				}
+			}
+			if = {
+				limit = { scope:bci_sex_vassal_courtiers = yes }
+				every_vassal_or_below = {
+					every_courtier = {
+						limit = { bci_group_sex_partner_trigger = yes }
+						add_to_list = bci_sex_targets
+					}
+				}
+			}
+		}
+		every_in_list = {
+			list = bci_sex_targets
+			save_scope_as = bci_sex_partner
+			save_scope_value_as = { name = ignore_cheating_error_check value = yes }
 			scope:actor = {
-				had_sex_with_effect = { CHARACTER = scope:recipient PREGNANCY_CHANCE = 100 }
+				had_sex_with_effect = { CHARACTER = scope:bci_sex_partner PREGNANCY_CHANCE = 100 }
 			}
 		}
 	}
@@ -181,6 +234,9 @@ bci_puppet = {
 			is_ai = no
 			can_have_external_ruler_puppet_trigger = yes
 		}
+		scope:recipient = {
+			is_ruler = yes
+		}
 	}
 
 	on_accept = {
@@ -233,6 +289,7 @@ bci_vassal_inter = {
 	is_shown = {
 		scope:recipient != scope:actor
 		scope:recipient = {
+			is_ruler = yes
 			highest_held_title_tier < scope:actor.highest_held_title_tier
 			NOT = { is_vassal_of = scope:actor }
 		}
@@ -371,6 +428,7 @@ bci_stop_nude = {
 
 bci_heal = {
 	icon = bci_heal
+	auto_accept = yes
 	use_diplomatic_range = no
 	ignores_pending_interaction_block = yes
 	send_options_exclusive = no
@@ -379,6 +437,7 @@ bci_heal = {
 		scope:actor = { is_ai = no }
 		scope:recipient = {
 			OR = {
+				is_ruler = yes
 				has_trait = drunkard
 				has_trait = hashishiyah
 				has_trait = rakish
@@ -397,11 +456,14 @@ bci_heal = {
 				has_trait = possessed_1
 				has_trait = possessed_genetic
 				has_trait = one_eyed
+				has_trait = clouded_eyes
+				has_trait = faltering_heart
+				has_trait = fragile_bones
+				has_trait = withering_mind
 				has_trait = scarred
 				has_trait = maimed
 				has_trait = one_legged
 				has_trait = disfigured
-				has_trait = eunuch
 				has_trait = eunuch_1
 				has_trait = blind
 				has_trait = sickly
@@ -434,6 +496,7 @@ bci_heal = {
 				has_trait = dwarf
 				has_trait = hunchbacked
 				has_trait = infertile
+				has_trait = impotent
 				has_trait = wheezing
 				has_trait = spindly
 				has_trait = bleeder
@@ -463,8 +526,8 @@ bci_heal = {
 				has_trait = kinslayer_3
 				has_trait = beardless_eunuch
 				has_character_modifier = rejected_from_marriage_bed_modifier
-				has_character_modifier = sbs_seal
-				has_character_modifier = sbs_debuff
+				has_character_modifier = dr_seal
+				has_character_modifier = dr_debuff
 				has_character_modifier = stanky_modifier
 				has_character_modifier = confused_modifier
 				has_character_modifier = stress_smelling_of_sweat
@@ -479,6 +542,8 @@ bci_heal = {
 
 	can_send = {
 		OR = {
+			scope:bci_heal_all = yes
+			scope:bci_heal_realm = yes
 			scope:drunkard = yes
 			scope:hashishiyah = yes
 			scope:rakish = yes
@@ -497,11 +562,14 @@ bci_heal = {
 			scope:possessed_1 = yes
 			scope:possessed_genetic = yes
 			scope:one_eyed = yes
+			scope:clouded_eyes = yes
+			scope:faltering_heart = yes
+			scope:fragile_bones = yes
+			scope:withering_mind = yes
 			scope:scarred = yes
 			scope:maimed = yes
 			scope:one_legged = yes
 			scope:disfigured = yes
-			scope:eunuch = yes
 			scope:eunuch_1 = yes
 			scope:blind = yes
 			scope:sickly = yes
@@ -534,6 +602,7 @@ bci_heal = {
 			scope:dwarf = yes
 			scope:hunchbacked = yes
 			scope:infertile = yes
+			scope:impotent = yes
 			scope:wheezing = yes
 			scope:spindly = yes
 			scope:bleeder = yes
@@ -563,8 +632,8 @@ bci_heal = {
 			scope:kinslayer_3 = yes
 			scope:beardless_eunuch = yes
 			scope:rejected_from_marriage_bed_modifier = yes
-			scope:sbs_seal = yes
-			scope:sbs_debuff = yes
+			scope:dr_seal = yes
+			scope:dr_debuff = yes
 			scope:stanky_modifier = yes
 			scope:confused_modifier = yes
 			scope:stress_smelling_of_sweat = yes
@@ -576,6 +645,16 @@ bci_heal = {
 		}
 	}
 
+	send_option = {
+		flag = bci_heal_all
+		localization = any_filter_option
+		can_be_changed = { always = yes }
+	}
+	send_option = {
+		flag = bci_heal_realm
+		localization = game_concept_realm
+		can_be_changed = { always = yes }
+	}
 	send_option = {
 		flag = drunkard
 		localization = trait_drunkard
@@ -757,6 +836,46 @@ bci_heal = {
 		can_be_changed = { scope:actor = { is_ai = no } }
 	}
 	send_option = {
+		flag = clouded_eyes
+		localization = trait_clouded_eyes
+		is_shown = {
+			scope:recipient = {
+				has_trait = clouded_eyes
+			}
+		}
+		can_be_changed = { scope:actor = { is_ai = no } }
+	}
+	send_option = {
+		flag = faltering_heart
+		localization = trait_faltering_heart
+		is_shown = {
+			scope:recipient = {
+				has_trait = faltering_heart
+			}
+		}
+		can_be_changed = { scope:actor = { is_ai = no } }
+	}
+	send_option = {
+		flag = fragile_bones
+		localization = trait_fragile_bones
+		is_shown = {
+			scope:recipient = {
+				has_trait = fragile_bones
+			}
+		}
+		can_be_changed = { scope:actor = { is_ai = no } }
+	}
+	send_option = {
+		flag = withering_mind
+		localization = trait_withering_mind
+		is_shown = {
+			scope:recipient = {
+				has_trait = withering_mind
+			}
+		}
+		can_be_changed = { scope:actor = { is_ai = no } }
+	}
+	send_option = {
 		flag = scarred
 		localization = trait_scarred
 		is_shown = {
@@ -792,16 +911,6 @@ bci_heal = {
 		is_shown = {
 			scope:recipient = {
 				has_trait = disfigured
-			}
-		}
-		can_be_changed = { scope:actor = { is_ai = no } }
-	}
-	send_option = {
-		flag = eunuch
-		localization = trait_eunuch
-		is_shown = {
-			scope:recipient = {
-				has_trait = eunuch
 			}
 		}
 		can_be_changed = { scope:actor = { is_ai = no } }
@@ -1127,6 +1236,16 @@ bci_heal = {
 		can_be_changed = { scope:actor = { is_ai = no } }
 	}
 	send_option = {
+		flag = impotent
+		localization = trait_impotent
+		is_shown = {
+			scope:recipient = {
+				has_trait = impotent
+			}
+		}
+		can_be_changed = { scope:actor = { is_ai = no } }
+	}
+	send_option = {
 		flag = wheezing
 		localization = trait_wheezing
 		is_shown = {
@@ -1417,21 +1536,21 @@ bci_heal = {
 		can_be_changed = { scope:actor = { is_ai = no } }
 	}
 	send_option = {
-		flag = sbs_seal
-		localization = sbs_seal
+		flag = dr_seal
+		localization = dr_seal
 		is_shown = {
 			scope:recipient = {
-				has_character_modifier = sbs_seal
+				has_character_modifier = dr_seal
 			}
 		}
 		can_be_changed = { scope:actor = { is_ai = no } }
 	}
 	send_option = {
-		flag = sbs_debuff
-		localization = sbs_debuff
+		flag = dr_debuff
+		localization = dr_debuff
 		is_shown = {
 			scope:recipient = {
-				has_character_modifier = sbs_debuff
+				has_character_modifier = dr_debuff
 			}
 		}
 		can_be_changed = { scope:actor = { is_ai = no } }
@@ -1517,8 +1636,33 @@ bci_heal = {
 		can_be_changed = { scope:actor = { is_ai = no } }
 	}
 
-	on_accept = {
-		scope:recipient = {
+	on_send = {
+		if = {
+			limit = { scope:bci_heal_realm = yes }
+			scope:recipient = {
+				bci_healing_effect = yes
+				every_courtier = {
+					limit = { bci_has_bad_trait_trigger = yes }
+					bci_healing_effect = yes
+				}
+				every_vassal_or_below = {
+					if = {
+						limit = { bci_has_bad_trait_trigger = yes }
+						bci_healing_effect = yes
+					}
+					every_courtier = {
+						limit = { bci_has_bad_trait_trigger = yes }
+						bci_healing_effect = yes
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = { scope:bci_heal_all = yes }
+			scope:recipient = { bci_healing_effect = yes }
+		}
+		else = {
+			scope:recipient = {
 		if = {
 			limit = { scope:drunkard = yes }
 			remove_trait = drunkard
@@ -1592,6 +1736,22 @@ bci_heal = {
 			remove_trait = one_eyed
 		}
 		if = {
+			limit = { scope:clouded_eyes = yes }
+			remove_trait = clouded_eyes
+		}
+		if = {
+			limit = { scope:faltering_heart = yes }
+			remove_trait = faltering_heart
+		}
+		if = {
+			limit = { scope:fragile_bones = yes }
+			remove_trait = fragile_bones
+		}
+		if = {
+			limit = { scope:withering_mind = yes }
+			remove_trait = withering_mind
+		}
+		if = {
 			limit = { scope:scarred = yes }
 			remove_trait = scarred
 		}
@@ -1606,10 +1766,6 @@ bci_heal = {
 		if = {
 			limit = { scope:disfigured = yes }
 			remove_trait = disfigured
-		}
-		if = {
-			limit = { scope:eunuch = yes }
-			remove_trait = eunuch
 		}
 		if = {
 			limit = { scope:eunuch_1 = yes }
@@ -1740,6 +1896,10 @@ bci_heal = {
 			remove_trait = infertile
 		}
 		if = {
+			limit = { scope:impotent = yes }
+			remove_trait = impotent
+		}
+		if = {
 			limit = { scope:wheezing = yes }
 			remove_trait = wheezing
 		}
@@ -1856,12 +2016,12 @@ bci_heal = {
 			remove_character_modifier = rejected_from_marriage_bed_modifier
 		}
 		if = {
-			limit = { scope:sbs_seal = yes }
-			remove_character_modifier = sbs_seal
+			limit = { scope:dr_seal = yes }
+			remove_character_modifier = dr_seal
 		}
 		if = {
-			limit = { scope:sbs_debuff = yes }
-			remove_character_modifier = sbs_debuff
+			limit = { scope:dr_debuff = yes }
+			remove_character_modifier = dr_debuff
 		}
 		if = {
 			limit = { scope:stanky_modifier = yes }
@@ -1894,6 +2054,7 @@ bci_heal = {
 		if = {
 			limit = { scope:intrigue_starved_and_deprived_modifier = yes }
 			remove_character_modifier = intrigue_starved_and_deprived_modifier
+		}
 		}
 		}
 	}

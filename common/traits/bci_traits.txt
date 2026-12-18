@@ -1,0 +1,60 @@
+﻿# Override of vanilla lustful (game/common/traits/00_traits.txt, 1.21.2). Only ai_greed and ai_zeal differ; re-sync after game patches.
+@pos_compat_high = 30
+@pos_compat_low = 5
+@neg_compat_high = -30
+@neg_compat_low = -5
+lustful = {
+	rite_modifier = {
+		parameter = tenet_carnal_exaltation_sensual_bonus
+		intrigue = 2
+		diplomacy = 2
+		fertility = 0.25
+	}
+	rite_modifier = {
+		parameter = tenet_carnal_exaltation_sensual_seduction
+		seduce_scheme_phase_duration_add = medium_scheme_phase_duration_bonus_value
+	}
+	category = personality
+	opposites = {
+		chaste
+	}
+	#Asexual characters may still have the lustful trait. This is intended to represent asexuals who, whilst not generally experiencing attraction to other people, might still have a high libido.
+	fertility = 0.25
+	intrigue = 2
+	seduce_scheme_phase_duration_add = minor_scheme_phase_duration_bonus_value
+
+	same_opinion = 10
+	opposite_opinion = -10
+	
+	ruler_designer_cost = 25
+
+	desc = {
+		first_valid = {
+			triggered_desc = {
+				trigger = {
+					NOT = { exists = this }
+				}
+				desc = trait_lustful_desc
+			}
+			desc = trait_lustful_character_desc
+		}
+	}
+	
+	ai_honor = very_low_negative_ai_value
+	ai_greed = dominant_positive_ai_value
+	ai_energy = very_low_positive_ai_value
+	ai_zeal = dominant_negative_ai_value
+	ai_sociability = medium_positive_ai_value
+	ai_amenity_target_baseline = 0.15
+	ai_amenity_spending = 0.1
+
+	compatibility = {
+		lustful = @pos_compat_high
+		gregarious = @pos_compat_low
+		lifestyle_reveler = @pos_compat_low
+		seducer = @pos_compat_low
+		chaste = @neg_compat_high
+		celibate = @neg_compat_high
+		shy = @neg_compat_low
+	}
+}

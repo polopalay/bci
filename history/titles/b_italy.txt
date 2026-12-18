@@ -1,35 +1,36 @@
-b_canossa = {
+﻿# Mayor/baron assignments. Holdings are forced to city_holding in history/provinces/bci_provinces.txt.
+b_canossa = { # Matilda (castle)
 	1066.1.1 = {
 		holder = 7757
 	}
 }
 
-b_empoli = {
+b_impruneta = { # Bertha (vanilla city)
 	1064.1.1 = {
 		holder = 1183
-	}	
+	}
 }
 
-b_cento = {
+b_reggio_emilia = { # Martha (temple -> city)
 	1066.1.1 = {
 		holder = 41552
-	}	
+	}
 }
 
-b_montalcino = {
+b_chiusi = { # Wyszeslawa (vanilla city)
 	1063.1.1 = {
 		holder = 161257
 	}
 }
 
-b_reggio_emilia = {
-	1064.1.1 = {
-		holder = 765
+b_empoli = { # Mathilde (new city)
+	1066.2.1 = {
+		holder = 367
 	}
 }
 
-b_volterra = {
-	1066.2.1 = {
-		holder = 367
+b_brescello = { # Swietoslawa (new city)
+	1064.1.1 = {
+		holder = 765
 	}
 }

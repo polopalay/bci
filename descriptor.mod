@@ -4,5 +4,5 @@ tags={
 	"Events"
 }
 name="Basic cheat interaction"
-supported_version="1.20.*"
+supported_version="1.21.*"
 remote_file_id="3429856202"

@@ -1,0 +1,27 @@
+﻿# Preserve vanilla Adamite knowledge and add childbirth, fertility, and pleasure.
+adamites = {
+    867.1.1 = {
+        known = {
+            tenet_divine_marriage
+            tenet_legalism
+            tenet_apostolic_succession
+            tenet_simony
+            tenet_confession
+            tenet_sacred_childbirth
+            tenet_be_fruitful_and_multiply
+            tenet_hedonistic
+        }
+        rites = {
+            adamites = {
+                tenet_setup = {
+                    tenets = {
+                        tenet_carnal_exaltation
+                        tenet_polyamory
+                        tenet_natural_primitivism
+                    }
+                }
+                # Doctrines are set in bci_adamites_doctrines_on_action (history rite doctrines clash with the rite type).
+            }
+        }
+    }
+}

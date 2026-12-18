@@ -25,11 +25,14 @@ bci_has_wound_trait_trigger = {
 		has_trait = possessed_1
 		has_trait = possessed_genetic
 		has_trait = one_eyed
+		has_trait = clouded_eyes
+		has_trait = faltering_heart
+		has_trait = fragile_bones
+		has_trait = withering_mind
 		has_trait = scarred
 		has_trait = maimed
 		has_trait = one_legged
 		has_trait = disfigured
-		has_trait = eunuch
 		has_trait = eunuch_1
 		has_trait = beardless_eunuch
 		has_trait = blind
@@ -68,6 +71,7 @@ bci_has_body_trait_trigger = {
 		has_trait = dwarf
 		has_trait = hunchbacked
 		has_trait = infertile
+		has_trait = impotent
 		has_trait = wheezing
 		has_trait = spindly
 		has_trait = bleeder
@@ -109,8 +113,8 @@ bci_has_bad_trait_trigger = {
 		bci_has_wound_trait_trigger = yes
 		bci_has_body_trait_trigger = yes
 		bci_has_fame_trait_trigger = yes
-		has_character_modifier = sbs_seal
-		has_character_modifier = sbs_debuff
+		has_character_modifier = dr_seal
+		has_character_modifier = dr_debuff
 		has_character_modifier = stanky_modifier
 		has_character_modifier = confused_modifier
 		has_character_modifier = stress_smelling_of_sweat
@@ -123,7 +127,6 @@ bci_has_bad_trait_trigger = {
 }
 
 can_be_court_chaplain_trigger = {
-	save_temporary_scope_as = court_chaplain_check
 	can_be_councillor_basics_trigger = yes
 	$COURT_OWNER$ ?= {
 		NOT = { government_has_flag = government_is_nomadic }
@@ -135,17 +138,11 @@ can_be_court_chaplain_trigger = {
 			liege = { has_diarchy_active_parameter = diarchy_is_vizierate }
 		}
 	}
-	$COURT_OWNER$.faith = { has_allowed_gender_for_clergy = scope:court_chaplain_check }
+	save_temporary_scope_as = court_chaplain_check
+	$COURT_OWNER$.rite = { rite_has_allowed_gender_for_clergy = scope:court_chaplain_check }
 	faith = $COURT_OWNER$.faith
-	#trigger_if = {
-		#limit = {
-			#faith = { has_doctrine = doctrine_theocracy_temporal }
-		#}
-		#OR = {
-			#is_ruler = yes
-			#government_has_flag = government_is_theocracy
-		#}
-	#}
+	rite = { rite_has_allowed_gender_for_clergy = scope:court_chaplain_check }
+	# bci: vanilla theocracy_temporal and clergy-marriage restrictions intentionally removed
 	trigger_if = {
 		limit = {
 			exists = var:escaped_imprisonment_from
@@ -160,3 +157,18 @@ can_be_court_chaplain_trigger = {
 	}
 }
 
+
+# The explicitly selected recipient bypasses this group-partner filter.
+bci_group_sex_partner_trigger = {
+	is_alive = yes
+	is_adult = yes
+	NOT = { this = scope:actor }
+	NOT = { is_in_list = bci_sex_targets }
+	has_std_trigger = no
+	is_attracted_to_gender_of = scope:actor
+	scope:actor = { is_attracted_to_gender_of = prev }
+	trigger_if = {
+		limit = { scope:bci_sex_lowborn = yes }
+		is_lowborn = yes
+	}
+}

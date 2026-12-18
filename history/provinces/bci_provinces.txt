@@ -1,0 +1,88 @@
+﻿# bci: city holdings for the mayor characters (full entries, independent of vanilla holding changes).
+# 2534 Reggio Emilia: temple -> city (Martha)
+# 13301 Empoli: vanilla 1.21 sets holding = none at 1066 -> city (Mathilde)
+# 2533 Brescello: vanilla has no holding -> city (Swietoslawa)
+
+2534 = { # REGGIO_EMILIA
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+		}
+	}
+
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+
+	1178.1.1 = {
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 3
+				buildings = {
+					city_local_shrine_2
+				}
+			}
+			district = {
+				type = villages_district
+				level = 3
+			}
+		}
+	}
+}
+
+13301 = { # EMPOLI
+	holding = city_holding
+
+	867.1.1 = {
+		districts = {
+			district = {
+				type = villages_district
+			}
+		}
+	}
+
+	# vanilla sets holding = none at 1066.1.1; apply after it
+	1066.1.2 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+}
+
+2533 = { # BRESCELLO
+	holding = city_holding
+
+	1066.1.1 = {
+		holding = city_holding
+		districts = {
+			district = {
+				type = city_holding_district
+				level = 2
+			}
+			district = {
+				type = villages_district
+				level = 2
+			}
+		}
+	}
+}

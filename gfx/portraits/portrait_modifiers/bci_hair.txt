@@ -1,0 +1,32 @@
+﻿bci_character_hair = {
+	usage = game
+	selection_behavior = max
+	priority = 3
+
+	bci_hair_twist = {
+		dna_modifiers = {
+			accessory = {
+				mode = add
+				gene = hairstyles
+				template = all_hairstyles
+				accessory = female_hair_western_09
+				type = female
+			}
+		}
+		weight = {
+			base = 0
+			modifier = {
+				add = 1000
+				exists = this
+				OR = {
+					this = character:161257
+					this = character:1183
+					this = character:41552
+					this = character:7757
+					this = character:367
+					this = character:765
+				}
+			}
+		}
+	}
+}

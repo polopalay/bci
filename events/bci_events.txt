@@ -1,20 +1,20 @@
-namespace = bci_events
+﻿namespace = bci_events
 
 # 0001 init
 # 1000 cheat  2000 trait  3000 perk  4000 skill
 # 5000 nickname  6000 faith index  7000 culture
-# Faith index is 6000-6007, 8 choices a page. Sublists: 6170, 6180, 6230, 6280, 6290, 6310, 6591, 6600.
+# Faith actions are 6000. Faith index is 6010, then 6001-6007, at most 8 choices a page. Sublists: 6170, 6180, 6230, 6280, 6290, 6310, 6591, 6600.
 # 8000 secret  8100 relation  8200 sexual  9000 dna
 # Child of 1000 is 1100, child of 1100 is 1110, child of 1110 is 1111.
 # Further pages of the same list use the next free id in that slot.
-# Total options include Next, Main menu, and End: 10 by default, 11 for nickname, trait, faith, and culture. Hub bci_events.0001 is 12.
+# Total options include Next, Main menu, and End: at most 10 by default, 11 for nickname, trait, faith, culture, and the main hub.
 # bci_events.0001 is the full main menu and is not split.
 # Trait index 2000 is one page. Winter soldier is on the commander list.
 # Court traits are on the other list.
 # Perk is 3000 (+1 point) and 3001 (-1 point) per lifestyle. No perk-tree page.
 # Secret is one page at 8000.
 # Heal is send_options on bci_heal, not an event list.
-# Culture is one list at 7000. Pages use the ones digit, then the next hundred.
+# Culture actions are 7000. Culture list starts at 7010, then 7001-7009. Pages use the ones digit, then the next hundred.
 # Nicknames are one list at 5000. Pages use the ones digit, then the next hundred.
 # Christianity is one list: 6180, 6181, 6182, 6700. Buddhism is 6170-6171. Islam is 6290-6292.
 
@@ -69,13 +69,6 @@ bci_events.0001 = {
 	option = {
 		name = bci_menu_sexual
 		trigger_event = bci_events.8200
-	}
-	option = {
-		name = bci_menu_dna
-		trigger = {
-			scope:currency_scope = { bci_protected_dna_trigger = no }
-		}
-		trigger_event = bci_events.9000
 	}
 	option = {
 		name = bci_events.end
@@ -194,6 +187,20 @@ bci_events.1001 = {
 		trigger_event = bci_events.1001
 	}
 	option = {
+		name = add_glory_debug_low_tt
+		scope:currency_scope = {
+			if = {
+				limit = { has_dlc_feature = accolades }
+				if = {
+					limit = { is_acclaimed = yes }
+					accolade = { add_glory = monumental_glory_gain }
+				}
+				every_active_accolade = { add_glory = monumental_glory_gain }
+			}
+		}
+		trigger_event = bci_events.1001
+	}
+	option = {
 		name = bci_menu_next
 		trigger_event = bci_events.1002
 	}
@@ -216,42 +223,6 @@ bci_events.1002 = {
 		animation = personality_greedy
 	}
 	option = {
-		name = add_glory_debug_low_tt
-		scope:currency_scope = {
-			if = {
-				limit = { has_dlc_feature = accolades }
-				if = {
-					limit = { is_acclaimed = yes }
-					accolade = { add_glory = monumental_glory_gain }
-				}
-				every_active_accolade = { add_glory = monumental_glory_gain }
-			}
-		}
-		trigger_event = bci_events.1002
-	}
-	option = {
-		name = bci_menu_next
-		trigger_event = bci_events.1003
-	}
-	option = {
-		name = bci_menu_back
-		trigger_event = bci_events.0001
-	}
-	option = {
-		name = bci_events.end
-	}
-}
-
-bci_events.1003 = {
-	type = character_event
-	title = bci_menu_cheat_t
-	desc = bci_events.0001.desc
-	theme = default
-	left_portrait = {
-		character = scope:currency_scope
-		animation = personality_greedy
-	}
-	option = {
 		name = bci_long_life
 		scope:currency_scope = {
 			if = {
@@ -262,7 +233,7 @@ bci_events.1003 = {
 				add_character_modifier = bci_long_life
 			}
 		}
-		trigger_event = bci_events.1003
+		trigger_event = bci_events.1002
 	}
 	option = {
 		name = bci_short_life
@@ -275,7 +246,7 @@ bci_events.1003 = {
 				add_character_modifier = bci_short_life
 			}
 		}
-		trigger_event = bci_events.1003
+		trigger_event = bci_events.1002
 	}
 	option = {
 		name = bci_might
@@ -288,7 +259,7 @@ bci_events.1003 = {
 				add_character_modifier = bci_might
 			}
 		}
-		trigger_event = bci_events.1003
+		trigger_event = bci_events.1002
 	}
 	option = {
 		name = bci_frailty
@@ -301,7 +272,7 @@ bci_events.1003 = {
 				add_character_modifier = bci_frailty
 			}
 		}
-		trigger_event = bci_events.1003
+		trigger_event = bci_events.1002
 	}
 	option = {
 		name = bci_monthly_gold
@@ -314,7 +285,7 @@ bci_events.1003 = {
 				add_character_modifier = bci_monthly_gold
 			}
 		}
-		trigger_event = bci_events.1003
+		trigger_event = bci_events.1002
 	}
 	option = {
 		name = bci_monthly_piety
@@ -327,7 +298,7 @@ bci_events.1003 = {
 				add_character_modifier = bci_monthly_piety
 			}
 		}
-		trigger_event = bci_events.1003
+		trigger_event = bci_events.1002
 	}
 	option = {
 		name = bci_monthly_prestige
@@ -340,7 +311,7 @@ bci_events.1003 = {
 				add_character_modifier = bci_monthly_prestige
 			}
 		}
-		trigger_event = bci_events.1003
+		trigger_event = bci_events.1002
 	}
 	option = {
 		name = bci_menu_next
@@ -7739,6 +7710,14 @@ bci_events.3000 = {
 		trigger_event = bci_events.3000
 	}
 	option = {
+		name = bci_perk_reset
+		scope:currency_scope = {
+			refund_all_perks = yes
+			remove_all_perk_lifestyle_traits_effect = yes
+		}
+		trigger_event = bci_events.3000
+	}
+	option = {
 		name = bci_menu_next
 		trigger_event = bci_events.3001
 	}
@@ -7802,6 +7781,14 @@ bci_events.3001 = {
 		}
 		scope:currency_scope = {
 			add_wanderer_lifestyle_perk_points = -1
+		}
+		trigger_event = bci_events.3001
+	}
+	option = {
+		name = bci_perk_reset
+		scope:currency_scope = {
+			refund_all_perks = yes
+			remove_all_perk_lifestyle_traits_effect = yes
 		}
 		trigger_event = bci_events.3001
 	}
@@ -14695,12 +14682,72 @@ bci_events.6000 = {
 		animation = personality_greedy
 	}
 	option = {
-		name = bci_root_faith
+		name = bci_family_faith
 		scope:currency_scope = {
-			set_character_faith = scope:root.faith
-			set_character_rite = scope:root.rite
+			every_close_or_extended_family_member = {
+				limit = { is_alive = yes }
+				set_character_faith = scope:currency_scope.faith
+				set_character_rite = scope:currency_scope.rite
+			}
+			every_spouse = {
+				set_character_faith = scope:currency_scope.faith
+				set_character_rite = scope:currency_scope.rite
+			}
+			every_concubine = {
+				set_character_faith = scope:currency_scope.faith
+				set_character_rite = scope:currency_scope.rite
+			}
 		}
 		trigger_event = bci_events.6000
+	}
+	option = {
+		name = bci_actor_faith
+		scope:currency_scope = {
+			set_character_faith = scope:actor_scope.faith
+			set_character_rite = scope:actor_scope.rite
+		}
+		trigger_event = bci_events.6000
+	}
+	option = {
+		name = bci_realm_faith
+		trigger = { scope:currency_scope = { is_ruler = yes } }
+		scope:currency_scope = {
+			every_vassal_or_below = {
+				set_character_faith = scope:currency_scope.faith
+				set_character_rite = scope:currency_scope.rite
+				every_courtier = {
+					set_character_faith = scope:currency_scope.faith
+					set_character_rite = scope:currency_scope.rite
+				}
+			}
+			every_sub_realm_county = {
+				set_county_faith = scope:currency_scope.faith
+				set_county_rite = scope:currency_scope.rite
+			}
+		}
+		trigger_event = bci_events.6000
+	}
+	option = {
+		name = bci_change_religion
+		trigger_event = bci_events.6010
+	}
+	option = {
+		name = bci_menu_back
+		trigger_event = bci_events.0001
+	}
+	option = {
+		name = bci_events.end
+	}
+}
+
+bci_events.6010 = {
+	type = character_event
+	title = bci_menu_faith_t
+	desc = bci_events.0001.desc
+	theme = default
+	left_portrait = {
+		character = scope:currency_scope
+		animation = personality_greedy
 	}
 	option = {
 		name = akom_pagan
@@ -14708,7 +14755,7 @@ bci_events.6000 = {
 			set_character_faith = faith:akom_pagan
 			set_character_rite = rite:akom_pagan
 		}
-		trigger_event = bci_events.6000
+		trigger_event = bci_events.6010
 	}
 	option = {
 		name = aluk
@@ -14716,7 +14763,7 @@ bci_events.6000 = {
 			set_character_faith = faith:aluk
 			set_character_rite = rite:aluk
 		}
-		trigger_event = bci_events.6000
+		trigger_event = bci_events.6010
 	}
 	option = {
 		name = baltic_pagan
@@ -14724,7 +14771,7 @@ bci_events.6000 = {
 			set_character_faith = faith:baltic_pagan
 			set_character_rite = rite:baltic_pagan
 		}
-		trigger_event = bci_events.6000
+		trigger_event = bci_events.6010
 	}
 	option = {
 		name = basque_pagan
@@ -14732,7 +14779,7 @@ bci_events.6000 = {
 			set_character_faith = faith:basque_pagan
 			set_character_rite = rite:basque_pagan
 		}
-		trigger_event = bci_events.6000
+		trigger_event = bci_events.6010
 	}
 	option = {
 		name = bilikuism
@@ -14740,7 +14787,7 @@ bci_events.6000 = {
 			set_character_faith = faith:bilikuism
 			set_character_rite = rite:bilikuism
 		}
-		trigger_event = bci_events.6000
+		trigger_event = bci_events.6010
 	}
 	option = {
 		name = pulugaism
@@ -14748,7 +14795,7 @@ bci_events.6000 = {
 			set_character_faith = faith:pulugaism
 			set_character_rite = rite:pulugaism
 		}
-		trigger_event = bci_events.6000
+		trigger_event = bci_events.6010
 	}
 	option = {
 		name = bimoism
@@ -14756,7 +14803,7 @@ bci_events.6000 = {
 			set_character_faith = faith:bimoism
 			set_character_rite = rite:bimoism
 		}
-		trigger_event = bci_events.6000
+		trigger_event = bci_events.6010
 	}
 	option = {
 		name = bci_menu_next
@@ -15322,7 +15369,7 @@ bci_events.6007 = {
 	}
 	option = {
 		name = bci_menu_next
-		trigger_event = bci_events.6000
+		trigger_event = bci_events.6010
 	}
 	option = {
 		name = bci_menu_back
@@ -16429,60 +16476,114 @@ bci_events.7000 = {
 		animation = personality_greedy
 	}
 	option = {
-		name = bci_root_culture
+		name = bci_family_culture
 		scope:currency_scope = {
-			set_culture = scope:root.culture
+			every_close_or_extended_family_member = {
+				limit = { is_alive = yes }
+				set_culture = scope:currency_scope.culture
+			}
+			every_spouse = {
+				set_culture = scope:currency_scope.culture
+			}
+			every_concubine = {
+				set_culture = scope:currency_scope.culture
+			}
 		}
 		trigger_event = bci_events.7000
+	}
+	option = {
+		name = bci_actor_culture
+		scope:currency_scope = {
+			set_culture = scope:actor_scope.culture
+		}
+		trigger_event = bci_events.7000
+	}
+	option = {
+		name = bci_realm_culture
+		trigger = { scope:currency_scope = { is_ruler = yes } }
+		scope:currency_scope = {
+			every_vassal_or_below = {
+				set_culture = scope:currency_scope.culture
+				every_courtier = {
+					set_culture = scope:currency_scope.culture
+				}
+			}
+			every_sub_realm_county = {
+				set_county_culture = scope:currency_scope.culture
+			}
+		}
+		trigger_event = bci_events.7000
+	}
+	option = {
+		name = bci_change_culture
+		trigger_event = bci_events.7010
+	}
+	option = {
+		name = bci_menu_back
+		trigger_event = bci_events.0001
+	}
+	option = {
+		name = bci_events.end
+	}
+}
+
+bci_events.7010 = {
+	type = character_event
+	title = bci_menu_culture_t
+	desc = bci_events.0001.desc
+	theme = default
+	left_portrait = {
+		character = scope:currency_scope
+		animation = personality_greedy
 	}
 	option = {
 		name = ainu
 		scope:currency_scope = {
 			set_culture = culture:ainu
 		}
-		trigger_event = bci_events.7000
+		trigger_event = bci_events.7010
 	}
 	option = {
 		name = emishi
 		scope:currency_scope = {
 			set_culture = culture:emishi
 		}
-		trigger_event = bci_events.7000
+		trigger_event = bci_events.7010
 	}
 	option = {
 		name = akan
 		scope:currency_scope = {
 			set_culture = culture:akan
 		}
-		trigger_event = bci_events.7000
+		trigger_event = bci_events.7010
 	}
 	option = {
 		name = guan
 		scope:currency_scope = {
 			set_culture = culture:guan
 		}
-		trigger_event = bci_events.7000
+		trigger_event = bci_events.7010
 	}
 	option = {
 		name = kru
 		scope:currency_scope = {
 			set_culture = culture:kru
 		}
-		trigger_event = bci_events.7000
+		trigger_event = bci_events.7010
 	}
 	option = {
 		name = albanian
 		scope:currency_scope = {
 			set_culture = culture:albanian
 		}
-		trigger_event = bci_events.7000
+		trigger_event = bci_events.7010
 	}
 	option = {
 		name = macedonian
 		scope:currency_scope = {
 			set_culture = culture:macedonian
 		}
-		trigger_event = bci_events.7000
+		trigger_event = bci_events.7010
 	}
 	option = {
 		name = bci_menu_next
@@ -18805,7 +18906,7 @@ bci_events.7300 = {
 	}
 	option = {
 		name = bci_menu_next
-		trigger_event = bci_events.7000
+		trigger_event = bci_events.7010
 	}
 	option = {
 		name = bci_menu_back
@@ -18834,7 +18935,7 @@ bci_events.8000 = {
 			if = {
 				limit = { any_secret = { type = secret_deviant } }
 				random_secret = {
-					limit = { type = secret_deviant }
+					limit = { secret_type = secret_deviant }
 					remove_secret = yes
 				}
 			}
@@ -18853,7 +18954,7 @@ bci_events.8000 = {
 			if = {
 				limit = { any_secret = { type = secret_homosexual } }
 				random_secret = {
-					limit = { type = secret_homosexual }
+					limit = { secret_type = secret_homosexual }
 					remove_secret = yes
 				}
 			}
@@ -18869,7 +18970,7 @@ bci_events.8000 = {
 			if = {
 				limit = { any_secret = { type = secret_cannibal } }
 				random_secret = {
-					limit = { type = secret_cannibal }
+					limit = { secret_type = secret_cannibal }
 					remove_secret = yes
 				}
 			}
@@ -18885,7 +18986,7 @@ bci_events.8000 = {
 			if = {
 				limit = { any_secret = { type = secret_non_believer } }
 				random_secret = {
-					limit = { type = secret_non_believer }
+					limit = { secret_type = secret_non_believer }
 					remove_secret = yes
 				}
 			}
@@ -18904,7 +19005,7 @@ bci_events.8000 = {
 			if = {
 				limit = { any_secret = { type = secret_incest } }
 				random_secret = {
-					limit = { type = secret_incest }
+					limit = { secret_type = secret_incest }
 					remove_secret = yes
 				}
 			}
@@ -18920,7 +19021,7 @@ bci_events.8000 = {
 			if = {
 				limit = { any_secret = { type = secret_witch } }
 				random_secret = {
-					limit = { type = secret_witch }
+					limit = { secret_type = secret_witch }
 					remove_secret = yes
 				}
 			}
@@ -18936,7 +19037,7 @@ bci_events.8000 = {
 			if = {
 				limit = { any_secret = { type = secret_forbidden_personal_tenet } }
 				random_secret = {
-					limit = { type = secret_forbidden_personal_tenet }
+					limit = { secret_type = secret_forbidden_personal_tenet }
 					remove_secret = yes
 				}
 			}
@@ -18955,7 +19056,7 @@ bci_events.8000 = {
 			if = {
 				limit = { any_secret = { type = secret_exam_cheater } }
 				random_secret = {
-					limit = { type = secret_exam_cheater }
+					limit = { secret_type = secret_exam_cheater }
 					remove_secret = yes
 				}
 			}
@@ -19103,6 +19204,11 @@ bci_events.8100 = {
 	}
 	option = {
 		name = bci_menu_next
+		trigger = {
+			NOT = { scope:actor_scope = scope:currency_scope }
+			scope:actor_scope = { is_adult = no }
+			scope:currency_scope = { is_adult = no }
+		}
 		trigger_event = bci_events.8101
 	}
 	option = {
@@ -19230,6 +19336,24 @@ bci_events.8200 = {
 		trigger_event = bci_events.8200
 	}
 	option = {
+		name = bci_copy_actor_dna_to_root
+		trigger = {
+			scope:root != scope:actor_scope
+			scope:root = { bci_protected_dna_trigger = no }
+		}
+		scope:root = {
+			copy_inheritable_appearance_from = scope:actor_scope
+		}
+		trigger_event = bci_events.8200
+	}
+	option = {
+		name = bci_menu_next
+		trigger = {
+			scope:currency_scope = { bci_protected_dna_trigger = no }
+		}
+		trigger_event = bci_events.9000
+	}
+	option = {
 		name = bci_menu_back
 		trigger_event = bci_events.0001
 	}
@@ -19277,7 +19401,7 @@ bci_events.9000 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -19383,7 +19507,7 @@ bci_events.9001 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -19489,7 +19613,7 @@ bci_events.9002 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -19595,7 +19719,7 @@ bci_events.9003 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -19701,7 +19825,7 @@ bci_events.9004 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -19807,7 +19931,7 @@ bci_events.9005 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -19913,7 +20037,7 @@ bci_events.9006 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -20019,7 +20143,7 @@ bci_events.9007 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -20125,7 +20249,7 @@ bci_events.9008 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -20231,7 +20355,7 @@ bci_events.9009 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -20337,7 +20461,7 @@ bci_events.9010 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -20431,7 +20555,7 @@ bci_events.9011 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -20537,7 +20661,7 @@ bci_events.9012 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -20643,7 +20767,7 @@ bci_events.9013 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -20749,7 +20873,7 @@ bci_events.9014 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -20855,7 +20979,7 @@ bci_events.9015 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -20961,7 +21085,7 @@ bci_events.9016 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -20998,18 +21122,6 @@ bci_events.9017 = {
 		}
 		scope:currency_scope = {
 			copy_inheritable_appearance_from = character:34220
-		}
-		trigger_event = bci_events.9017
-	}
-	option = {
-		name = bci_dna_han_8001
-		trigger = {
-			exists = character:han_8001
-			NOT = { scope:currency_scope = character:han_8001 }
-			scope:currency_scope = { bci_protected_dna_trigger = no }
-		}
-		scope:currency_scope = {
-			copy_inheritable_appearance_from = character:han_8001
 		}
 		trigger_event = bci_events.9017
 	}
@@ -21067,7 +21179,7 @@ bci_events.9017 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -21173,7 +21285,7 @@ bci_events.9018 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -21279,7 +21391,7 @@ bci_events.9019 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -21385,7 +21497,7 @@ bci_events.9020 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -21491,7 +21603,7 @@ bci_events.9021 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -21573,7 +21685,7 @@ bci_events.9022 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -21679,7 +21791,7 @@ bci_events.9023 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -21785,7 +21897,7 @@ bci_events.9024 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -21891,7 +22003,7 @@ bci_events.9025 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -21997,7 +22109,7 @@ bci_events.9026 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -22103,7 +22215,7 @@ bci_events.9027 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -22209,7 +22321,7 @@ bci_events.9028 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -22315,7 +22427,7 @@ bci_events.9029 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -22421,7 +22533,7 @@ bci_events.9030 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -22527,7 +22639,7 @@ bci_events.9031 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -22633,7 +22745,7 @@ bci_events.9032 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -22697,7 +22809,7 @@ bci_events.9033 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -22761,7 +22873,7 @@ bci_events.9034 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -22825,7 +22937,7 @@ bci_events.9035 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -22889,7 +23001,7 @@ bci_events.9036 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -22953,7 +23065,7 @@ bci_events.9037 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23017,7 +23129,7 @@ bci_events.9038 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23081,7 +23193,7 @@ bci_events.9039 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23145,7 +23257,7 @@ bci_events.9040 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23209,7 +23321,7 @@ bci_events.9041 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23273,7 +23385,7 @@ bci_events.9042 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23325,7 +23437,7 @@ bci_events.9043 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23389,7 +23501,7 @@ bci_events.9044 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23453,7 +23565,7 @@ bci_events.9045 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23517,7 +23629,7 @@ bci_events.9046 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23581,7 +23693,7 @@ bci_events.9047 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23645,7 +23757,7 @@ bci_events.9048 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23709,7 +23821,7 @@ bci_events.9049 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23773,7 +23885,7 @@ bci_events.9050 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23837,7 +23949,7 @@ bci_events.9051 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23901,7 +24013,7 @@ bci_events.9052 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -23965,7 +24077,7 @@ bci_events.9053 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -24029,7 +24141,7 @@ bci_events.9054 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -24093,7 +24205,7 @@ bci_events.9055 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -24157,7 +24269,7 @@ bci_events.9056 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -24221,7 +24333,7 @@ bci_events.9057 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -24285,7 +24397,7 @@ bci_events.9058 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -24349,7 +24461,7 @@ bci_events.9059 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -24413,7 +24525,7 @@ bci_events.9060 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -24477,7 +24589,7 @@ bci_events.9061 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -24541,7 +24653,7 @@ bci_events.9062 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -24605,7 +24717,7 @@ bci_events.9063 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -24669,7 +24781,7 @@ bci_events.9064 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end
@@ -24715,7 +24827,7 @@ bci_events.9065 = {
 	}
 	option = {
 		name = bci_menu_back
-		trigger_event = bci_events.0001
+		trigger_event = bci_events.8200
 	}
 	option = {
 		name = bci_events.end

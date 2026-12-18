@@ -1,0 +1,7257 @@
+﻿morph_genes = {
+	bci_tattoo_upper = {
+		no_tattoo_upper = {
+			index = 0
+		}
+		bci_tattoo_forehead_cow = {
+			index = 1
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_forehead_cow.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_forehead_necromancer = {
+			index = 2
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_forehead_necromancer.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_forehead_pet = {
+			index = 3
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_forehead_pet.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_forehead_toy = {
+			index = 4
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_forehead_toy.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_cheek_debtor = {
+			index = 5
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_cheek_debtor.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_cheek_sorcerer = {
+			index = 6
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_cheek_sorcerer.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_cheek_tears = {
+			index = 7
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_cheek_tears.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_cheek_traitor = {
+			index = 8
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_cheek_traitor.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_cheek_cannibal = {
+			index = 9
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_cheek_cannibal.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_cheek_imperial = {
+			index = 10
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_cheek_imperial.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_cheek_murderer = {
+			index = 11
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_cheek_murderer.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_cheek_rebel = {
+			index = 12
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_cheek_rebel.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_cheek_tears = {
+			index = 13
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_cheek_tears.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_cheek_thief = {
+			index = 14
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_cheek_thief.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cat_whiskers = {
+			index = 15
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cat_whiskers.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_face_cow_spots = {
+			index = 16
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_face_cow_spots.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_baldie = {
+			index = 17
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_baldie.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cumrag = {
+			index = 18
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cumrag.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_eyearrows = {
+			index = 19
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_eyearrows.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_alwayssayyes = {
+			index = 20
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_alwayssayyes.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_heart = {
+			index = 21
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_heart.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_hitme = {
+			index = 22
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_hitme.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_pissonmyfaceplease = {
+			index = 23
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_pissonmyfaceplease.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_pleasekeepme = {
+			index = 24
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_pleasekeepme.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_shame = {
+			index = 25
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_shame.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cuffs_cheek = {
+			index = 26
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cuffs_cheek.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_riften_cheek = {
+			index = 27
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_riften_cheek.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_riften_face = {
+			index = 28
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_riften_face.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cow_face = {
+			index = 29
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cow_face.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cunt_face = {
+			index = 30
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cunt_face.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headchaincrestforehead = {
+			index = 31
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headchaincrestforehead.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headchaincrestforehead2 = {
+			index = 32
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headchaincrestforehead2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headchaineyeliner = {
+			index = 33
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headchaineyeliner.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headchaineyelinerl = {
+			index = 34
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headchaineyelinerl.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headchaineyelinerr = {
+			index = 35
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headchaineyelinerr.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headearchains = {
+			index = 36
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headearchains.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headeyechain = {
+			index = 37
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headeyechain.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headfacechainl = {
+			index = 38
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headfacechainl.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headfacechainr = {
+			index = 39
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headfacechainr.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headsigilcheekl = {
+			index = 40
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headsigilcheekl.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headsigilcheekr = {
+			index = 41
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headsigilcheekr.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headsigilforeheadlg = {
+			index = 42
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headsigilforeheadlg.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headsigilforeheadsm = {
+			index = 43
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headsigilforeheadsm.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headsigilnose = {
+			index = 44
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headsigilnose.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headsigiltemplel = {
+			index = 45
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headsigiltemplel.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headsigiltempler = {
+			index = 46
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headsigiltempler.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headsigiltemples = {
+			index = 47
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headsigiltemples.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_forehead_bimbo = {
+			index = 48
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_forehead_bimbo.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_forehead_bitch = {
+			index = 49
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_forehead_bitch.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_forehead_slave = {
+			index = 50
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_forehead_slave.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_forehead_slut = {
+			index = 51
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_forehead_slut.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_imperial_both = {
+			index = 52
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_imperial_both.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_imperial_left = {
+			index = 53
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_imperial_left.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_imperial_right = {
+			index = 54
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_imperial_right.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_cheek_slave = {
+			index = 55
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_cheek_slave.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_cheek_slave = {
+			index = 56
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_cheek_slave.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_cheek_slave_b = {
+			index = 57
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_cheek_slave_b.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_stormcloak_both = {
+			index = 58
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_stormcloak_both.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_stormcloak_left = {
+			index = 59
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_stormcloak_left.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_stormcloak_right = {
+			index = 60
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_stormcloak_right.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_acuity = {
+			index = 61
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_acuity.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_nihilism = {
+			index = 62
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_nihilism.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_assassin = {
+			index = 63
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_assassin.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_dagger_left = {
+			index = 64
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_dagger_left.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_dagger_right = {
+			index = 65
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_dagger_right.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_aggression = {
+			index = 66
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_aggression.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_arrows_fire = {
+			index = 67
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_arrows_fire.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_arrows_frost = {
+			index = 68
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_arrows_frost.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_arrows_shock = {
+			index = 69
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_arrows_shock.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_sword_right = {
+			index = 70
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_sword_right.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_axe = {
+			index = 71
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_axe.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_bow = {
+			index = 72
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_bow.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_shield = {
+			index = 73
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_shield.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_sword_left = {
+			index = 74
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_sword_left.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_scholar = {
+			index = 75
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_scholar.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_warrior = {
+			index = 76
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_warrior.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_wizard = {
+			index = 77
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_wizard.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_skill_combat = {
+			index = 78
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_skill_combat.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_skill_crafting = {
+			index = 79
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_skill_crafting.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_skill_magic = {
+			index = 80
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_skill_magic.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_skill_stealth = {
+			index = 81
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_skill_stealth.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_resist_fire = {
+			index = 82
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_resist_fire.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_resist_frost = {
+			index = 83
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_resist_frost.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_resist_shock = {
+			index = 84
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_resist_shock.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_armor = {
+			index = 85
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_armor.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_armor_butt = {
+			index = 86
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_armor_butt.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_noncombat = {
+			index = 87
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_noncombat.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_protection = {
+			index = 88
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_protection.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_biter = {
+			index = 89
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_biter.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_dimples = {
+			index = 90
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_dimples.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headlipchain = {
+			index = 91
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headlipchain.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headsigil = {
+			index = 92
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headsigil.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headsigilchin = {
+			index = 93
+			male = {
+				decal = {
+					body_part = head
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headsigilchin.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+	}
+	bci_tattoo_back = {
+		no_tattoo_back = {
+			index = 0
+		}
+		bci_tattoo_back_butterfly = {
+			index = 1
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_back_butterfly.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_upper_back_zaam = {
+			index = 2
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_upper_back_zaam.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_birdwings = {
+			index = 3
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_birdwings.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cowheadback = {
+			index = 4
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cowheadback.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_please_touch_me = {
+			index = 5
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_please_touch_me.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_things_beast = {
+			index = 6
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_things_beast.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_things_beast2 = {
+			index = 7
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_things_beast2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_things_humans = {
+			index = 8
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_things_humans.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_roses_are_red = {
+			index = 9
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_roses_are_red.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_mountamilkmaid = {
+			index = 10
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_mountamilkmaid.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_riften_back = {
+			index = 11
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_riften_back.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_beatbindfuck_back = {
+			index = 12
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_beatbindfuck_back.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cow_back = {
+			index = 13
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cow_back.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cunt_back = {
+			index = 14
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cunt_back.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_backchaincrest = {
+			index = 15
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_backchaincrest.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_backchainspine = {
+			index = 16
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_backchainspine.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_backlogo = {
+			index = 17
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_backlogo.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_backlogolg = {
+			index = 18
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_backlogolg.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_alwayshornybackupper = {
+			index = 19
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_alwayshornybackupper.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_bosmerknot = {
+			index = 20
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_bosmerknot.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_malacathfdibella = {
+			index = 21
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_malacathfdibella.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_painpleasureupperback = {
+			index = 22
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_painpleasureupperback.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_rules = {
+			index = 23
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_rules.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+	}
+	bci_tattoo_butt = {
+		no_tattoo_butt = {
+			index = 0
+		}
+		bci_tattoo_butt_anal_slut_raz = {
+			index = 1
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_butt_anal_slut_raz.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_butt_butt_slut_zqzqz = {
+			index = 2
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_butt_butt_slut_zqzqz.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_ass_fist_hole = {
+			index = 3
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_ass_fist_hole.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_this_anus_open = {
+			index = 4
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_this_anus_open.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_gilrs_can = {
+			index = 5
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_gilrs_can.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_sanquine_was_here = {
+			index = 6
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_sanquine_was_here.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_i_call_it = {
+			index = 7
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_i_call_it.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_if_i_say_no = {
+			index = 8
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_if_i_say_no.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_slut_big = {
+			index = 9
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_slut_big.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_whore_big = {
+			index = 10
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_whore_big.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_back_i_never_say_no = {
+			index = 11
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_back_i_never_say_no.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_ass_1 = {
+			index = 12
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_ass_1.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_ass_2 = {
+			index = 13
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_ass_2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_ass_3 = {
+			index = 14
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_ass_3.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_ass_4 = {
+			index = 15
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_ass_4.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_ass_5 = {
+			index = 16
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_ass_5.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_anallove_tramp2 = {
+			index = 17
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_anallove_tramp2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_analonly_tramp2 = {
+			index = 18
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_analonly_tramp2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_analslave_tramp2 = {
+			index = 19
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_analslave_tramp2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_analslut_tramp2 = {
+			index = 20
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_analslut_tramp2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_analwhore_tramp2 = {
+			index = 21
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_analwhore_tramp2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_fillhere_tramp = {
+			index = 22
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_fillhere_tramp.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_backtrampstamp = {
+			index = 23
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_backtrampstamp.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_buttlogol = {
+			index = 24
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_buttlogol.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_buttlogor = {
+			index = 25
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_buttlogor.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_alwayshornybackpubic = {
+			index = 26
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_alwayshornybackpubic.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_butt_doing_it_wrong = {
+			index = 27
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_butt_doing_it_wrong.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_butt_owned = {
+			index = 28
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_butt_owned.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_butt_tally_13 = {
+			index = 29
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_butt_tally_13.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_butt_tally_24 = {
+			index = 30
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_butt_tally_24.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_butt_tally_7 = {
+			index = 31
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_butt_tally_7.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_beggedformore = {
+			index = 32
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_beggedformore.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_dontcum = {
+			index = 33
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_dontcum.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_elftight = {
+			index = 34
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_elftight.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_freshfromtheforest = {
+			index = 35
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_freshfromtheforest.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_iholdyoutight = {
+			index = 36
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_iholdyoutight.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_inyourdream = {
+			index = 37
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_inyourdream.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_lowbornentrance = {
+			index = 38
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_lowbornentrance.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_painpleasurelowerback = {
+			index = 39
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_painpleasurelowerback.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+	}
+	bci_tattoo_arm = {
+		no_tattoo_arm = {
+			index = 0
+		}
+		bci_tattoo_arm_tribal = {
+			index = 1
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_arm_tribal.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_arm_make_me_beg = {
+			index = 2
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_arm_make_me_beg.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_arm_zaam = {
+			index = 3
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_arm_zaam.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cow = {
+			index = 4
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cow.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cow2 = {
+			index = 5
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cow2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_hornyheart = {
+			index = 6
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_hornyheart.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_happycow = {
+			index = 7
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_happycow.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_happycow2 = {
+			index = 8
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_happycow2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_madcow = {
+			index = 9
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_madcow.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_eatcum = {
+			index = 10
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_eatcum.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_idatethebigorc = {
+			index = 11
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_idatethebigorc.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+	}
+	bci_tattoo_chest = {
+		no_tattoo_chest = {
+			index = 0
+		}
+		bci_tattoo_chest_owned = {
+			index = 1
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_chest_owned.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_snowbunny = {
+			index = 2
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_snowbunny.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_bastard = {
+			index = 3
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_bastard.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_bitch = {
+			index = 4
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_bitch.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_cold = {
+			index = 5
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_cold.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_cruel = {
+			index = 6
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_cruel.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_hard = {
+			index = 7
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_hard.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_harsh = {
+			index = 8
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_harsh.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_master = {
+			index = 9
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_master.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_mean = {
+			index = 10
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_mean.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_mistress = {
+			index = 11
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_mistress.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_owner = {
+			index = 12
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_owner.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_pet = {
+			index = 13
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_pet.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_piggy = {
+			index = 14
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_piggy.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_sadistic = {
+			index = 15
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_sadistic.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_trainer = {
+			index = 16
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_trainer.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_breast_toy = {
+			index = 17
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_breast_toy.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_draconic_in = {
+			index = 18
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_draconic_in.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_zaam = {
+			index = 19
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_zaam.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_my_tits_are = {
+			index = 20
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_my_tits_are.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_public_slut = {
+			index = 21
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_public_slut.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_place_hand_here = {
+			index = 22
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_place_hand_here.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_vampy_slut = {
+			index = 23
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_vampy_slut.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_mouth_i_swallow_anything = {
+			index = 24
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_mouth_i_swallow_anything.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_mouth_1 = {
+			index = 25
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_mouth_1.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_mouth_2 = {
+			index = 26
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_mouth_2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_mouth_3 = {
+			index = 27
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_mouth_3.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_mouth_4 = {
+			index = 28
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_mouth_4.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_mouth_5 = {
+			index = 29
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_mouth_5.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_mouth_6 = {
+			index = 30
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_mouth_6.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_riften_chest = {
+			index = 31
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_riften_chest.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cow_chest = {
+			index = 32
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cow_chest.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cumon_tits = {
+			index = 33
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cumon_tits.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_freemilk_tits = {
+			index = 34
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_freemilk_tits.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_freeuse_tits = {
+			index = 35
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_freeuse_tits.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_bellychain = {
+			index = 36
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_bellychain.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarlogo = {
+			index = 37
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarlogo.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_niplogo = {
+			index = 38
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_niplogo.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_alwayshornyfrontupper = {
+			index = 39
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_alwayshornyfrontupper.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_0_1 = {
+			index = 40
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_0_1.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_0_10 = {
+			index = 41
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_0_10.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_1_1 = {
+			index = 42
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_1_1.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_1_10 = {
+			index = 43
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_1_10.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_2_1 = {
+			index = 44
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_2_1.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_2_10 = {
+			index = 45
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_2_10.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_3_1 = {
+			index = 46
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_3_1.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_3_10 = {
+			index = 47
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_3_10.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_4_1 = {
+			index = 48
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_4_1.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_4_10 = {
+			index = 49
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_4_10.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_5_1 = {
+			index = 50
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_5_1.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_5_10 = {
+			index = 51
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_5_10.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_6_1 = {
+			index = 52
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_6_1.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_6_10 = {
+			index = 53
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_6_10.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_7_1 = {
+			index = 54
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_7_1.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_7_10 = {
+			index = 55
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_7_10.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_8_1 = {
+			index = 56
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_8_1.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_8_10 = {
+			index = 57
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_8_10.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_9_1 = {
+			index = 58
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_9_1.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_collarbone_9_10 = {
+			index = 59
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_collarbone_9_10.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cumshot = {
+			index = 60
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cumshot.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_ibitesome = {
+			index = 61
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_ibitesome.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_pain = {
+			index = 62
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_pain.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_slave = {
+			index = 63
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_slave.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_breast_tramp = {
+			index = 64
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_breast_tramp.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_painpleasureupperfront = {
+			index = 65
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_painpleasureupperfront.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_breast_lady = {
+			index = 66
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_breast_lady.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_breast_pleasure = {
+			index = 67
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_breast_pleasure.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_breast_princess = {
+			index = 68
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_breast_princess.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_breast_suffer = {
+			index = 69
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_breast_suffer.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_breast_suffer_cbbe = {
+			index = 70
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_breast_suffer_cbbe.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_tastethesap = {
+			index = 71
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_tastethesap.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_winner = {
+			index = 72
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_winner.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_chokeme = {
+			index = 73
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_chokeme.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_ineedcock = {
+			index = 74
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_ineedcock.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_iwilldoanything = {
+			index = 75
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_iwilldoanything.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_lockandkey = {
+			index = 76
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_lockandkey.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headchaincrestneck = {
+			index = 77
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headchaincrestneck.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headjawchaincrest = {
+			index = 78
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headjawchaincrest.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headsigilneckl = {
+			index = 79
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headsigilneckl.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_headsigilneckr = {
+			index = 80
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_headsigilneckr.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+	}
+	bci_tattoo_groin = {
+		no_tattoo_groin = {
+			index = 0
+		}
+		bci_tattoo_pubic_baby_only = {
+			index = 1
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_pubic_baby_only.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_use_me = {
+			index = 2
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_use_me.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_yours = {
+			index = 3
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_yours.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_good_girl = {
+			index = 4
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_good_girl.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_i_never_say_no = {
+			index = 5
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_i_never_say_no.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_yes_i_want_it = {
+			index = 6
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_yes_i_want_it.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cowheadbelly = {
+			index = 7
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cowheadbelly.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_place_dick = {
+			index = 8
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_place_dick.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_vbd_property = {
+			index = 9
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_vbd_property.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_pussy_1 = {
+			index = 10
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_pussy_1.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_pussy_2 = {
+			index = 11
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_pussy_2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_pussy_3 = {
+			index = 12
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_pussy_3.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_pussy_4 = {
+			index = 13
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_pussy_4.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_pussy_5 = {
+			index = 14
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_pussy_5.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cuffs_pubic = {
+			index = 15
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cuffs_pubic.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_riften_belly = {
+			index = 16
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_riften_belly.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_slavemart_pubic2 = {
+			index = 17
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_slavemart_pubic2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_sold_pubic = {
+			index = 18
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_sold_pubic.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_beatbindfuck_belly = {
+			index = 19
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_beatbindfuck_belly.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cow_pubic = {
+			index = 20
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cow_pubic.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cumdump_pubic = {
+			index = 21
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cumdump_pubic.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cumdump_pubic2 = {
+			index = 22
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cumdump_pubic2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cunt_pubic = {
+			index = 23
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cunt_pubic.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_fillhere_pubic = {
+			index = 24
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_fillhere_pubic.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_fillhere_pubic2 = {
+			index = 25
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_fillhere_pubic2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_forrent_pubic = {
+			index = 26
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_forrent_pubic.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_forrent_pubic2 = {
+			index = 27
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_forrent_pubic2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_freeuse_pubic = {
+			index = 28
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_freeuse_pubic.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_freeuse_pubic2 = {
+			index = 29
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_freeuse_pubic2.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_bellylogo = {
+			index = 30
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_bellylogo.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_bellylogobbutton = {
+			index = 31
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_bellylogobbutton.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_pubiclogo = {
+			index = 32
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_pubiclogo.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_alwayshornyfrontpubic = {
+			index = 33
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_alwayshornyfrontpubic.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_doing_it_wrong = {
+			index = 34
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_doing_it_wrong.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_a = {
+			index = 35
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_a.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_after_d = {
+			index = 36
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_after_d.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_b = {
+			index = 37
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_b.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_block = {
+			index = 38
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_block.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_c = {
+			index = 39
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_c.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_d = {
+			index = 40
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_d.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_f = {
+			index = 41
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_f.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_g = {
+			index = 42
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_g.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_h = {
+			index = 43
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_h.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_i = {
+			index = 44
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_i.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_j = {
+			index = 45
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_j.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_k = {
+			index = 46
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_k.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_l = {
+			index = 47
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_l.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_m = {
+			index = 48
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_m.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_n = {
+			index = 49
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_n.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_o = {
+			index = 50
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_o.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_p = {
+			index = 51
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_p.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_q = {
+			index = 52
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_q.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_r = {
+			index = 53
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_r.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_s = {
+			index = 54
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_s.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_t = {
+			index = 55
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_t.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_u = {
+			index = 56
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_u.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_v = {
+			index = 57
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_v.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_w = {
+			index = 58
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_w.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_x = {
+			index = 59
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_x.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_y = {
+			index = 60
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_y.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_initial_z = {
+			index = 61
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_initial_z.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_master = {
+			index = 62
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_master.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_master_block = {
+			index = 63
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_master_block.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_mistress = {
+			index = 64
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_mistress.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_breedingbitch = {
+			index = 65
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_breedingbitch.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_chaurusegg = {
+			index = 66
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_chaurusegg.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_delivery = {
+			index = 67
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_delivery.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_fillmeup = {
+			index = 68
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_fillmeup.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_fullofeggs = {
+			index = 69
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_fullofeggs.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_gameover = {
+			index = 70
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_gameover.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_givememore = {
+			index = 71
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_givememore.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_hatchery = {
+			index = 72
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_hatchery.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_impregnated = {
+			index = 73
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_impregnated.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_ineedmore = {
+			index = 74
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_ineedmore.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_knocked = {
+			index = 75
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_knocked.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_nursery = {
+			index = 76
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_nursery.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_pregnant = {
+			index = 77
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_pregnant.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_proudmommy = {
+			index = 78
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_proudmommy.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_sperm = {
+			index = 79
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_sperm.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_stillhorny = {
+			index = 80
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_stillhorny.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_preg_teenmom = {
+			index = 81
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_preg_teenmom.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_property_block = {
+			index = 82
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_property_block.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_property_of = {
+			index = 83
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_property_of.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_property_of_alternate = {
+			index = 84
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_property_of_alternate.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_reserved_for = {
+			index = 85
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_reserved_for.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_scrawl_anyone = {
+			index = 86
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_scrawl_anyone.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_scrawl_dumpster = {
+			index = 87
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_scrawl_dumpster.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_scrawl_fist = {
+			index = 88
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_scrawl_fist.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_slave_zqzqz = {
+			index = 89
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_slave_zqzqz.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_tally_13 = {
+			index = 90
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_tally_13.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_tally_24 = {
+			index = 91
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_tally_24.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_tally_7 = {
+			index = 92
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_tally_7.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_belly_whore = {
+			index = 93
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_belly_whore.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_denyme = {
+			index = 94
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_denyme.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_denymebelly = {
+			index = 95
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_denymebelly.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_dontcumbelly = {
+			index = 96
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_dontcumbelly.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_elftightb = {
+			index = 97
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_elftightb.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_highbornonly = {
+			index = 98
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_highbornonly.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_looserbelly = {
+			index = 99
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_looserbelly.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_mysecretgarden = {
+			index = 100
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_mysecretgarden.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_painpleasurelowerfront = {
+			index = 101
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_painpleasurelowerfront.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_thechiefslut = {
+			index = 102
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_thechiefslut.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+	}
+	bci_tattoo_leg = {
+		no_tattoo_leg = {
+			index = 0
+		}
+		bci_tattoo_hip_spades = {
+			index = 1
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_hip_spades.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_ankle_chain = {
+			index = 2
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_ankle_chain.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_cowheadleg = {
+			index = 3
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_cowheadleg.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_dontfreeme = {
+			index = 4
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_dontfreeme.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_heartcockcum = {
+			index = 5
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_heartcockcum.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_keepmetied = {
+			index = 6
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_keepmetied.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_slut = {
+			index = 7
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_slut.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_streetrat = {
+			index = 8
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_streetrat.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_whore = {
+			index = 9
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_whore.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_riften_rleg = {
+			index = 10
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_riften_rleg.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_left_leg_torture_whore = {
+			index = 11
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_left_leg_torture_whore.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_leg_punish_me_raz = {
+			index = 12
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_leg_punish_me_raz.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+		bci_tattoo_right_leg_pain_slut = {
+			index = 13
+			male = {
+				decal = {
+					body_part = torso
+					textures = {
+						diffuse = "gfx/models/portraits/decals/tattoo/bci_tattoo_right_leg_pain_slut.dds"
+					}
+					alpha_curve = {
+						{ 0 0 }
+						{ 1 1 }
+					}
+					decal_apply_order = post_skin_color
+					priority = 10
+				}
+			}
+			female = male
+			boy = male
+			girl = male
+		}
+	}
+}

@@ -19,7 +19,7 @@
  bci_short_life: "短命"
  bci_short_life_desc: "$game_concept_life_expectancy$と妊娠可能年数 -100。"
  bci_might: "威力"
- bci_might_desc: "$game_concept_health$ +3。$game_concept_diplomacy$、$game_concept_martial$、$game_concept_stewardship$、$game_concept_intrigue$、$game_concept_learning$、$game_concept_prowess$ +10。$sbs_generals$、切り上げ。"
+ bci_might_desc: "$game_concept_health$ +3。$game_concept_diplomacy$、$game_concept_martial$、$game_concept_stewardship$、$game_concept_intrigue$、$game_concept_learning$、$game_concept_prowess$ +10。$dr_generals$、切り上げ。"
  bci_frailty: "虚弱"
  bci_frailty_desc: "$bci_might$の逆。"
  bci_monthly_gold: "毎月の$game_concept_gold$"

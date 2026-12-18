@@ -19,7 +19,7 @@
  bci_short_life: "Short life"
  bci_short_life_desc: "$game_concept_life_expectancy$ and years of fertility -100."
  bci_might: "Might"
- bci_might_desc: "$game_concept_health$ +3. $game_concept_diplomacy$, $game_concept_martial$, $game_concept_stewardship$, $game_concept_intrigue$, $game_concept_learning$, and $game_concept_prowess$ +10. $sbs_generals$, rounded up."
+ bci_might_desc: "$game_concept_health$ +3. $game_concept_diplomacy$, $game_concept_martial$, $game_concept_stewardship$, $game_concept_intrigue$, $game_concept_learning$, and $game_concept_prowess$ +10. $dr_generals$, rounded up."
  bci_frailty: "Frailty"
  bci_frailty_desc: "The reverse of $bci_might$."
  bci_monthly_gold: "Monthly gold"

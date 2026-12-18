@@ -1,36 +1,105 @@
-# Patches vanilla characters without replacing the culture history files.
-# history_override_priority: base attributes stay vanilla; these dates are added.
+﻿# Patches vanilla characters without replacing the culture history files.
+# history_override_priority replaces base attributes and birth date, so both are
+# copied from vanilla here; dated entries are added on top of vanilla ones.
 
 161257 = { # Wyszeslawa
 	history_override_priority = 1
-	1063.1.1 = {
-		effect = {
-			set_relation_lover = { reason = lover_history target = character:522 }
-		}
+	name = "Wyszeslawa" # Daughter to Grand Prince Sviatoslav
+	dna = 161257_queen_wyszeslawa
+	female = yes
+	dynasty = 705 # Rurikovich
+	rite = slavic_rite
+	culture = "russian"
+	father = 628
+	mother = 125044
+	1047.1.1 = {
+		birth = "1047.1.1"
 	}
+	disallow_random_traits = yes
 	1065.1.1 = {
 		faith = adamites
 		effect = {
+			every_character_trait = {
+				limit = { OR = { has_trait_category = personality has_trait_category = education } }
+				root = { remove_trait = prev }
+			}
+			add_trait = brave
+			add_trait = wrathful
+			add_trait = lustful
+			add_trait = education_martial_4
 			bci_lust_effect = yes
 		}
+	}
+	1066.1.1 = {
+		give_council_position = councillor_marshal
 	}
 }
 
 1183 = { # Bertha
 	history_override_priority = 1
+	name = "Bertha"
+	dna = 1183_empress_bertha
+	female = yes
+	dynasty = 240
+	martial = 5
+	diplomacy = 4
+	intrigue = 8
+	stewardship = 6
+	religion = christian_faith
+	culture = arpitan
+	trait = education_stewardship_2
+	father = 1180
+	mother = 1115
+	1048.9.21 = {
+		birth = "1048.9.21"
+	}
+	disallow_random_traits = yes
 	1065.1.1 = {
 		faith = adamites
 		effect = {
+			every_character_trait = {
+				limit = { OR = { has_trait_category = personality has_trait_category = education } }
+				root = { remove_trait = prev }
+			}
+			add_trait = humble
+			add_trait = diligent
+			add_trait = lustful
+			add_trait = education_learning_4
 			bci_lust_effect = yes
 		}
+	}
+	1066.1.1 = {
+		give_council_position = councillor_court_chaplain
 	}
 }
 
 41552 = { # Martha
 	history_override_priority = 1
+	name = "Martha"
+	dna = 41552_maria
+	female = yes
+	dynasty_house = house_bagrationi # Georgian Bagrationi cadets
+	martial = 7
+	diplomacy = 8
+	intrigue = 8
+	stewardship = 8
+	rite = georgian_rite
+	culture = "georgian"
+	trait = ambitious #Involved in the second imperial coup
+	trait = diligent
+	trait = generous #Noted for her charity
+	trait = curious
+	disallow_random_traits = yes
+	father = 9952
+	mother = 9953
+	1053.1.1 = {
+		birth = "1053.1.1"
+	}
 	1066.1.1 = {
 		faith = adamites
 		effect = {
+			remove_trait = generous
+			add_trait = lustful
 			bci_lust_effect = yes
 		}
 	}
@@ -38,27 +107,98 @@
 
 7757 = { # Matilda
 	history_override_priority = 1
+	name = "Matilda" # Matilda di Canossa, Duchess of Toscana, MVP
+	dna = 7757_duchess_matilda
+	female = yes
+	dynasty_house = house_canossa
+	martial = 6
+	diplomacy = 9
+	intrigue = 9
+	stewardship = 10
+	learning = 12
+	prowess = 6
+	disallow_random_traits = yes
+	rite = roman_rite
+	culture = "italian"
+	trait = diligent
+	trait = calm
+	trait = zealous
+	trait = education_learning_3
+	sexuality = heterosexual
+	father = 7756
+	mother = 7755
+	1046.3.1 = {
+		birth = yes
+	}
 	1065.1.1 = {
 		faith = adamites
 		effect = {
+			remove_trait = zealous
+			add_trait = lustful
+			vassal_contract_set_obligation_level = { type = feudal_government_taxes level = 0 }
+			vassal_contract_set_obligation_level = { type = feudal_government_levies level = 0 }
+			vassal_contract_set_obligation_level = { type = religious_rights level = 1 }
+			vassal_contract_set_obligation_level = { type = title_revocation_rights level = 1 }
+			vassal_contract_set_obligation_level = { type = council_rights level = 1 }
 			bci_lust_effect = yes
 			set_relation_lover = { reason = lover_history target = character:11030 }
+			had_sex_with_effect = { CHARACTER = character:11030 PREGNANCY_CHANCE = 100 }
 		}
 	}
 }
 
 367 = { # Mathilde
 	history_override_priority = 1
+	name = "Mathilde"
+	dna = 367_duchess_mathilde
+	female = yes
+	dynasty = 724
+	disallow_random_traits = yes
+	martial = 4
+	diplomacy = 6
+	intrigue = 4
+	stewardship = 8
+	rite = roman_rite
+	culture = "dutch"
+	trait = chaste
+	trait = zealous
+	trait = ambitious
+	trait = education_stewardship_3
+	father = 364
+	mother = 213
+	1032.1.1 = {
+		birth = "1032.1.1"
+	}
 	1065.1.1 = {
 		faith = adamites
 		effect = {
+			remove_trait = ambitious
+			remove_trait = chaste
+			add_trait = greedy
+			add_trait = lustful
 			bci_lust_effect = yes
 		}
+	}
+	1066.1.1 = {
+		employer = 7757
+		give_council_position = councillor_steward
 	}
 }
 
 765 = { # Swietoslawa
 	history_override_priority = 1
+	name = "S_wiE_tosL_awa"
+	dna = 765_princess_swietoslawa
+	female = yes
+	dynasty = 699
+	rite = roman_rite
+	culture = "polish"
+	father = 760
+	mother = 13501
+	1048.1.2 = {
+		birth = "1048.1.2"
+	}
+	disallow_random_traits = yes
 	1064.1.2 = {
 		effect = {
 			set_relation_lover = { reason = lover_history target = character:762 }
@@ -66,7 +206,16 @@
 	}
 	1066.1.1 = {
 		faith = adamites
+		give_council_position = councillor_spymaster
 		effect = {
+			every_character_trait = {
+				limit = { OR = { has_trait_category = personality has_trait_category = education } }
+				root = { remove_trait = prev }
+			}
+			add_trait = callous
+			add_trait = calm
+			add_trait = lustful
+			add_trait = education_intrigue_4
 			bci_lust_effect = yes
 		}
 	}
