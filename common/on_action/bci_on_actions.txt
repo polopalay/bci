@@ -2,6 +2,17 @@
 	on_actions = {
 		bci_viet_ruler_on_action
 		bci_viet_health_on_action
+		bci_viet_ai_on_action
+	}
+}
+
+# Shared gate of the yearly Viet AI on_actions below.
+bci_viet_ai_on_action = {
+	trigger = {
+		is_ai = yes
+		culture = culture:viet
+	}
+	on_actions = {
 		bci_viet_trait_on_action
 		bci_viet_betrothal_on_action
 		bci_viet_wife_on_action
@@ -40,8 +51,6 @@ bci_viet_health_on_action = {
 
 bci_viet_trait_on_action = {
 	trigger = {
-		culture = culture:viet
-		is_ai = yes
 		is_adult = yes
 		age <= 24
 	}
@@ -98,8 +107,6 @@ bci_viet_trait_on_action = {
 
 bci_viet_betrothal_on_action = {
 	trigger = {
-		culture = culture:viet
-		is_ai = yes
 		is_female = no
 		is_adult = no
 		age >= 8
@@ -115,25 +122,20 @@ bci_viet_betrothal_on_action = {
 			gender_female_chance = 100
 			save_scope_as = bci_betrothal_target
 		}
+		create_betrothal = scope:bci_betrothal_target
 		if = {
-			limit = { exists = scope:bci_betrothal_target }
-			create_betrothal = scope:bci_betrothal_target
-			if = {
-				limit = { is_ruler = yes NOT = { highest_held_title_tier = tier_barony } }
-				add_courtier = scope:bci_betrothal_target
-			}
-			else_if = {
-				limit = { liege ?= { is_ruler = yes NOT = { highest_held_title_tier = tier_barony } } }
-				liege = { add_courtier = scope:bci_betrothal_target }
-			}
+			limit = { is_ruler = yes NOT = { highest_held_title_tier = tier_barony } }
+			add_courtier = scope:bci_betrothal_target
+		}
+		else_if = {
+			limit = { liege ?= { is_ruler = yes NOT = { highest_held_title_tier = tier_barony } } }
+			liege = { add_courtier = scope:bci_betrothal_target }
 		}
 	}	
 }
 
 bci_viet_wife_on_action = {
 	trigger = {
-		culture = culture:viet
-		is_ai = yes
 		is_female = no
 		is_adult = yes
 		age <= 50

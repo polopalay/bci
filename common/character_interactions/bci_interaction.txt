@@ -51,7 +51,6 @@ bci_switch_character = {
 	common_interaction = yes
 	auto_accept = yes
 	use_diplomatic_range = no
-	common_interaction = yes
 	ignores_pending_interaction_block = yes
 
 	is_shown = {
@@ -314,7 +313,6 @@ bci_child = {
 			is_ai = no
 		}
 		scope:recipient = {
-			is_adult = yes
 			age >= 18
 		}
 	}
