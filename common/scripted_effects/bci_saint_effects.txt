@@ -1,0 +1,28 @@
+﻿bci_grant_saint_county_effect = {
+	if = {
+		limit = {
+			exists = character:$SAINT$
+			character:$SAINT$ = { is_alive = yes }
+			title:$COUNTY$.holder ?= character:7757
+		}
+		create_title_and_vassal_change = { type = granted save_scope_as = change add_claim_on_loss = no }
+		title:$COUNTY$ = { change_title_holder = { holder = character:$SAINT$ change = scope:change } }
+		resolve_title_and_vassal_change = scope:change
+		character:$SAINT$ = {
+			if = {
+				limit = { has_government = landless_adventurer_government }
+				change_government = feudal_government
+			}
+			# The landless camp is duchy tier, like Matilda's title: drop it before vassalizing.
+			every_held_title = {
+				limit = { is_landless_type_title = yes }
+				save_temporary_scope_as = saint_camp
+				prev = { destroy_title = scope:saint_camp }
+			}
+		}
+		create_title_and_vassal_change = { type = swear_fealty save_scope_as = fealty add_claim_on_loss = no }
+		character:$SAINT$ = { change_liege = { liege = character:7757 change = scope:fealty } }
+		resolve_title_and_vassal_change = scope:fealty
+		character:$SAINT$ = { set_character_faith = faith:adamites }
+	}
+}

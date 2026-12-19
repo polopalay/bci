@@ -149,8 +149,13 @@ bci_lust_effect = {
 	#set_immortal_age = 20
 	add_character_modifier = bci_long_life
 	add_character_modifier = bci_might
-	add_trait = fecund
-	add_trait = strong
+	#add_trait = fecund
+	#add_trait = strong
+	add_prowess_skill = 10
+	add_martial_skill = 10
+	add_diplomacy_skill = 10
+	add_intrigue_skill = 10
+	add_stewardship_skill = 10
 	add_trait = physique_good_3
 
 	if = {
@@ -165,6 +170,19 @@ bci_lust_effect = {
 			}
 		}
 		set_personal_tenet = tenet_carnal_exaltation
+	}
+	if = {
+		limit = {
+			free_personal_tenet_slots > 0
+			NOT = { has_personal_tenet = tenet_hedonistic }
+			root.rite = {
+				has_at_least_tenet_status = {
+					tenet = tenet_hedonistic
+					status = known
+				}
+			}
+		}
+		set_personal_tenet = tenet_hedonistic
 	}
 	if = {
 		limit = {

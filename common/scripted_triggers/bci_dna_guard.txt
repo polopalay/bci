@@ -540,7 +540,6 @@ bci_protected_dna_12_trigger = {
 		this = character:viet_ly_10
 		this = character:violence_character
 		this = character:wolf_1
-		this = character:sb_lilith
 		this = character:70292
 		this = character:73927
 		this = character:73814

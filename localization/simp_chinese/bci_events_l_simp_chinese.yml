@@ -9,8 +9,6 @@
  bci_add_legitimacy: "+1000 $game_concept_legitimacy$"
  bci_add_weight: "+10 $RULER_DESIGNER_WEIGHT_LABEL$"
  bci_sub_weight: "-10 $RULER_DESIGNER_WEIGHT_LABEL$"
- bci_add_age: "+1岁"
- bci_sub_age: "-1岁"
  bci_change_religion: "更改$game_concept_religion$"
  bci_change_culture: "更改$game_concept_culture$"
  bci_events.end: "结束"

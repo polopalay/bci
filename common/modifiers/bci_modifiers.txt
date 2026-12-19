@@ -20,6 +20,7 @@ bci_might = {
 	icon = bci_positive
 	health = 3
 	negate_health_penalty_add = 3
+	accolades = 2
 	diplomacy = 10
 	martial = 10
 	stewardship = 10

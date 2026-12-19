@@ -115,13 +115,17 @@ bci_viet_betrothal_on_action = {
 			gender_female_chance = 100
 			save_scope_as = bci_betrothal_target
 		}
-		create_betrothal = scope:bci_betrothal_target
 		if = {
-			limit = { is_ruler = yes }
-			add_courtier = scope:bci_betrothal_target
-		}
-		else = {
-			liege = { add_courtier = scope:bci_betrothal_target }
+			limit = { exists = scope:bci_betrothal_target }
+			create_betrothal = scope:bci_betrothal_target
+			if = {
+				limit = { is_ruler = yes NOT = { highest_held_title_tier = tier_barony } }
+				add_courtier = scope:bci_betrothal_target
+			}
+			else_if = {
+				limit = { liege ?= { is_ruler = yes NOT = { highest_held_title_tier = tier_barony } } }
+				liege = { add_courtier = scope:bci_betrothal_target }
+			}
 		}
 	}	
 }
@@ -154,7 +158,7 @@ bci_viet_wife_on_action = {
 }
 
 on_game_start = {
-	on_actions = { bci_adamites_doctrines_on_action }
+	on_actions = { bci_adamites_doctrines_on_action bci_saint_counties_on_action }
 }
 
 bci_adamites_doctrines_on_action = {
@@ -166,9 +170,27 @@ bci_adamites_doctrines_on_action = {
 			add_doctrine = doctrine_clerical_marriage_allowed
 			remove_doctrine = doctrine_clerical_function_alms_and_pacification
 			add_doctrine = doctrine_clerical_function_recruitment
-			remove_doctrine = doctrine_alcohol_highborn_only
-			remove_doctrine = special_doctrine_alcohol_forbidden
-			add_doctrine = doctrine_alcohol_permitted
+			if = {
+				limit = { has_doctrine = doctrine_alcohol_highborn_only }
+				remove_doctrine = doctrine_alcohol_highborn_only
+			}
+			if = {
+				limit = { has_doctrine = special_doctrine_alcohol_forbidden }
+				remove_doctrine = special_doctrine_alcohol_forbidden
+			}
+			if = {
+				limit = { NOT = { has_doctrine = doctrine_alcohol_permitted } }
+				add_doctrine = doctrine_alcohol_permitted
+			}
 		}
+	}
+}
+
+# 1066: Jeanne gets Mantua and Catarina gets Brescia from Matilda (character:7757), as her vassals.
+# Skipped when demonic (which defines them) is not loaded, or Matilda does not hold the county.
+bci_saint_counties_on_action = {
+	effect = {
+		bci_grant_saint_county_effect = { SAINT = jeanne_character COUNTY = c_mantua }
+		bci_grant_saint_county_effect = { SAINT = catarina_character COUNTY = c_brescia }
 	}
 }
