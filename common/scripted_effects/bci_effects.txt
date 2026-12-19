@@ -88,50 +88,17 @@
 	remove_trait = kinslayer_1
 	remove_trait = kinslayer_2
 	remove_trait = kinslayer_3
-	if = {
-		limit = { has_character_modifier = rejected_from_marriage_bed_modifier }
-		remove_character_modifier = rejected_from_marriage_bed_modifier
-	}
-	if = {
-		limit = { has_character_modifier = dr_seal }
-		remove_character_modifier = dr_seal
-	}
-	if = {
-		limit = { has_character_modifier = dr_debuff }
-		remove_character_modifier = dr_debuff
-	}
-	if = {
-		limit = { has_character_modifier = stanky_modifier }
-		remove_character_modifier = stanky_modifier
-	}
-	if = {
-		limit = { has_character_modifier = confused_modifier }
-		remove_character_modifier = confused_modifier
-	}
-	if = {
-		limit = { has_character_modifier = stress_smelling_of_sweat }
-		remove_character_modifier = stress_smelling_of_sweat
-	}
-	if = {
-		limit = { has_character_modifier = party_baron_murdered_the_joy_of_life_modifier }
-		remove_character_modifier = party_baron_murdered_the_joy_of_life_modifier
-	}
-	if = {
-		limit = { has_character_modifier = totally_lost_modifier }
-		remove_character_modifier = totally_lost_modifier
-	}
-	if = {
-		limit = { has_character_modifier = bad_omen_modifier }
-		remove_character_modifier = bad_omen_modifier
-	}
-	if = {
-		limit = { has_character_modifier = lost_in_lust_modifier }
-		remove_character_modifier = lost_in_lust_modifier
-	}
-	if = {
-		limit = { has_character_modifier = intrigue_starved_and_deprived_modifier }
-		remove_character_modifier = intrigue_starved_and_deprived_modifier
-	}
+	remove_character_modifier = rejected_from_marriage_bed_modifier
+	remove_character_modifier = dr_seal
+	remove_character_modifier = dr_debuff
+	remove_character_modifier = stanky_modifier
+	remove_character_modifier = confused_modifier
+	remove_character_modifier = stress_smelling_of_sweat
+	remove_character_modifier = party_baron_murdered_the_joy_of_life_modifier
+	remove_character_modifier = totally_lost_modifier
+	remove_character_modifier = bad_omen_modifier
+	remove_character_modifier = lost_in_lust_modifier
+	remove_character_modifier = intrigue_starved_and_deprived_modifier
 	if = {
 		limit = {
 			OR = {
@@ -158,58 +125,10 @@ bci_lust_effect = {
 	add_stewardship_skill = 10
 	add_trait = physique_good_3
 
-	if = {
-		limit = {
-			free_personal_tenet_slots > 0
-			NOT = { has_personal_tenet = tenet_carnal_exaltation }
-			root.rite = {
-				has_at_least_tenet_status = {
-					tenet = tenet_carnal_exaltation
-					status = known
-				}
-			}
-		}
-		set_personal_tenet = tenet_carnal_exaltation
-	}
-	if = {
-		limit = {
-			free_personal_tenet_slots > 0
-			NOT = { has_personal_tenet = tenet_hedonistic }
-			root.rite = {
-				has_at_least_tenet_status = {
-					tenet = tenet_hedonistic
-					status = known
-				}
-			}
-		}
-		set_personal_tenet = tenet_hedonistic
-	}
-	if = {
-		limit = {
-			free_personal_tenet_slots > 0
-			NOT = { has_personal_tenet = tenet_polyamory }
-			root.rite = {
-				has_at_least_tenet_status = {
-					tenet = tenet_polyamory
-					status = known
-				}
-			}
-		}
-		set_personal_tenet = tenet_polyamory
-	}
-	if = {
-		limit = {
-			free_personal_tenet_slots > 0
-			NOT = { has_personal_tenet = tenet_natural_primitivism }
-			root.rite = {
-				has_at_least_tenet_status = {
-					tenet = tenet_natural_primitivism
-					status = known
-				}
-			}
-		}
-		set_personal_tenet = tenet_natural_primitivism
-	}
+	bci_set_personal_tenet_if_known_effect = { TENET = tenet_carnal_exaltation }
+	bci_set_personal_tenet_if_known_effect = { TENET = tenet_hedonistic }
+	bci_set_personal_tenet_if_known_effect = { TENET = tenet_polyamory }
+	bci_set_personal_tenet_if_known_effect = { TENET = tenet_natural_primitivism }
 }
 
 # Cheat menu helpers. All act on the character being edited (scope:currency_scope).
@@ -258,5 +177,22 @@ bci_heal_selected_modifier_effect = {
 	if = {
 		limit = { scope:$T$ = yes }
 		remove_character_modifier = $T$
+	}
+}
+
+# Sets TENET as a personal tenet when a slot is free and root's rite knows it.
+bci_set_personal_tenet_if_known_effect = {
+	if = {
+		limit = {
+			free_personal_tenet_slots > 0
+			NOT = { has_personal_tenet = $TENET$ }
+			root.rite = {
+				has_at_least_tenet_status = {
+					tenet = $TENET$
+					status = known
+				}
+			}
+		}
+		set_personal_tenet = $TENET$
 	}
 }
