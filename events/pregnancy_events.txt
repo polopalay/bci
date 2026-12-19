@@ -1457,6 +1457,7 @@ pregnancy.5002 = {
 
 	trigger = {
 		scope:mother = {
+			is_alive = yes
 			is_pregnant = yes
 		}
 	}
