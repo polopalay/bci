@@ -132,10 +132,6 @@ bci_lust_effect = {
 }
 
 # Cheat menu helpers. All act on the character being edited (scope:currency_scope).
-bci_copy_dna_effect = {
-	scope:currency_scope = { copy_inheritable_appearance_from = $CHAR$ }
-}
-
 bci_toggle_nickname_effect = {
 	scope:currency_scope = {
 		if = {

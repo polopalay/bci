@@ -13914,13 +13914,13 @@ bci_events.9000 = {
 	option = {
 		name = bci_dna_175030
 		trigger = { bci_dna_source_trigger = { CHAR = character:175030 } }
-		bci_copy_dna_effect = { CHAR = character:175030 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:175030 }
 		trigger_event = bci_events.9000
 	}
 	option = {
 		name = bci_dna_189226
 		trigger = { bci_dna_source_trigger = { CHAR = character:189226 } }
-		bci_copy_dna_effect = { CHAR = character:189226 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:189226 }
 		trigger_event = bci_events.9000
 	}
 	option = {
@@ -13948,43 +13948,43 @@ bci_events.9001 = {
 	option = {
 		name = bci_dna_7987
 		trigger = { bci_dna_source_trigger = { CHAR = character:7987 } }
-		bci_copy_dna_effect = { CHAR = character:7987 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:7987 }
 		trigger_event = bci_events.9001
 	}
 	option = {
 		name = bci_dna_70292
 		trigger = { bci_dna_source_trigger = { CHAR = character:70292 } }
-		bci_copy_dna_effect = { CHAR = character:70292 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:70292 }
 		trigger_event = bci_events.9001
 	}
 	option = {
 		name = bci_dna_306003
 		trigger = { bci_dna_source_trigger = { CHAR = character:306003 } }
-		bci_copy_dna_effect = { CHAR = character:306003 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:306003 }
 		trigger_event = bci_events.9001
 	}
 	option = {
 		name = bci_dna_6878
 		trigger = { bci_dna_source_trigger = { CHAR = character:6878 } }
-		bci_copy_dna_effect = { CHAR = character:6878 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:6878 }
 		trigger_event = bci_events.9001
 	}
 	option = {
 		name = bci_dna_azariqa_0009
 		trigger = { bci_dna_source_trigger = { CHAR = character:azariqa_0009 } }
-		bci_copy_dna_effect = { CHAR = character:azariqa_0009 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:azariqa_0009 }
 		trigger_event = bci_events.9001
 	}
 	option = {
 		name = bci_dna_earlyburman001
 		trigger = { bci_dna_source_trigger = { CHAR = character:earlyburman001 } }
-		bci_copy_dna_effect = { CHAR = character:earlyburman001 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:earlyburman001 }
 		trigger_event = bci_events.9001
 	}
 	option = {
 		name = bci_dna_73957
 		trigger = { bci_dna_source_trigger = { CHAR = character:73957 } }
-		bci_copy_dna_effect = { CHAR = character:73957 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:73957 }
 		trigger_event = bci_events.9001
 	}
 	option = {
@@ -14012,43 +14012,43 @@ bci_events.9002 = {
 	option = {
 		name = bci_dna_1000230509
 		trigger = { bci_dna_source_trigger = { CHAR = character:1000230509 } }
-		bci_copy_dna_effect = { CHAR = character:1000230509 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1000230509 }
 		trigger_event = bci_events.9002
 	}
 	option = {
 		name = bci_dna_khmer_varman_9
 		trigger = { bci_dna_source_trigger = { CHAR = character:khmer_varman_9 } }
-		bci_copy_dna_effect = { CHAR = character:khmer_varman_9 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:khmer_varman_9 }
 		trigger_event = bci_events.9002
 	}
 	option = {
 		name = bci_dna_163065
 		trigger = { bci_dna_source_trigger = { CHAR = character:163065 } }
-		bci_copy_dna_effect = { CHAR = character:163065 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:163065 }
 		trigger_event = bci_events.9002
 	}
 	option = {
 		name = bci_dna_han_3310
 		trigger = { bci_dna_source_trigger = { CHAR = character:han_3310 } }
-		bci_copy_dna_effect = { CHAR = character:han_3310 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:han_3310 }
 		trigger_event = bci_events.9002
 	}
 	option = {
 		name = bci_dna_6839
 		trigger = { bci_dna_source_trigger = { CHAR = character:6839 } }
-		bci_copy_dna_effect = { CHAR = character:6839 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:6839 }
 		trigger_event = bci_events.9002
 	}
 	option = {
 		name = bci_dna_73683
 		trigger = { bci_dna_source_trigger = { CHAR = character:73683 } }
-		bci_copy_dna_effect = { CHAR = character:73683 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:73683 }
 		trigger_event = bci_events.9002
 	}
 	option = {
 		name = bci_dna_90104
 		trigger = { bci_dna_source_trigger = { CHAR = character:90104 } }
-		bci_copy_dna_effect = { CHAR = character:90104 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:90104 }
 		trigger_event = bci_events.9002
 	}
 	option = {
@@ -14076,43 +14076,43 @@ bci_events.9003 = {
 	option = {
 		name = bci_dna_163103
 		trigger = { bci_dna_source_trigger = { CHAR = character:163103 } }
-		bci_copy_dna_effect = { CHAR = character:163103 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:163103 }
 		trigger_event = bci_events.9003
 	}
 	option = {
 		name = bci_dna_82235
 		trigger = { bci_dna_source_trigger = { CHAR = character:82235 } }
-		bci_copy_dna_effect = { CHAR = character:82235 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:82235 }
 		trigger_event = bci_events.9003
 	}
 	option = {
 		name = bci_dna_306009
 		trigger = { bci_dna_source_trigger = { CHAR = character:306009 } }
-		bci_copy_dna_effect = { CHAR = character:306009 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:306009 }
 		trigger_event = bci_events.9003
 	}
 	option = {
 		name = bci_dna_145201
 		trigger = { bci_dna_source_trigger = { CHAR = character:145201 } }
-		bci_copy_dna_effect = { CHAR = character:145201 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:145201 }
 		trigger_event = bci_events.9003
 	}
 	option = {
 		name = bci_dna_163108
 		trigger = { bci_dna_source_trigger = { CHAR = character:163108 } }
-		bci_copy_dna_effect = { CHAR = character:163108 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:163108 }
 		trigger_event = bci_events.9003
 	}
 	option = {
 		name = bci_dna_dayak_segara_11
 		trigger = { bci_dna_source_trigger = { CHAR = character:dayak_segara_11 } }
-		bci_copy_dna_effect = { CHAR = character:dayak_segara_11 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:dayak_segara_11 }
 		trigger_event = bci_events.9003
 	}
 	option = {
 		name = bci_dna_175080
 		trigger = { bci_dna_source_trigger = { CHAR = character:175080 } }
-		bci_copy_dna_effect = { CHAR = character:175080 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:175080 }
 		trigger_event = bci_events.9003
 	}
 	option = {
@@ -14140,43 +14140,43 @@ bci_events.9004 = {
 	option = {
 		name = bci_dna_40605
 		trigger = { bci_dna_source_trigger = { CHAR = character:40605 } }
-		bci_copy_dna_effect = { CHAR = character:40605 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:40605 }
 		trigger_event = bci_events.9004
 	}
 	option = {
 		name = bci_dna_42018
 		trigger = { bci_dna_source_trigger = { CHAR = character:42018 } }
-		bci_copy_dna_effect = { CHAR = character:42018 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:42018 }
 		trigger_event = bci_events.9004
 	}
 	option = {
 		name = bci_dna_45108
 		trigger = { bci_dna_source_trigger = { CHAR = character:45108 } }
-		bci_copy_dna_effect = { CHAR = character:45108 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:45108 }
 		trigger_event = bci_events.9004
 	}
 	option = {
 		name = bci_dna_159458
 		trigger = { bci_dna_source_trigger = { CHAR = character:159458 } }
-		bci_copy_dna_effect = { CHAR = character:159458 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:159458 }
 		trigger_event = bci_events.9004
 	}
 	option = {
 		name = bci_dna_163096
 		trigger = { bci_dna_source_trigger = { CHAR = character:163096 } }
-		bci_copy_dna_effect = { CHAR = character:163096 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:163096 }
 		trigger_event = bci_events.9004
 	}
 	option = {
 		name = bci_dna_163099
 		trigger = { bci_dna_source_trigger = { CHAR = character:163099 } }
-		bci_copy_dna_effect = { CHAR = character:163099 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:163099 }
 		trigger_event = bci_events.9004
 	}
 	option = {
 		name = bci_dna_haripunjaya_ruler_7
 		trigger = { bci_dna_source_trigger = { CHAR = character:haripunjaya_ruler_7 } }
-		bci_copy_dna_effect = { CHAR = character:haripunjaya_ruler_7 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:haripunjaya_ruler_7 }
 		trigger_event = bci_events.9004
 	}
 	option = {
@@ -14204,43 +14204,43 @@ bci_events.9005 = {
 	option = {
 		name = bci_dna_161555
 		trigger = { bci_dna_source_trigger = { CHAR = character:161555 } }
-		bci_copy_dna_effect = { CHAR = character:161555 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:161555 }
 		trigger_event = bci_events.9005
 	}
 	option = {
 		name = bci_dna_244004
 		trigger = { bci_dna_source_trigger = { CHAR = character:244004 } }
-		bci_copy_dna_effect = { CHAR = character:244004 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:244004 }
 		trigger_event = bci_events.9005
 	}
 	option = {
 		name = bci_dna_han_3641
 		trigger = { bci_dna_source_trigger = { CHAR = character:han_3641 } }
-		bci_copy_dna_effect = { CHAR = character:han_3641 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:han_3641 }
 		trigger_event = bci_events.9005
 	}
 	option = {
 		name = bci_dna_73958
 		trigger = { bci_dna_source_trigger = { CHAR = character:73958 } }
-		bci_copy_dna_effect = { CHAR = character:73958 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:73958 }
 		trigger_event = bci_events.9005
 	}
 	option = {
 		name = bci_dna_145646
 		trigger = { bci_dna_source_trigger = { CHAR = character:145646 } }
-		bci_copy_dna_effect = { CHAR = character:145646 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:145646 }
 		trigger_event = bci_events.9005
 	}
 	option = {
 		name = bci_dna_167813
 		trigger = { bci_dna_source_trigger = { CHAR = character:167813 } }
-		bci_copy_dna_effect = { CHAR = character:167813 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:167813 }
 		trigger_event = bci_events.9005
 	}
 	option = {
 		name = bci_dna_167894
 		trigger = { bci_dna_source_trigger = { CHAR = character:167894 } }
-		bci_copy_dna_effect = { CHAR = character:167894 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:167894 }
 		trigger_event = bci_events.9005
 	}
 	option = {
@@ -14268,43 +14268,43 @@ bci_events.9006 = {
 	option = {
 		name = bci_dna_163115
 		trigger = { bci_dna_source_trigger = { CHAR = character:163115 } }
-		bci_copy_dna_effect = { CHAR = character:163115 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:163115 }
 		trigger_event = bci_events.9006
 	}
 	option = {
 		name = bci_dna_bookmark_huang_chao
 		trigger = { bci_dna_source_trigger = { CHAR = character:bookmark_huang_chao } }
-		bci_copy_dna_effect = { CHAR = character:bookmark_huang_chao }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:bookmark_huang_chao }
 		trigger_event = bci_events.9006
 	}
 	option = {
 		name = bci_dna_1700
 		trigger = { bci_dna_source_trigger = { CHAR = character:1700 } }
-		bci_copy_dna_effect = { CHAR = character:1700 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1700 }
 		trigger_event = bci_events.9006
 	}
 	option = {
 		name = bci_dna_144998
 		trigger = { bci_dna_source_trigger = { CHAR = character:144998 } }
-		bci_copy_dna_effect = { CHAR = character:144998 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:144998 }
 		trigger_event = bci_events.9006
 	}
 	option = {
 		name = bci_dna_li_674E_zhuye_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:li_674E_zhuye_1 } }
-		bci_copy_dna_effect = { CHAR = character:li_674E_zhuye_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:li_674E_zhuye_1 }
 		trigger_event = bci_events.9006
 	}
 	option = {
 		name = bci_dna_danis0007
 		trigger = { bci_dna_source_trigger = { CHAR = character:danis0007 } }
-		bci_copy_dna_effect = { CHAR = character:danis0007 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:danis0007 }
 		trigger_event = bci_events.9006
 	}
 	option = {
 		name = bci_dna_90105
 		trigger = { bci_dna_source_trigger = { CHAR = character:90105 } }
-		bci_copy_dna_effect = { CHAR = character:90105 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:90105 }
 		trigger_event = bci_events.9006
 	}
 	option = {
@@ -14332,43 +14332,43 @@ bci_events.9007 = {
 	option = {
 		name = bci_dna_33358
 		trigger = { bci_dna_source_trigger = { CHAR = character:33358 } }
-		bci_copy_dna_effect = { CHAR = character:33358 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:33358 }
 		trigger_event = bci_events.9007
 	}
 	option = {
 		name = bci_dna_70150
 		trigger = { bci_dna_source_trigger = { CHAR = character:70150 } }
-		bci_copy_dna_effect = { CHAR = character:70150 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:70150 }
 		trigger_event = bci_events.9007
 	}
 	option = {
 		name = bci_dna_163100
 		trigger = { bci_dna_source_trigger = { CHAR = character:163100 } }
-		bci_copy_dna_effect = { CHAR = character:163100 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:163100 }
 		trigger_event = bci_events.9007
 	}
 	option = {
 		name = bci_dna_163101
 		trigger = { bci_dna_source_trigger = { CHAR = character:163101 } }
-		bci_copy_dna_effect = { CHAR = character:163101 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:163101 }
 		trigger_event = bci_events.9007
 	}
 	option = {
 		name = bci_dna_163110
 		trigger = { bci_dna_source_trigger = { CHAR = character:163110 } }
-		bci_copy_dna_effect = { CHAR = character:163110 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:163110 }
 		trigger_event = bci_events.9007
 	}
 	option = {
 		name = bci_dna_168147
 		trigger = { bci_dna_source_trigger = { CHAR = character:168147 } }
-		bci_copy_dna_effect = { CHAR = character:168147 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:168147 }
 		trigger_event = bci_events.9007
 	}
 	option = {
 		name = bci_dna_306011
 		trigger = { bci_dna_source_trigger = { CHAR = character:306011 } }
-		bci_copy_dna_effect = { CHAR = character:306011 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:306011 }
 		trigger_event = bci_events.9007
 	}
 	option = {
@@ -14396,43 +14396,43 @@ bci_events.9008 = {
 	option = {
 		name = bci_dna_168137
 		trigger = { bci_dna_source_trigger = { CHAR = character:168137 } }
-		bci_copy_dna_effect = { CHAR = character:168137 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:168137 }
 		trigger_event = bci_events.9008
 	}
 	option = {
 		name = bci_dna_251187
 		trigger = { bci_dna_source_trigger = { CHAR = character:251187 } }
-		bci_copy_dna_effect = { CHAR = character:251187 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:251187 }
 		trigger_event = bci_events.9008
 	}
 	option = {
 		name = bci_dna_1230316
 		trigger = { bci_dna_source_trigger = { CHAR = character:1230316 } }
-		bci_copy_dna_effect = { CHAR = character:1230316 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1230316 }
 		trigger_event = bci_events.9008
 	}
 	option = {
 		name = bci_dna_extra_habbaris_3
 		trigger = { bci_dna_source_trigger = { CHAR = character:extra_habbaris_3 } }
-		bci_copy_dna_effect = { CHAR = character:extra_habbaris_3 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:extra_habbaris_3 }
 		trigger_event = bci_events.9008
 	}
 	option = {
 		name = bci_dna_90123
 		trigger = { bci_dna_source_trigger = { CHAR = character:90123 } }
-		bci_copy_dna_effect = { CHAR = character:90123 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:90123 }
 		trigger_event = bci_events.9008
 	}
 	option = {
 		name = bci_dna_100500
 		trigger = { bci_dna_source_trigger = { CHAR = character:100500 } }
-		bci_copy_dna_effect = { CHAR = character:100500 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:100500 }
 		trigger_event = bci_events.9008
 	}
 	option = {
 		name = bci_dna_306004
 		trigger = { bci_dna_source_trigger = { CHAR = character:306004 } }
-		bci_copy_dna_effect = { CHAR = character:306004 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:306004 }
 		trigger_event = bci_events.9008
 	}
 	option = {
@@ -14460,43 +14460,43 @@ bci_events.9009 = {
 	option = {
 		name = bci_dna_6811
 		trigger = { bci_dna_source_trigger = { CHAR = character:6811 } }
-		bci_copy_dna_effect = { CHAR = character:6811 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:6811 }
 		trigger_event = bci_events.9009
 	}
 	option = {
 		name = bci_dna_45105
 		trigger = { bci_dna_source_trigger = { CHAR = character:45105 } }
-		bci_copy_dna_effect = { CHAR = character:45105 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:45105 }
 		trigger_event = bci_events.9009
 	}
 	option = {
 		name = bci_dna_159136
 		trigger = { bci_dna_source_trigger = { CHAR = character:159136 } }
-		bci_copy_dna_effect = { CHAR = character:159136 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:159136 }
 		trigger_event = bci_events.9009
 	}
 	option = {
 		name = bci_dna_163111
 		trigger = { bci_dna_source_trigger = { CHAR = character:163111 } }
-		bci_copy_dna_effect = { CHAR = character:163111 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:163111 }
 		trigger_event = bci_events.9009
 	}
 	option = {
 		name = bci_dna_306010
 		trigger = { bci_dna_source_trigger = { CHAR = character:306010 } }
-		bci_copy_dna_effect = { CHAR = character:306010 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:306010 }
 		trigger_event = bci_events.9009
 	}
 	option = {
 		name = bci_dna_73759
 		trigger = { bci_dna_source_trigger = { CHAR = character:73759 } }
-		bci_copy_dna_effect = { CHAR = character:73759 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:73759 }
 		trigger_event = bci_events.9009
 	}
 	option = {
 		name = bci_dna_korean_gim_silla_33
 		trigger = { bci_dna_source_trigger = { CHAR = character:korean_gim_silla_33 } }
-		bci_copy_dna_effect = { CHAR = character:korean_gim_silla_33 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:korean_gim_silla_33 }
 		trigger_event = bci_events.9009
 	}
 	option = {
@@ -14524,43 +14524,43 @@ bci_events.9010 = {
 	option = {
 		name = bci_dna_7627
 		trigger = { bci_dna_source_trigger = { CHAR = character:7627 } }
-		bci_copy_dna_effect = { CHAR = character:7627 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:7627 }
 		trigger_event = bci_events.9010
 	}
 	option = {
 		name = bci_dna_163157
 		trigger = { bci_dna_source_trigger = { CHAR = character:163157 } }
-		bci_copy_dna_effect = { CHAR = character:163157 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:163157 }
 		trigger_event = bci_events.9010
 	}
 	option = {
 		name = bci_dna_306020
 		trigger = { bci_dna_source_trigger = { CHAR = character:306020 } }
-		bci_copy_dna_effect = { CHAR = character:306020 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:306020 }
 		trigger_event = bci_events.9010
 	}
 	option = {
 		name = bci_dna_6863
 		trigger = { bci_dna_source_trigger = { CHAR = character:6863 } }
-		bci_copy_dna_effect = { CHAR = character:6863 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:6863 }
 		trigger_event = bci_events.9010
 	}
 	option = {
 		name = bci_dna_7945
 		trigger = { bci_dna_source_trigger = { CHAR = character:7945 } }
-		bci_copy_dna_effect = { CHAR = character:7945 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:7945 }
 		trigger_event = bci_events.9010
 	}
 	option = {
 		name = bci_dna_40606
 		trigger = { bci_dna_source_trigger = { CHAR = character:40606 } }
-		bci_copy_dna_effect = { CHAR = character:40606 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:40606 }
 		trigger_event = bci_events.9010
 	}
 	option = {
 		name = bci_dna_71908
 		trigger = { bci_dna_source_trigger = { CHAR = character:71908 } }
-		bci_copy_dna_effect = { CHAR = character:71908 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:71908 }
 		trigger_event = bci_events.9010
 	}
 	option = {
@@ -14588,37 +14588,37 @@ bci_events.9011 = {
 	option = {
 		name = bci_dna_73783
 		trigger = { bci_dna_source_trigger = { CHAR = character:73783 } }
-		bci_copy_dna_effect = { CHAR = character:73783 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:73783 }
 		trigger_event = bci_events.9011
 	}
 	option = {
 		name = bci_dna_73815
 		trigger = { bci_dna_source_trigger = { CHAR = character:73815 } }
-		bci_copy_dna_effect = { CHAR = character:73815 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:73815 }
 		trigger_event = bci_events.9011
 	}
 	option = {
 		name = bci_dna_andalusian0095
 		trigger = { bci_dna_source_trigger = { CHAR = character:andalusian0095 } }
-		bci_copy_dna_effect = { CHAR = character:andalusian0095 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:andalusian0095 }
 		trigger_event = bci_events.9011
 	}
 	option = {
 		name = bci_dna_6448
 		trigger = { bci_dna_source_trigger = { CHAR = character:6448 } }
-		bci_copy_dna_effect = { CHAR = character:6448 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:6448 }
 		trigger_event = bci_events.9011
 	}
 	option = {
 		name = bci_dna_6880
 		trigger = { bci_dna_source_trigger = { CHAR = character:6880 } }
-		bci_copy_dna_effect = { CHAR = character:6880 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:6880 }
 		trigger_event = bci_events.9011
 	}
 	option = {
 		name = bci_dna_73893
 		trigger = { bci_dna_source_trigger = { CHAR = character:73893 } }
-		bci_copy_dna_effect = { CHAR = character:73893 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:73893 }
 		trigger_event = bci_events.9011
 	}
 	option = {
@@ -14646,43 +14646,43 @@ bci_events.9012 = {
 	option = {
 		name = bci_dna_japanese_fujiwara_9
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_fujiwara_9 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_fujiwara_9 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_fujiwara_9 }
 		trigger_event = bci_events.9012
 	}
 	option = {
 		name = bci_dna_japanese_minamoto_seiwa_21
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_minamoto_seiwa_21 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_minamoto_seiwa_21 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_minamoto_seiwa_21 }
 		trigger_event = bci_events.9012
 	}
 	option = {
 		name = bci_dna_japanese_kiyohara_46
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_kiyohara_46 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_kiyohara_46 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_kiyohara_46 }
 		trigger_event = bci_events.9012
 	}
 	option = {
 		name = bci_dna_andalusian_0003
 		trigger = { bci_dna_source_trigger = { CHAR = character:andalusian_0003 } }
-		bci_copy_dna_effect = { CHAR = character:andalusian_0003 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:andalusian_0003 }
 		trigger_event = bci_events.9012
 	}
 	option = {
 		name = bci_dna_11030
 		trigger = { bci_dna_source_trigger = { CHAR = character:11030 } }
-		bci_copy_dna_effect = { CHAR = character:11030 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:11030 }
 		trigger_event = bci_events.9012
 	}
 	option = {
 		name = bci_dna_japanese_kiyohara_12
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_kiyohara_12 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_kiyohara_12 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_kiyohara_12 }
 		trigger_event = bci_events.9012
 	}
 	option = {
 		name = bci_dna_dali_duan_12
 		trigger = { bci_dna_source_trigger = { CHAR = character:dali_duan_12 } }
-		bci_copy_dna_effect = { CHAR = character:dali_duan_12 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:dali_duan_12 }
 		trigger_event = bci_events.9012
 	}
 	option = {
@@ -14710,43 +14710,43 @@ bci_events.9013 = {
 	option = {
 		name = bci_dna_724
 		trigger = { bci_dna_source_trigger = { CHAR = character:724 } }
-		bci_copy_dna_effect = { CHAR = character:724 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:724 }
 		trigger_event = bci_events.9013
 	}
 	option = {
 		name = bci_dna_burman001
 		trigger = { bci_dna_source_trigger = { CHAR = character:burman001 } }
-		bci_copy_dna_effect = { CHAR = character:burman001 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:burman001 }
 		trigger_event = bci_events.9013
 	}
 	option = {
 		name = bci_dna_1128
 		trigger = { bci_dna_source_trigger = { CHAR = character:1128 } }
-		bci_copy_dna_effect = { CHAR = character:1128 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1128 }
 		trigger_event = bci_events.9013
 	}
 	option = {
 		name = bci_dna_102531
 		trigger = { bci_dna_source_trigger = { CHAR = character:102531 } }
-		bci_copy_dna_effect = { CHAR = character:102531 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:102531 }
 		trigger_event = bci_events.9013
 	}
 	option = {
 		name = bci_dna_107511
 		trigger = { bci_dna_source_trigger = { CHAR = character:107511 } }
-		bci_copy_dna_effect = { CHAR = character:107511 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:107511 }
 		trigger_event = bci_events.9013
 	}
 	option = {
 		name = bci_dna_45035
 		trigger = { bci_dna_source_trigger = { CHAR = character:45035 } }
-		bci_copy_dna_effect = { CHAR = character:45035 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:45035 }
 		trigger_event = bci_events.9013
 	}
 	option = {
 		name = bci_dna_101515
 		trigger = { bci_dna_source_trigger = { CHAR = character:101515 } }
-		bci_copy_dna_effect = { CHAR = character:101515 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:101515 }
 		trigger_event = bci_events.9013
 	}
 	option = {
@@ -14774,43 +14774,43 @@ bci_events.9014 = {
 	option = {
 		name = bci_dna_han_7436
 		trigger = { bci_dna_source_trigger = { CHAR = character:han_7436 } }
-		bci_copy_dna_effect = { CHAR = character:han_7436 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:han_7436 }
 		trigger_event = bci_events.9014
 	}
 	option = {
 		name = bci_dna_122
 		trigger = { bci_dna_source_trigger = { CHAR = character:122 } }
-		bci_copy_dna_effect = { CHAR = character:122 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:122 }
 		trigger_event = bci_events.9014
 	}
 	option = {
 		name = bci_dna_1152
 		trigger = { bci_dna_source_trigger = { CHAR = character:1152 } }
-		bci_copy_dna_effect = { CHAR = character:1152 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1152 }
 		trigger_event = bci_events.9014
 	}
 	option = {
 		name = bci_dna_bear_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:bear_1 } }
-		bci_copy_dna_effect = { CHAR = character:bear_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:bear_1 }
 		trigger_event = bci_events.9014
 	}
 	option = {
 		name = bci_dna_3924
 		trigger = { bci_dna_source_trigger = { CHAR = character:3924 } }
-		bci_copy_dna_effect = { CHAR = character:3924 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:3924 }
 		trigger_event = bci_events.9014
 	}
 	option = {
 		name = bci_dna_110520
 		trigger = { bci_dna_source_trigger = { CHAR = character:110520 } }
-		bci_copy_dna_effect = { CHAR = character:110520 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:110520 }
 		trigger_event = bci_events.9014
 	}
 	option = {
 		name = bci_dna_japanese_kiyohara_15
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_kiyohara_15 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_kiyohara_15 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_kiyohara_15 }
 		trigger_event = bci_events.9014
 	}
 	option = {
@@ -14838,43 +14838,43 @@ bci_events.9015 = {
 	option = {
 		name = bci_dna_131
 		trigger = { bci_dna_source_trigger = { CHAR = character:131 } }
-		bci_copy_dna_effect = { CHAR = character:131 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:131 }
 		trigger_event = bci_events.9015
 	}
 	option = {
 		name = bci_dna_633
 		trigger = { bci_dna_source_trigger = { CHAR = character:633 } }
-		bci_copy_dna_effect = { CHAR = character:633 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:633 }
 		trigger_event = bci_events.9015
 	}
 	option = {
 		name = bci_dna_20289
 		trigger = { bci_dna_source_trigger = { CHAR = character:20289 } }
-		bci_copy_dna_effect = { CHAR = character:20289 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:20289 }
 		trigger_event = bci_events.9015
 	}
 	option = {
 		name = bci_dna_20829
 		trigger = { bci_dna_source_trigger = { CHAR = character:20829 } }
-		bci_copy_dna_effect = { CHAR = character:20829 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:20829 }
 		trigger_event = bci_events.9015
 	}
 	option = {
 		name = bci_dna_70076
 		trigger = { bci_dna_source_trigger = { CHAR = character:70076 } }
-		bci_copy_dna_effect = { CHAR = character:70076 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:70076 }
 		trigger_event = bci_events.9015
 	}
 	option = {
 		name = bci_dna_japanese_yamato_44
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_yamato_44 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_yamato_44 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_yamato_44 }
 		trigger_event = bci_events.9015
 	}
 	option = {
 		name = bci_dna_140
 		trigger = { bci_dna_source_trigger = { CHAR = character:140 } }
-		bci_copy_dna_effect = { CHAR = character:140 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:140 }
 		trigger_event = bci_events.9015
 	}
 	option = {
@@ -14902,43 +14902,43 @@ bci_events.9016 = {
 	option = {
 		name = bci_dna_1733
 		trigger = { bci_dna_source_trigger = { CHAR = character:1733 } }
-		bci_copy_dna_effect = { CHAR = character:1733 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1733 }
 		trigger_event = bci_events.9016
 	}
 	option = {
 		name = bci_dna_han_7897
 		trigger = { bci_dna_source_trigger = { CHAR = character:han_7897 } }
-		bci_copy_dna_effect = { CHAR = character:han_7897 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:han_7897 }
 		trigger_event = bci_events.9016
 	}
 	option = {
 		name = bci_dna_984
 		trigger = { bci_dna_source_trigger = { CHAR = character:984 } }
-		bci_copy_dna_effect = { CHAR = character:984 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:984 }
 		trigger_event = bci_events.9016
 	}
 	option = {
 		name = bci_dna_1132
 		trigger = { bci_dna_source_trigger = { CHAR = character:1132 } }
-		bci_copy_dna_effect = { CHAR = character:1132 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1132 }
 		trigger_event = bci_events.9016
 	}
 	option = {
 		name = bci_dna_20734
 		trigger = { bci_dna_source_trigger = { CHAR = character:20734 } }
-		bci_copy_dna_effect = { CHAR = character:20734 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:20734 }
 		trigger_event = bci_events.9016
 	}
 	option = {
 		name = bci_dna_100546
 		trigger = { bci_dna_source_trigger = { CHAR = character:100546 } }
-		bci_copy_dna_effect = { CHAR = character:100546 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:100546 }
 		trigger_event = bci_events.9016
 	}
 	option = {
 		name = bci_dna_144107
 		trigger = { bci_dna_source_trigger = { CHAR = character:144107 } }
-		bci_copy_dna_effect = { CHAR = character:144107 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:144107 }
 		trigger_event = bci_events.9016
 	}
 	option = {
@@ -14966,37 +14966,37 @@ bci_events.9017 = {
 	option = {
 		name = bci_dna_986
 		trigger = { bci_dna_source_trigger = { CHAR = character:986 } }
-		bci_copy_dna_effect = { CHAR = character:986 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:986 }
 		trigger_event = bci_events.9017
 	}
 	option = {
 		name = bci_dna_34220
 		trigger = { bci_dna_source_trigger = { CHAR = character:34220 } }
-		bci_copy_dna_effect = { CHAR = character:34220 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:34220 }
 		trigger_event = bci_events.9017
 	}
 	option = {
 		name = bci_dna_han_8052
 		trigger = { bci_dna_source_trigger = { CHAR = character:han_8052 } }
-		bci_copy_dna_effect = { CHAR = character:han_8052 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:han_8052 }
 		trigger_event = bci_events.9017
 	}
 	option = {
 		name = bci_dna_japanese_fujiwara_1122
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_fujiwara_1122 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_fujiwara_1122 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_fujiwara_1122 }
 		trigger_event = bci_events.9017
 	}
 	option = {
 		name = bci_dna_108501
 		trigger = { bci_dna_source_trigger = { CHAR = character:108501 } }
-		bci_copy_dna_effect = { CHAR = character:108501 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:108501 }
 		trigger_event = bci_events.9017
 	}
 	option = {
 		name = bci_dna_303226
 		trigger = { bci_dna_source_trigger = { CHAR = character:303226 } }
-		bci_copy_dna_effect = { CHAR = character:303226 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:303226 }
 		trigger_event = bci_events.9017
 	}
 	option = {
@@ -15024,43 +15024,43 @@ bci_events.9018 = {
 	option = {
 		name = bci_dna_123
 		trigger = { bci_dna_source_trigger = { CHAR = character:123 } }
-		bci_copy_dna_effect = { CHAR = character:123 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:123 }
 		trigger_event = bci_events.9018
 	}
 	option = {
 		name = bci_dna_japanese_minamoto_murakami_13
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_minamoto_murakami_13 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_minamoto_murakami_13 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_minamoto_murakami_13 }
 		trigger_event = bci_events.9018
 	}
 	option = {
 		name = bci_dna_su_82CF_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:su_82CF_1 } }
-		bci_copy_dna_effect = { CHAR = character:su_82CF_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:su_82CF_1 }
 		trigger_event = bci_events.9018
 	}
 	option = {
 		name = bci_dna_670
 		trigger = { bci_dna_source_trigger = { CHAR = character:670 } }
-		bci_copy_dna_effect = { CHAR = character:670 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:670 }
 		trigger_event = bci_events.9018
 	}
 	option = {
 		name = bci_dna_20858
 		trigger = { bci_dna_source_trigger = { CHAR = character:20858 } }
-		bci_copy_dna_effect = { CHAR = character:20858 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:20858 }
 		trigger_event = bci_events.9018
 	}
 	option = {
 		name = bci_dna_107501
 		trigger = { bci_dna_source_trigger = { CHAR = character:107501 } }
-		bci_copy_dna_effect = { CHAR = character:107501 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:107501 }
 		trigger_event = bci_events.9018
 	}
 	option = {
 		name = bci_dna_109610
 		trigger = { bci_dna_source_trigger = { CHAR = character:109610 } }
-		bci_copy_dna_effect = { CHAR = character:109610 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:109610 }
 		trigger_event = bci_events.9018
 	}
 	option = {
@@ -15088,43 +15088,43 @@ bci_events.9019 = {
 	option = {
 		name = bci_dna_1000230518
 		trigger = { bci_dna_source_trigger = { CHAR = character:1000230518 } }
-		bci_copy_dna_effect = { CHAR = character:1000230518 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1000230518 }
 		trigger_event = bci_events.9019
 	}
 	option = {
 		name = bci_dna_japanese_minamoto_seiwa_6
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_minamoto_seiwa_6 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_minamoto_seiwa_6 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_minamoto_seiwa_6 }
 		trigger_event = bci_events.9019
 	}
 	option = {
 		name = bci_dna_1123
 		trigger = { bci_dna_source_trigger = { CHAR = character:1123 } }
-		bci_copy_dna_effect = { CHAR = character:1123 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1123 }
 		trigger_event = bci_events.9019
 	}
 	option = {
 		name = bci_dna_20248
 		trigger = { bci_dna_source_trigger = { CHAR = character:20248 } }
-		bci_copy_dna_effect = { CHAR = character:20248 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:20248 }
 		trigger_event = bci_events.9019
 	}
 	option = {
 		name = bci_dna_108500
 		trigger = { bci_dna_source_trigger = { CHAR = character:108500 } }
-		bci_copy_dna_effect = { CHAR = character:108500 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:108500 }
 		trigger_event = bci_events.9019
 	}
 	option = {
 		name = bci_dna_fox_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:fox_1 } }
-		bci_copy_dna_effect = { CHAR = character:fox_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:fox_1 }
 		trigger_event = bci_events.9019
 	}
 	option = {
 		name = bci_dna_norman_crispin_06
 		trigger = { bci_dna_source_trigger = { CHAR = character:norman_crispin_06 } }
-		bci_copy_dna_effect = { CHAR = character:norman_crispin_06 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:norman_crispin_06 }
 		trigger_event = bci_events.9019
 	}
 	option = {
@@ -15152,43 +15152,43 @@ bci_events.9020 = {
 	option = {
 		name = bci_dna_106011
 		trigger = { bci_dna_source_trigger = { CHAR = character:106011 } }
-		bci_copy_dna_effect = { CHAR = character:106011 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:106011 }
 		trigger_event = bci_events.9020
 	}
 	option = {
 		name = bci_dna_109500
 		trigger = { bci_dna_source_trigger = { CHAR = character:109500 } }
-		bci_copy_dna_effect = { CHAR = character:109500 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:109500 }
 		trigger_event = bci_events.9020
 	}
 	option = {
 		name = bci_dna_110500
 		trigger = { bci_dna_source_trigger = { CHAR = character:110500 } }
-		bci_copy_dna_effect = { CHAR = character:110500 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:110500 }
 		trigger_event = bci_events.9020
 	}
 	option = {
 		name = bci_dna_japanese_fujiwara_132
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_fujiwara_132 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_fujiwara_132 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_fujiwara_132 }
 		trigger_event = bci_events.9020
 	}
 	option = {
 		name = bci_dna_wolf_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:wolf_1 } }
-		bci_copy_dna_effect = { CHAR = character:wolf_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:wolf_1 }
 		trigger_event = bci_events.9020
 	}
 	option = {
 		name = bci_dna_101519
 		trigger = { bci_dna_source_trigger = { CHAR = character:101519 } }
-		bci_copy_dna_effect = { CHAR = character:101519 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:101519 }
 		trigger_event = bci_events.9020
 	}
 	option = {
 		name = bci_dna_107590
 		trigger = { bci_dna_source_trigger = { CHAR = character:107590 } }
-		bci_copy_dna_effect = { CHAR = character:107590 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:107590 }
 		trigger_event = bci_events.9020
 	}
 	option = {
@@ -15216,43 +15216,43 @@ bci_events.9021 = {
 	option = {
 		name = bci_dna_3046
 		trigger = { bci_dna_source_trigger = { CHAR = character:3046 } }
-		bci_copy_dna_effect = { CHAR = character:3046 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:3046 }
 		trigger_event = bci_events.9021
 	}
 	option = {
 		name = bci_dna_7757
 		trigger = { bci_dna_source_trigger = { CHAR = character:7757 } }
-		bci_copy_dna_effect = { CHAR = character:7757 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:7757 }
 		trigger_event = bci_events.9021
 	}
 	option = {
 		name = bci_dna_102535
 		trigger = { bci_dna_source_trigger = { CHAR = character:102535 } }
-		bci_copy_dna_effect = { CHAR = character:102535 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:102535 }
 		trigger_event = bci_events.9021
 	}
 	option = {
 		name = bci_dna_1182
 		trigger = { bci_dna_source_trigger = { CHAR = character:1182 } }
-		bci_copy_dna_effect = { CHAR = character:1182 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1182 }
 		trigger_event = bci_events.9021
 	}
 	option = {
 		name = bci_dna_161257
 		trigger = { bci_dna_source_trigger = { CHAR = character:161257 } }
-		bci_copy_dna_effect = { CHAR = character:161257 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:161257 }
 		trigger_event = bci_events.9021
 	}
 	option = {
 		name = bci_dna_302783
 		trigger = { bci_dna_source_trigger = { CHAR = character:302783 } }
-		bci_copy_dna_effect = { CHAR = character:302783 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:302783 }
 		trigger_event = bci_events.9021
 	}
 	option = {
 		name = bci_dna_765
 		trigger = { bci_dna_source_trigger = { CHAR = character:765 } }
-		bci_copy_dna_effect = { CHAR = character:765 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:765 }
 		trigger_event = bci_events.9021
 	}
 	option = {
@@ -15280,31 +15280,31 @@ bci_events.9022 = {
 	option = {
 		name = bci_dna_5788
 		trigger = { bci_dna_source_trigger = { CHAR = character:5788 } }
-		bci_copy_dna_effect = { CHAR = character:5788 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:5788 }
 		trigger_event = bci_events.9022
 	}
 	option = {
 		name = bci_dna_han_30000
 		trigger = { bci_dna_source_trigger = { CHAR = character:han_30000 } }
-		bci_copy_dna_effect = { CHAR = character:han_30000 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:han_30000 }
 		trigger_event = bci_events.9022
 	}
 	option = {
 		name = bci_dna_112
 		trigger = { bci_dna_source_trigger = { CHAR = character:112 } }
-		bci_copy_dna_effect = { CHAR = character:112 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:112 }
 		trigger_event = bci_events.9022
 	}
 	option = {
 		name = bci_dna_1316
 		trigger = { bci_dna_source_trigger = { CHAR = character:1316 } }
-		bci_copy_dna_effect = { CHAR = character:1316 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1316 }
 		trigger_event = bci_events.9022
 	}
 	option = {
 		name = bci_dna_20770
 		trigger = { bci_dna_source_trigger = { CHAR = character:20770 } }
-		bci_copy_dna_effect = { CHAR = character:20770 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:20770 }
 		trigger_event = bci_events.9022
 	}
 	option = {
@@ -15332,43 +15332,43 @@ bci_events.9023 = {
 	option = {
 		name = bci_dna_476
 		trigger = { bci_dna_source_trigger = { CHAR = character:476 } }
-		bci_copy_dna_effect = { CHAR = character:476 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:476 }
 		trigger_event = bci_events.9023
 	}
 	option = {
 		name = bci_dna_41552
 		trigger = { bci_dna_source_trigger = { CHAR = character:41552 } }
-		bci_copy_dna_effect = { CHAR = character:41552 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:41552 }
 		trigger_event = bci_events.9023
 	}
 	option = {
 		name = bci_dna_142
 		trigger = { bci_dna_source_trigger = { CHAR = character:142 } }
-		bci_copy_dna_effect = { CHAR = character:142 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:142 }
 		trigger_event = bci_events.9023
 	}
 	option = {
 		name = bci_dna_1140
 		trigger = { bci_dna_source_trigger = { CHAR = character:1140 } }
-		bci_copy_dna_effect = { CHAR = character:1140 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1140 }
 		trigger_event = bci_events.9023
 	}
 	option = {
 		name = bci_dna_146
 		trigger = { bci_dna_source_trigger = { CHAR = character:146 } }
-		bci_copy_dna_effect = { CHAR = character:146 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:146 }
 		trigger_event = bci_events.9023
 	}
 	option = {
 		name = bci_dna_212881
 		trigger = { bci_dna_source_trigger = { CHAR = character:212881 } }
-		bci_copy_dna_effect = { CHAR = character:212881 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:212881 }
 		trigger_event = bci_events.9023
 	}
 	option = {
 		name = bci_dna_additional_karakar_3
 		trigger = { bci_dna_source_trigger = { CHAR = character:additional_karakar_3 } }
-		bci_copy_dna_effect = { CHAR = character:additional_karakar_3 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:additional_karakar_3 }
 		trigger_event = bci_events.9023
 	}
 	option = {
@@ -15396,43 +15396,43 @@ bci_events.9024 = {
 	option = {
 		name = bci_dna_188909
 		trigger = { bci_dna_source_trigger = { CHAR = character:188909 } }
-		bci_copy_dna_effect = { CHAR = character:188909 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:188909 }
 		trigger_event = bci_events.9024
 	}
 	option = {
 		name = bci_dna_215530
 		trigger = { bci_dna_source_trigger = { CHAR = character:215530 } }
-		bci_copy_dna_effect = { CHAR = character:215530 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:215530 }
 		trigger_event = bci_events.9024
 	}
 	option = {
 		name = bci_dna_japanese_taira_kanmu_34
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_taira_kanmu_34 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_taira_kanmu_34 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_taira_kanmu_34 }
 		trigger_event = bci_events.9024
 	}
 	option = {
 		name = bci_dna_200490
 		trigger = { bci_dna_source_trigger = { CHAR = character:200490 } }
-		bci_copy_dna_effect = { CHAR = character:200490 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:200490 }
 		trigger_event = bci_events.9024
 	}
 	option = {
 		name = bci_dna_naiman_guchugud_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:naiman_guchugud_1 } }
-		bci_copy_dna_effect = { CHAR = character:naiman_guchugud_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:naiman_guchugud_1 }
 		trigger_event = bci_events.9024
 	}
 	option = {
 		name = bci_dna_212501
 		trigger = { bci_dna_source_trigger = { CHAR = character:212501 } }
-		bci_copy_dna_effect = { CHAR = character:212501 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:212501 }
 		trigger_event = bci_events.9024
 	}
 	option = {
 		name = bci_dna_japanese_fujiwara_497
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_fujiwara_497 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_fujiwara_497 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_fujiwara_497 }
 		trigger_event = bci_events.9024
 	}
 	option = {
@@ -15460,43 +15460,43 @@ bci_events.9025 = {
 	option = {
 		name = bci_dna_206657
 		trigger = { bci_dna_source_trigger = { CHAR = character:206657 } }
-		bci_copy_dna_effect = { CHAR = character:206657 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:206657 }
 		trigger_event = bci_events.9025
 	}
 	option = {
 		name = bci_dna_japanese_fujiwara_498
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_fujiwara_498 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_fujiwara_498 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_fujiwara_498 }
 		trigger_event = bci_events.9025
 	}
 	option = {
 		name = bci_dna_215508
 		trigger = { bci_dna_source_trigger = { CHAR = character:215508 } }
-		bci_copy_dna_effect = { CHAR = character:215508 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:215508 }
 		trigger_event = bci_events.9025
 	}
 	option = {
 		name = bci_dna_fadlid_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:fadlid_1 } }
-		bci_copy_dna_effect = { CHAR = character:fadlid_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:fadlid_1 }
 		trigger_event = bci_events.9025
 	}
 	option = {
 		name = bci_dna_205966
 		trigger = { bci_dna_source_trigger = { CHAR = character:205966 } }
-		bci_copy_dna_effect = { CHAR = character:205966 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:205966 }
 		trigger_event = bci_events.9025
 	}
 	option = {
 		name = bci_dna_japanese_taira_kanmu_36
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_taira_kanmu_36 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_taira_kanmu_36 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_taira_kanmu_36 }
 		trigger_event = bci_events.9025
 	}
 	option = {
 		name = bci_dna_212600
 		trigger = { bci_dna_source_trigger = { CHAR = character:212600 } }
-		bci_copy_dna_effect = { CHAR = character:212600 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:212600 }
 		trigger_event = bci_events.9025
 	}
 	option = {
@@ -15524,43 +15524,43 @@ bci_events.9026 = {
 	option = {
 		name = bci_dna_225000
 		trigger = { bci_dna_source_trigger = { CHAR = character:225000 } }
-		bci_copy_dna_effect = { CHAR = character:225000 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:225000 }
 		trigger_event = bci_events.9026
 	}
 	option = {
 		name = bci_dna_215504
 		trigger = { bci_dna_source_trigger = { CHAR = character:215504 } }
-		bci_copy_dna_effect = { CHAR = character:215504 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:215504 }
 		trigger_event = bci_events.9026
 	}
 	option = {
 		name = bci_dna_han_12084
 		trigger = { bci_dna_source_trigger = { CHAR = character:han_12084 } }
-		bci_copy_dna_effect = { CHAR = character:han_12084 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:han_12084 }
 		trigger_event = bci_events.9026
 	}
 	option = {
 		name = bci_dna_marinid_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:marinid_1 } }
-		bci_copy_dna_effect = { CHAR = character:marinid_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:marinid_1 }
 		trigger_event = bci_events.9026
 	}
 	option = {
 		name = bci_dna_jurchen_tudan_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:jurchen_tudan_1 } }
-		bci_copy_dna_effect = { CHAR = character:jurchen_tudan_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:jurchen_tudan_1 }
 		trigger_event = bci_events.9026
 	}
 	option = {
 		name = bci_dna_144052
 		trigger = { bci_dna_source_trigger = { CHAR = character:144052 } }
-		bci_copy_dna_effect = { CHAR = character:144052 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:144052 }
 		trigger_event = bci_events.9026
 	}
 	option = {
 		name = bci_dna_232758
 		trigger = { bci_dna_source_trigger = { CHAR = character:232758 } }
-		bci_copy_dna_effect = { CHAR = character:232758 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:232758 }
 		trigger_event = bci_events.9026
 	}
 	option = {
@@ -15588,43 +15588,43 @@ bci_events.9027 = {
 	option = {
 		name = bci_dna_172003
 		trigger = { bci_dna_source_trigger = { CHAR = character:172003 } }
-		bci_copy_dna_effect = { CHAR = character:172003 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:172003 }
 		trigger_event = bci_events.9027
 	}
 	option = {
 		name = bci_dna_34281
 		trigger = { bci_dna_source_trigger = { CHAR = character:34281 } }
-		bci_copy_dna_effect = { CHAR = character:34281 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:34281 }
 		trigger_event = bci_events.9027
 	}
 	option = {
 		name = bci_dna_223650
 		trigger = { bci_dna_source_trigger = { CHAR = character:223650 } }
-		bci_copy_dna_effect = { CHAR = character:223650 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:223650 }
 		trigger_event = bci_events.9027
 	}
 	option = {
 		name = bci_dna_han_12371
 		trigger = { bci_dna_source_trigger = { CHAR = character:han_12371 } }
-		bci_copy_dna_effect = { CHAR = character:han_12371 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:han_12371 }
 		trigger_event = bci_events.9027
 	}
 	option = {
 		name = bci_dna_31384
 		trigger = { bci_dna_source_trigger = { CHAR = character:31384 } }
-		bci_copy_dna_effect = { CHAR = character:31384 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:31384 }
 		trigger_event = bci_events.9027
 	}
 	option = {
 		name = bci_dna_34412
 		trigger = { bci_dna_source_trigger = { CHAR = character:34412 } }
-		bci_copy_dna_effect = { CHAR = character:34412 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:34412 }
 		trigger_event = bci_events.9027
 	}
 	option = {
 		name = bci_dna_34410
 		trigger = { bci_dna_source_trigger = { CHAR = character:34410 } }
-		bci_copy_dna_effect = { CHAR = character:34410 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:34410 }
 		trigger_event = bci_events.9027
 	}
 	option = {
@@ -15652,43 +15652,43 @@ bci_events.9028 = {
 	option = {
 		name = bci_dna_han_12576
 		trigger = { bci_dna_source_trigger = { CHAR = character:han_12576 } }
-		bci_copy_dna_effect = { CHAR = character:han_12576 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:han_12576 }
 		trigger_event = bci_events.9028
 	}
 	option = {
 		name = bci_dna_japanese_fujiwara_511
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_fujiwara_511 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_fujiwara_511 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_fujiwara_511 }
 		trigger_event = bci_events.9028
 	}
 	option = {
 		name = bci_dna_200500
 		trigger = { bci_dna_source_trigger = { CHAR = character:200500 } }
-		bci_copy_dna_effect = { CHAR = character:200500 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:200500 }
 		trigger_event = bci_events.9028
 	}
 	option = {
 		name = bci_dna_223003
 		trigger = { bci_dna_source_trigger = { CHAR = character:223003 } }
-		bci_copy_dna_effect = { CHAR = character:223003 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:223003 }
 		trigger_event = bci_events.9028
 	}
 	option = {
 		name = bci_dna_fadlid_3
 		trigger = { bci_dna_source_trigger = { CHAR = character:fadlid_3 } }
-		bci_copy_dna_effect = { CHAR = character:fadlid_3 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:fadlid_3 }
 		trigger_event = bci_events.9028
 	}
 	option = {
 		name = bci_dna_han_12651
 		trigger = { bci_dna_source_trigger = { CHAR = character:han_12651 } }
-		bci_copy_dna_effect = { CHAR = character:han_12651 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:han_12651 }
 		trigger_event = bci_events.9028
 	}
 	option = {
 		name = bci_dna_japanese_minamoto_seiwa_10
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_minamoto_seiwa_10 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_minamoto_seiwa_10 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_minamoto_seiwa_10 }
 		trigger_event = bci_events.9028
 	}
 	option = {
@@ -15716,43 +15716,43 @@ bci_events.9029 = {
 	option = {
 		name = bci_dna_215501
 		trigger = { bci_dna_source_trigger = { CHAR = character:215501 } }
-		bci_copy_dna_effect = { CHAR = character:215501 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:215501 }
 		trigger_event = bci_events.9029
 	}
 	option = {
 		name = bci_dna_221521
 		trigger = { bci_dna_source_trigger = { CHAR = character:221521 } }
-		bci_copy_dna_effect = { CHAR = character:221521 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:221521 }
 		trigger_event = bci_events.9029
 	}
 	option = {
 		name = bci_dna_223000
 		trigger = { bci_dna_source_trigger = { CHAR = character:223000 } }
-		bci_copy_dna_effect = { CHAR = character:223000 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:223000 }
 		trigger_event = bci_events.9029
 	}
 	option = {
 		name = bci_dna_dabbabid_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:dabbabid_1 } }
-		bci_copy_dna_effect = { CHAR = character:dabbabid_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:dabbabid_1 }
 		trigger_event = bci_events.9029
 	}
 	option = {
 		name = bci_dna_japanese_minamoto_seiwa_365
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_minamoto_seiwa_365 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_minamoto_seiwa_365 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_minamoto_seiwa_365 }
 		trigger_event = bci_events.9029
 	}
 	option = {
 		name = bci_dna_82198
 		trigger = { bci_dna_source_trigger = { CHAR = character:82198 } }
-		bci_copy_dna_effect = { CHAR = character:82198 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:82198 }
 		trigger_event = bci_events.9029
 	}
 	option = {
 		name = bci_dna_34408
 		trigger = { bci_dna_source_trigger = { CHAR = character:34408 } }
-		bci_copy_dna_effect = { CHAR = character:34408 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:34408 }
 		trigger_event = bci_events.9029
 	}
 	option = {
@@ -15780,43 +15780,43 @@ bci_events.9030 = {
 	option = {
 		name = bci_dna_japanese_nakahara_kiso_5
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_nakahara_kiso_5 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_nakahara_kiso_5 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_nakahara_kiso_5 }
 		trigger_event = bci_events.9030
 	}
 	option = {
 		name = bci_dna_begteginid_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:begteginid_1 } }
-		bci_copy_dna_effect = { CHAR = character:begteginid_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:begteginid_1 }
 		trigger_event = bci_events.9030
 	}
 	option = {
 		name = bci_dna_japanese_minamoto_seiwa_207
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_minamoto_seiwa_207 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_minamoto_seiwa_207 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_minamoto_seiwa_207 }
 		trigger_event = bci_events.9030
 	}
 	option = {
 		name = bci_dna_161018
 		trigger = { bci_dna_source_trigger = { CHAR = character:161018 } }
-		bci_copy_dna_effect = { CHAR = character:161018 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:161018 }
 		trigger_event = bci_events.9030
 	}
 	option = {
 		name = bci_dna_214000
 		trigger = { bci_dna_source_trigger = { CHAR = character:214000 } }
-		bci_copy_dna_effect = { CHAR = character:214000 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:214000 }
 		trigger_event = bci_events.9030
 	}
 	option = {
 		name = bci_dna_japanese_fujiwara_500
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_fujiwara_500 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_fujiwara_500 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_fujiwara_500 }
 		trigger_event = bci_events.9030
 	}
 	option = {
 		name = bci_dna_32993
 		trigger = { bci_dna_source_trigger = { CHAR = character:32993 } }
-		bci_copy_dna_effect = { CHAR = character:32993 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:32993 }
 		trigger_event = bci_events.9030
 	}
 	option = {
@@ -15844,43 +15844,43 @@ bci_events.9031 = {
 	option = {
 		name = bci_dna_begteginid_5
 		trigger = { bci_dna_source_trigger = { CHAR = character:begteginid_5 } }
-		bci_copy_dna_effect = { CHAR = character:begteginid_5 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:begteginid_5 }
 		trigger_event = bci_events.9031
 	}
 	option = {
 		name = bci_dna_japanese_minamoto_seiwa_139
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_minamoto_seiwa_139 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_minamoto_seiwa_139 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_minamoto_seiwa_139 }
 		trigger_event = bci_events.9031
 	}
 	option = {
 		name = bci_dna_223522
 		trigger = { bci_dna_source_trigger = { CHAR = character:223522 } }
-		bci_copy_dna_effect = { CHAR = character:223522 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:223522 }
 		trigger_event = bci_events.9031
 	}
 	option = {
 		name = bci_dna_225004
 		trigger = { bci_dna_source_trigger = { CHAR = character:225004 } }
-		bci_copy_dna_effect = { CHAR = character:225004 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:225004 }
 		trigger_event = bci_events.9031
 	}
 	option = {
 		name = bci_dna_466517
 		trigger = { bci_dna_source_trigger = { CHAR = character:466517 } }
-		bci_copy_dna_effect = { CHAR = character:466517 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:466517 }
 		trigger_event = bci_events.9031
 	}
 	option = {
 		name = bci_dna_172004
 		trigger = { bci_dna_source_trigger = { CHAR = character:172004 } }
-		bci_copy_dna_effect = { CHAR = character:172004 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:172004 }
 		trigger_event = bci_events.9031
 	}
 	option = {
 		name = bci_dna_223523
 		trigger = { bci_dna_source_trigger = { CHAR = character:223523 } }
-		bci_copy_dna_effect = { CHAR = character:223523 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:223523 }
 		trigger_event = bci_events.9031
 	}
 	option = {
@@ -15908,43 +15908,43 @@ bci_events.9032 = {
 	option = {
 		name = bci_dna_188142
 		trigger = { bci_dna_source_trigger = { CHAR = character:188142 } }
-		bci_copy_dna_effect = { CHAR = character:188142 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:188142 }
 		trigger_event = bci_events.9032
 	}
 	option = {
 		name = bci_dna_216510
 		trigger = { bci_dna_source_trigger = { CHAR = character:216510 } }
-		bci_copy_dna_effect = { CHAR = character:216510 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:216510 }
 		trigger_event = bci_events.9032
 	}
 	option = {
 		name = bci_dna_mpo_mongol_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:mpo_mongol_1 } }
-		bci_copy_dna_effect = { CHAR = character:mpo_mongol_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:mpo_mongol_1 }
 		trigger_event = bci_events.9032
 	}
 	option = {
 		name = bci_dna_japanese_fujiwara_516
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_fujiwara_516 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_fujiwara_516 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_fujiwara_516 }
 		trigger_event = bci_events.9032
 	}
 	option = {
 		name = bci_dna_naiman_guchugud_3
 		trigger = { bci_dna_source_trigger = { CHAR = character:naiman_guchugud_3 } }
-		bci_copy_dna_effect = { CHAR = character:naiman_guchugud_3 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:naiman_guchugud_3 }
 		trigger_event = bci_events.9032
 	}
 	option = {
 		name = bci_dna_225002
 		trigger = { bci_dna_source_trigger = { CHAR = character:225002 } }
-		bci_copy_dna_effect = { CHAR = character:225002 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:225002 }
 		trigger_event = bci_events.9032
 	}
 	option = {
 		name = bci_dna_226051
 		trigger = { bci_dna_source_trigger = { CHAR = character:226051 } }
-		bci_copy_dna_effect = { CHAR = character:226051 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:226051 }
 		trigger_event = bci_events.9032
 	}
 	option = {
@@ -15972,19 +15972,19 @@ bci_events.9033 = {
 	option = {
 		name = bci_dna_6836
 		trigger = { bci_dna_source_trigger = { CHAR = character:6836 } }
-		bci_copy_dna_effect = { CHAR = character:6836 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:6836 }
 		trigger_event = bci_events.9033
 	}
 	option = {
 		name = bci_dna_japanese_fujiwara_530
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_fujiwara_530 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_fujiwara_530 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_fujiwara_530 }
 		trigger_event = bci_events.9033
 	}
 	option = {
 		name = bci_dna_90107
 		trigger = { bci_dna_source_trigger = { CHAR = character:90107 } }
-		bci_copy_dna_effect = { CHAR = character:90107 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:90107 }
 		trigger_event = bci_events.9033
 	}
 	option = {
@@ -16018,19 +16018,19 @@ bci_events.9034 = {
 	option = {
 		name = bci_dna_41505
 		trigger = { bci_dna_source_trigger = { CHAR = character:41505 } }
-		bci_copy_dna_effect = { CHAR = character:41505 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:41505 }
 		trigger_event = bci_events.9034
 	}
 	option = {
 		name = bci_dna_81831
 		trigger = { bci_dna_source_trigger = { CHAR = character:81831 } }
-		bci_copy_dna_effect = { CHAR = character:81831 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:81831 }
 		trigger_event = bci_events.9034
 	}
 	option = {
 		name = bci_dna_159137
 		trigger = { bci_dna_source_trigger = { CHAR = character:159137 } }
-		bci_copy_dna_effect = { CHAR = character:159137 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:159137 }
 		trigger_event = bci_events.9034
 	}
 	option = {
@@ -16064,19 +16064,19 @@ bci_events.9035 = {
 	option = {
 		name = bci_dna_167830
 		trigger = { bci_dna_source_trigger = { CHAR = character:167830 } }
-		bci_copy_dna_effect = { CHAR = character:167830 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:167830 }
 		trigger_event = bci_events.9035
 	}
 	option = {
 		name = bci_dna_danis0005
 		trigger = { bci_dna_source_trigger = { CHAR = character:danis0005 } }
-		bci_copy_dna_effect = { CHAR = character:danis0005 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:danis0005 }
 		trigger_event = bci_events.9035
 	}
 	option = {
 		name = bci_dna_73927
 		trigger = { bci_dna_source_trigger = { CHAR = character:73927 } }
-		bci_copy_dna_effect = { CHAR = character:73927 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:73927 }
 		trigger_event = bci_events.9035
 	}
 	option = {
@@ -16110,19 +16110,19 @@ bci_events.9036 = {
 	option = {
 		name = bci_dna_javanese_sanjaya_07
 		trigger = { bci_dna_source_trigger = { CHAR = character:javanese_sanjaya_07 } }
-		bci_copy_dna_effect = { CHAR = character:javanese_sanjaya_07 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:javanese_sanjaya_07 }
 		trigger_event = bci_events.9036
 	}
 	option = {
 		name = bci_dna_163112
 		trigger = { bci_dna_source_trigger = { CHAR = character:163112 } }
-		bci_copy_dna_effect = { CHAR = character:163112 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:163112 }
 		trigger_event = bci_events.9036
 	}
 	option = {
 		name = bci_dna_6440
 		trigger = { bci_dna_source_trigger = { CHAR = character:6440 } }
-		bci_copy_dna_effect = { CHAR = character:6440 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:6440 }
 		trigger_event = bci_events.9036
 	}
 	option = {
@@ -16156,19 +16156,19 @@ bci_events.9037 = {
 	option = {
 		name = bci_dna_6877
 		trigger = { bci_dna_source_trigger = { CHAR = character:6877 } }
-		bci_copy_dna_effect = { CHAR = character:6877 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:6877 }
 		trigger_event = bci_events.9037
 	}
 	option = {
 		name = bci_dna_73813
 		trigger = { bci_dna_source_trigger = { CHAR = character:73813 } }
-		bci_copy_dna_effect = { CHAR = character:73813 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:73813 }
 		trigger_event = bci_events.9037
 	}
 	option = {
 		name = bci_dna_73814
 		trigger = { bci_dna_source_trigger = { CHAR = character:73814 } }
-		bci_copy_dna_effect = { CHAR = character:73814 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:73814 }
 		trigger_event = bci_events.9037
 	}
 	option = {
@@ -16202,19 +16202,19 @@ bci_events.9038 = {
 	option = {
 		name = bci_dna_6879
 		trigger = { bci_dna_source_trigger = { CHAR = character:6879 } }
-		bci_copy_dna_effect = { CHAR = character:6879 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:6879 }
 		trigger_event = bci_events.9038
 	}
 	option = {
 		name = bci_dna_30228
 		trigger = { bci_dna_source_trigger = { CHAR = character:30228 } }
-		bci_copy_dna_effect = { CHAR = character:30228 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:30228 }
 		trigger_event = bci_events.9038
 	}
 	option = {
 		name = bci_dna_42019
 		trigger = { bci_dna_source_trigger = { CHAR = character:42019 } }
-		bci_copy_dna_effect = { CHAR = character:42019 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:42019 }
 		trigger_event = bci_events.9038
 	}
 	option = {
@@ -16248,19 +16248,19 @@ bci_events.9039 = {
 	option = {
 		name = bci_dna_168314
 		trigger = { bci_dna_source_trigger = { CHAR = character:168314 } }
-		bci_copy_dna_effect = { CHAR = character:168314 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:168314 }
 		trigger_event = bci_events.9039
 	}
 	option = {
 		name = bci_dna_he_4F55_30_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:he_4F55_30_1 } }
-		bci_copy_dna_effect = { CHAR = character:he_4F55_30_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:he_4F55_30_1 }
 		trigger_event = bci_events.9039
 	}
 	option = {
 		name = bci_dna_1761
 		trigger = { bci_dna_source_trigger = { CHAR = character:1761 } }
-		bci_copy_dna_effect = { CHAR = character:1761 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1761 }
 		trigger_event = bci_events.9039
 	}
 	option = {
@@ -16294,19 +16294,19 @@ bci_events.9040 = {
 	option = {
 		name = bci_dna_6861
 		trigger = { bci_dna_source_trigger = { CHAR = character:6861 } }
-		bci_copy_dna_effect = { CHAR = character:6861 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:6861 }
 		trigger_event = bci_events.9040
 	}
 	option = {
 		name = bci_dna_163164
 		trigger = { bci_dna_source_trigger = { CHAR = character:163164 } }
-		bci_copy_dna_effect = { CHAR = character:163164 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:163164 }
 		trigger_event = bci_events.9040
 	}
 	option = {
 		name = bci_dna_korean_gim_silla_65
 		trigger = { bci_dna_source_trigger = { CHAR = character:korean_gim_silla_65 } }
-		bci_copy_dna_effect = { CHAR = character:korean_gim_silla_65 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:korean_gim_silla_65 }
 		trigger_event = bci_events.9040
 	}
 	option = {
@@ -16340,19 +16340,19 @@ bci_events.9041 = {
 	option = {
 		name = bci_dna_extra_turks_0001
 		trigger = { bci_dna_source_trigger = { CHAR = character:extra_turks_0001 } }
-		bci_copy_dna_effect = { CHAR = character:extra_turks_0001 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:extra_turks_0001 }
 		trigger_event = bci_events.9041
 	}
 	option = {
 		name = bci_dna_90110
 		trigger = { bci_dna_source_trigger = { CHAR = character:90110 } }
-		bci_copy_dna_effect = { CHAR = character:90110 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:90110 }
 		trigger_event = bci_events.9041
 	}
 	option = {
 		name = bci_dna_168336
 		trigger = { bci_dna_source_trigger = { CHAR = character:168336 } }
-		bci_copy_dna_effect = { CHAR = character:168336 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:168336 }
 		trigger_event = bci_events.9041
 	}
 	option = {
@@ -16386,19 +16386,19 @@ bci_events.9042 = {
 	option = {
 		name = bci_dna_34014
 		trigger = { bci_dna_source_trigger = { CHAR = character:34014 } }
-		bci_copy_dna_effect = { CHAR = character:34014 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:34014 }
 		trigger_event = bci_events.9042
 	}
 	option = {
 		name = bci_dna_73857
 		trigger = { bci_dna_source_trigger = { CHAR = character:73857 } }
-		bci_copy_dna_effect = { CHAR = character:73857 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:73857 }
 		trigger_event = bci_events.9042
 	}
 	option = {
 		name = bci_dna_70019
 		trigger = { bci_dna_source_trigger = { CHAR = character:70019 } }
-		bci_copy_dna_effect = { CHAR = character:70019 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:70019 }
 		trigger_event = bci_events.9042
 	}
 	option = {
@@ -16432,13 +16432,13 @@ bci_events.9043 = {
 	option = {
 		name = bci_dna_73754
 		trigger = { bci_dna_source_trigger = { CHAR = character:73754 } }
-		bci_copy_dna_effect = { CHAR = character:73754 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:73754 }
 		trigger_event = bci_events.9043
 	}
 	option = {
 		name = bci_dna_144000
 		trigger = { bci_dna_source_trigger = { CHAR = character:144000 } }
-		bci_copy_dna_effect = { CHAR = character:144000 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:144000 }
 		trigger_event = bci_events.9043
 	}
 	option = {
@@ -16472,19 +16472,19 @@ bci_events.9044 = {
 	option = {
 		name = bci_dna_160295
 		trigger = { bci_dna_source_trigger = { CHAR = character:160295 } }
-		bci_copy_dna_effect = { CHAR = character:160295 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:160295 }
 		trigger_event = bci_events.9044
 	}
 	option = {
 		name = bci_dna_japanese_minamoto_seiwa_5
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_minamoto_seiwa_5 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_minamoto_seiwa_5 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_minamoto_seiwa_5 }
 		trigger_event = bci_events.9044
 	}
 	option = {
 		name = bci_dna_166126
 		trigger = { bci_dna_source_trigger = { CHAR = character:166126 } }
-		bci_copy_dna_effect = { CHAR = character:166126 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:166126 }
 		trigger_event = bci_events.9044
 	}
 	option = {
@@ -16518,19 +16518,19 @@ bci_events.9045 = {
 	option = {
 		name = bci_dna_1732
 		trigger = { bci_dna_source_trigger = { CHAR = character:1732 } }
-		bci_copy_dna_effect = { CHAR = character:1732 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1732 }
 		trigger_event = bci_events.9045
 	}
 	option = {
 		name = bci_dna_34980
 		trigger = { bci_dna_source_trigger = { CHAR = character:34980 } }
-		bci_copy_dna_effect = { CHAR = character:34980 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:34980 }
 		trigger_event = bci_events.9045
 	}
 	option = {
 		name = bci_dna_japanese_minamoto_murakami_11
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_minamoto_murakami_11 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_minamoto_murakami_11 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_minamoto_murakami_11 }
 		trigger_event = bci_events.9045
 	}
 	option = {
@@ -16564,19 +16564,19 @@ bci_events.9046 = {
 	option = {
 		name = bci_dna_han_7308
 		trigger = { bci_dna_source_trigger = { CHAR = character:han_7308 } }
-		bci_copy_dna_effect = { CHAR = character:han_7308 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:han_7308 }
 		trigger_event = bci_events.9046
 	}
 	option = {
 		name = bci_dna_korean_wang_goryeo_13
 		trigger = { bci_dna_source_trigger = { CHAR = character:korean_wang_goryeo_13 } }
-		bci_copy_dna_effect = { CHAR = character:korean_wang_goryeo_13 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:korean_wang_goryeo_13 }
 		trigger_event = bci_events.9046
 	}
 	option = {
 		name = bci_dna_40406
 		trigger = { bci_dna_source_trigger = { CHAR = character:40406 } }
-		bci_copy_dna_effect = { CHAR = character:40406 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:40406 }
 		trigger_event = bci_events.9046
 	}
 	option = {
@@ -16610,19 +16610,19 @@ bci_events.9047 = {
 	option = {
 		name = bci_dna_korean_wang_goryeo_38
 		trigger = { bci_dna_source_trigger = { CHAR = character:korean_wang_goryeo_38 } }
-		bci_copy_dna_effect = { CHAR = character:korean_wang_goryeo_38 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:korean_wang_goryeo_38 }
 		trigger_event = bci_events.9047
 	}
 	option = {
 		name = bci_dna_viet_ly_10
 		trigger = { bci_dna_source_trigger = { CHAR = character:viet_ly_10 } }
-		bci_copy_dna_effect = { CHAR = character:viet_ly_10 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:viet_ly_10 }
 		trigger_event = bci_events.9047
 	}
 	option = {
 		name = bci_dna_124
 		trigger = { bci_dna_source_trigger = { CHAR = character:124 } }
-		bci_copy_dna_effect = { CHAR = character:124 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:124 }
 		trigger_event = bci_events.9047
 	}
 	option = {
@@ -16656,19 +16656,19 @@ bci_events.9048 = {
 	option = {
 		name = bci_dna_83355
 		trigger = { bci_dna_source_trigger = { CHAR = character:83355 } }
-		bci_copy_dna_effect = { CHAR = character:83355 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:83355 }
 		trigger_event = bci_events.9048
 	}
 	option = {
 		name = bci_dna_102505
 		trigger = { bci_dna_source_trigger = { CHAR = character:102505 } }
-		bci_copy_dna_effect = { CHAR = character:102505 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:102505 }
 		trigger_event = bci_events.9048
 	}
 	option = {
 		name = bci_dna_302866
 		trigger = { bci_dna_source_trigger = { CHAR = character:302866 } }
-		bci_copy_dna_effect = { CHAR = character:302866 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:302866 }
 		trigger_event = bci_events.9048
 	}
 	option = {
@@ -16702,19 +16702,19 @@ bci_events.9049 = {
 	option = {
 		name = bci_dna_367
 		trigger = { bci_dna_source_trigger = { CHAR = character:367 } }
-		bci_copy_dna_effect = { CHAR = character:367 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:367 }
 		trigger_event = bci_events.9049
 	}
 	option = {
 		name = bci_dna_418
 		trigger = { bci_dna_source_trigger = { CHAR = character:418 } }
-		bci_copy_dna_effect = { CHAR = character:418 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:418 }
 		trigger_event = bci_events.9049
 	}
 	option = {
 		name = bci_dna_522
 		trigger = { bci_dna_source_trigger = { CHAR = character:522 } }
-		bci_copy_dna_effect = { CHAR = character:522 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:522 }
 		trigger_event = bci_events.9049
 	}
 	option = {
@@ -16748,19 +16748,19 @@ bci_events.9050 = {
 	option = {
 		name = bci_dna_japanese_yamato_45
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_yamato_45 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_yamato_45 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_yamato_45 }
 		trigger_event = bci_events.9050
 	}
 	option = {
 		name = bci_dna_20584
 		trigger = { bci_dna_source_trigger = { CHAR = character:20584 } }
-		bci_copy_dna_effect = { CHAR = character:20584 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:20584 }
 		trigger_event = bci_events.9050
 	}
 	option = {
 		name = bci_dna_japanese_minamoto_murakami_12
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_minamoto_murakami_12 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_minamoto_murakami_12 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_minamoto_murakami_12 }
 		trigger_event = bci_events.9050
 	}
 	option = {
@@ -16794,19 +16794,19 @@ bci_events.9051 = {
 	option = {
 		name = bci_dna_20641
 		trigger = { bci_dna_source_trigger = { CHAR = character:20641 } }
-		bci_copy_dna_effect = { CHAR = character:20641 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:20641 }
 		trigger_event = bci_events.9051
 	}
 	option = {
 		name = bci_dna_106000
 		trigger = { bci_dna_source_trigger = { CHAR = character:106000 } }
-		bci_copy_dna_effect = { CHAR = character:106000 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:106000 }
 		trigger_event = bci_events.9051
 	}
 	option = {
 		name = bci_dna_107500
 		trigger = { bci_dna_source_trigger = { CHAR = character:107500 } }
-		bci_copy_dna_effect = { CHAR = character:107500 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:107500 }
 		trigger_event = bci_events.9051
 	}
 	option = {
@@ -16840,19 +16840,19 @@ bci_events.9052 = {
 	option = {
 		name = bci_dna_tangut_liang_1
 		trigger = { bci_dna_source_trigger = { CHAR = character:tangut_liang_1 } }
-		bci_copy_dna_effect = { CHAR = character:tangut_liang_1 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:tangut_liang_1 }
 		trigger_event = bci_events.9052
 	}
 	option = {
 		name = bci_dna_101517
 		trigger = { bci_dna_source_trigger = { CHAR = character:101517 } }
-		bci_copy_dna_effect = { CHAR = character:101517 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:101517 }
 		trigger_event = bci_events.9052
 	}
 	option = {
 		name = bci_dna_762
 		trigger = { bci_dna_source_trigger = { CHAR = character:762 } }
-		bci_copy_dna_effect = { CHAR = character:762 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:762 }
 		trigger_event = bci_events.9052
 	}
 	option = {
@@ -16886,19 +16886,19 @@ bci_events.9053 = {
 	option = {
 		name = bci_dna_90028
 		trigger = { bci_dna_source_trigger = { CHAR = character:90028 } }
-		bci_copy_dna_effect = { CHAR = character:90028 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:90028 }
 		trigger_event = bci_events.9053
 	}
 	option = {
 		name = bci_dna_303244
 		trigger = { bci_dna_source_trigger = { CHAR = character:303244 } }
-		bci_copy_dna_effect = { CHAR = character:303244 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:303244 }
 		trigger_event = bci_events.9053
 	}
 	option = {
 		name = bci_dna_212892
 		trigger = { bci_dna_source_trigger = { CHAR = character:212892 } }
-		bci_copy_dna_effect = { CHAR = character:212892 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:212892 }
 		trigger_event = bci_events.9053
 	}
 	option = {
@@ -16932,19 +16932,19 @@ bci_events.9054 = {
 	option = {
 		name = bci_dna_1183
 		trigger = { bci_dna_source_trigger = { CHAR = character:1183 } }
-		bci_copy_dna_effect = { CHAR = character:1183 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:1183 }
 		trigger_event = bci_events.9054
 	}
 	option = {
 		name = bci_dna_83357
 		trigger = { bci_dna_source_trigger = { CHAR = character:83357 } }
-		bci_copy_dna_effect = { CHAR = character:83357 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:83357 }
 		trigger_event = bci_events.9054
 	}
 	option = {
 		name = bci_dna_110501
 		trigger = { bci_dna_source_trigger = { CHAR = character:110501 } }
-		bci_copy_dna_effect = { CHAR = character:110501 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:110501 }
 		trigger_event = bci_events.9054
 	}
 	option = {
@@ -16978,19 +16978,19 @@ bci_events.9055 = {
 	option = {
 		name = bci_dna_41702
 		trigger = { bci_dna_source_trigger = { CHAR = character:41702 } }
-		bci_copy_dna_effect = { CHAR = character:41702 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:41702 }
 		trigger_event = bci_events.9055
 	}
 	option = {
 		name = bci_dna_102534
 		trigger = { bci_dna_source_trigger = { CHAR = character:102534 } }
-		bci_copy_dna_effect = { CHAR = character:102534 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:102534 }
 		trigger_event = bci_events.9055
 	}
 	option = {
 		name = bci_dna_214
 		trigger = { bci_dna_source_trigger = { CHAR = character:214 } }
-		bci_copy_dna_effect = { CHAR = character:214 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:214 }
 		trigger_event = bci_events.9055
 	}
 	option = {
@@ -17024,19 +17024,19 @@ bci_events.9056 = {
 	option = {
 		name = bci_dna_japanese_yamato_376
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_yamato_376 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_yamato_376 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_yamato_376 }
 		trigger_event = bci_events.9056
 	}
 	option = {
 		name = bci_dna_988
 		trigger = { bci_dna_source_trigger = { CHAR = character:988 } }
-		bci_copy_dna_effect = { CHAR = character:988 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:988 }
 		trigger_event = bci_events.9056
 	}
 	option = {
 		name = bci_dna_209503
 		trigger = { bci_dna_source_trigger = { CHAR = character:209503 } }
-		bci_copy_dna_effect = { CHAR = character:209503 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:209503 }
 		trigger_event = bci_events.9056
 	}
 	option = {
@@ -17070,19 +17070,19 @@ bci_events.9057 = {
 	option = {
 		name = bci_dna_216515
 		trigger = { bci_dna_source_trigger = { CHAR = character:216515 } }
-		bci_copy_dna_effect = { CHAR = character:216515 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:216515 }
 		trigger_event = bci_events.9057
 	}
 	option = {
 		name = bci_dna_144139
 		trigger = { bci_dna_source_trigger = { CHAR = character:144139 } }
-		bci_copy_dna_effect = { CHAR = character:144139 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:144139 }
 		trigger_event = bci_events.9057
 	}
 	option = {
 		name = bci_dna_145611
 		trigger = { bci_dna_source_trigger = { CHAR = character:145611 } }
-		bci_copy_dna_effect = { CHAR = character:145611 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:145611 }
 		trigger_event = bci_events.9057
 	}
 	option = {
@@ -17116,19 +17116,19 @@ bci_events.9058 = {
 	option = {
 		name = bci_dna_303211
 		trigger = { bci_dna_source_trigger = { CHAR = character:303211 } }
-		bci_copy_dna_effect = { CHAR = character:303211 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:303211 }
 		trigger_event = bci_events.9058
 	}
 	option = {
 		name = bci_dna_han_11957
 		trigger = { bci_dna_source_trigger = { CHAR = character:han_11957 } }
-		bci_copy_dna_effect = { CHAR = character:han_11957 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:han_11957 }
 		trigger_event = bci_events.9058
 	}
 	option = {
 		name = bci_dna_223590
 		trigger = { bci_dna_source_trigger = { CHAR = character:223590 } }
-		bci_copy_dna_effect = { CHAR = character:223590 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:223590 }
 		trigger_event = bci_events.9058
 	}
 	option = {
@@ -17162,19 +17162,19 @@ bci_events.9059 = {
 	option = {
 		name = bci_dna_221520
 		trigger = { bci_dna_source_trigger = { CHAR = character:221520 } }
-		bci_copy_dna_effect = { CHAR = character:221520 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:221520 }
 		trigger_event = bci_events.9059
 	}
 	option = {
 		name = bci_dna_226000
 		trigger = { bci_dna_source_trigger = { CHAR = character:226000 } }
-		bci_copy_dna_effect = { CHAR = character:226000 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:226000 }
 		trigger_event = bci_events.9059
 	}
 	option = {
 		name = bci_dna_japanese_taira_kanmu_65
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_taira_kanmu_65 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_taira_kanmu_65 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_taira_kanmu_65 }
 		trigger_event = bci_events.9059
 	}
 	option = {
@@ -17208,19 +17208,19 @@ bci_events.9060 = {
 	option = {
 		name = bci_dna_155113
 		trigger = { bci_dna_source_trigger = { CHAR = character:155113 } }
-		bci_copy_dna_effect = { CHAR = character:155113 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:155113 }
 		trigger_event = bci_events.9060
 	}
 	option = {
 		name = bci_dna_223743
 		trigger = { bci_dna_source_trigger = { CHAR = character:223743 } }
-		bci_copy_dna_effect = { CHAR = character:223743 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:223743 }
 		trigger_event = bci_events.9060
 	}
 	option = {
 		name = bci_dna_226052
 		trigger = { bci_dna_source_trigger = { CHAR = character:226052 } }
-		bci_copy_dna_effect = { CHAR = character:226052 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:226052 }
 		trigger_event = bci_events.9060
 	}
 	option = {
@@ -17254,19 +17254,19 @@ bci_events.9061 = {
 	option = {
 		name = bci_dna_205570
 		trigger = { bci_dna_source_trigger = { CHAR = character:205570 } }
-		bci_copy_dna_effect = { CHAR = character:205570 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:205570 }
 		trigger_event = bci_events.9061
 	}
 	option = {
 		name = bci_dna_japanese_fujiwara_514
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_fujiwara_514 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_fujiwara_514 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_fujiwara_514 }
 		trigger_event = bci_events.9061
 	}
 	option = {
 		name = bci_dna_144041
 		trigger = { bci_dna_source_trigger = { CHAR = character:144041 } }
-		bci_copy_dna_effect = { CHAR = character:144041 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:144041 }
 		trigger_event = bci_events.9061
 	}
 	option = {
@@ -17300,19 +17300,19 @@ bci_events.9062 = {
 	option = {
 		name = bci_dna_72048
 		trigger = { bci_dna_source_trigger = { CHAR = character:72048 } }
-		bci_copy_dna_effect = { CHAR = character:72048 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:72048 }
 		trigger_event = bci_events.9062
 	}
 	option = {
 		name = bci_dna_215503
 		trigger = { bci_dna_source_trigger = { CHAR = character:215503 } }
-		bci_copy_dna_effect = { CHAR = character:215503 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:215503 }
 		trigger_event = bci_events.9062
 	}
 	option = {
 		name = bci_dna_218800
 		trigger = { bci_dna_source_trigger = { CHAR = character:218800 } }
-		bci_copy_dna_effect = { CHAR = character:218800 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:218800 }
 		trigger_event = bci_events.9062
 	}
 	option = {
@@ -17346,19 +17346,19 @@ bci_events.9063 = {
 	option = {
 		name = bci_dna_204510
 		trigger = { bci_dna_source_trigger = { CHAR = character:204510 } }
-		bci_copy_dna_effect = { CHAR = character:204510 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:204510 }
 		trigger_event = bci_events.9063
 	}
 	option = {
 		name = bci_dna_japanese_taira_kanmu_134
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_taira_kanmu_134 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_taira_kanmu_134 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_taira_kanmu_134 }
 		trigger_event = bci_events.9063
 	}
 	option = {
 		name = bci_dna_144228
 		trigger = { bci_dna_source_trigger = { CHAR = character:144228 } }
-		bci_copy_dna_effect = { CHAR = character:144228 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:144228 }
 		trigger_event = bci_events.9063
 	}
 	option = {
@@ -17392,19 +17392,19 @@ bci_events.9064 = {
 	option = {
 		name = bci_dna_303215
 		trigger = { bci_dna_source_trigger = { CHAR = character:303215 } }
-		bci_copy_dna_effect = { CHAR = character:303215 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:303215 }
 		trigger_event = bci_events.9064
 	}
 	option = {
 		name = bci_dna_naiman_guchugud_2
 		trigger = { bci_dna_source_trigger = { CHAR = character:naiman_guchugud_2 } }
-		bci_copy_dna_effect = { CHAR = character:naiman_guchugud_2 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:naiman_guchugud_2 }
 		trigger_event = bci_events.9064
 	}
 	option = {
 		name = bci_dna_125501
 		trigger = { bci_dna_source_trigger = { CHAR = character:125501 } }
-		bci_copy_dna_effect = { CHAR = character:125501 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:125501 }
 		trigger_event = bci_events.9064
 	}
 	option = {
@@ -17438,13 +17438,13 @@ bci_events.9065 = {
 	option = {
 		name = bci_dna_japanese_minamoto_seiwa_208
 		trigger = { bci_dna_source_trigger = { CHAR = character:japanese_minamoto_seiwa_208 } }
-		bci_copy_dna_effect = { CHAR = character:japanese_minamoto_seiwa_208 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:japanese_minamoto_seiwa_208 }
 		trigger_event = bci_events.9065
 	}
 	option = {
 		name = bci_dna_223541
 		trigger = { bci_dna_source_trigger = { CHAR = character:223541 } }
-		bci_copy_dna_effect = { CHAR = character:223541 }
+		scope:currency_scope = { copy_inheritable_appearance_from = character:223541 }
 		trigger_event = bci_events.9065
 	}
 	option = {
