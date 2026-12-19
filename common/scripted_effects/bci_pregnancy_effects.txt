@@ -39,10 +39,7 @@
 			}
 		}
 		10 = { #The mother dies
-			trigger = {
-				is_immortal = no
-				NOT = { has_character_modifier = bci_long_life }
-			}
+			trigger = { bci_can_die_trigger = yes }
 			show_as_tooltip = {
 				death = {
 					death_reason = death_attempted_treatment

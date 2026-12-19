@@ -179,3 +179,9 @@ bci_dna_source_trigger = {
 	exists = $CHAR$
 	NOT = { scope:currency_scope = $CHAR$ }
 }
+
+# Character can still die of age, harm or childbirth: not immortal and without bci_long_life.
+bci_can_die_trigger = {
+	is_immortal = no
+	NOT = { has_character_modifier = bci_long_life }
+}

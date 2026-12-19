@@ -194,3 +194,9 @@ bci_saint_counties_on_action = {
 		bci_grant_saint_county_effect = { SAINT = catarina_character COUNTY = c_brescia }
 	}
 }
+
+# Vanilla harm_events_pulse (health_on_actions.txt) has no trigger, so one can be declared here
+# without copying the vanilla file (see common/on_action/_on_actions.info, MODDING INFO).
+harm_events_pulse = {
+	trigger = { bci_can_die_trigger = yes }
+}
