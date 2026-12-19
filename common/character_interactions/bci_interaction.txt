@@ -438,104 +438,7 @@ bci_heal = {
 		scope:recipient = {
 			OR = {
 				is_ruler = yes
-				has_trait = drunkard
-				has_trait = hashishiyah
-				has_trait = rakish
-				has_trait = reclusive
-				has_trait = irritable
-				has_trait = flagellant
-				has_trait = profligate
-				has_trait = improvident
-				has_trait = contrite
-				has_trait = comfort_eater
-				has_trait = inappetetic
-				has_trait = depressed_1
-				has_trait = depressed_genetic
-				has_trait = lunatic_1
-				has_trait = lunatic_genetic
-				has_trait = possessed_1
-				has_trait = possessed_genetic
-				has_trait = one_eyed
-				has_trait = clouded_eyes
-				has_trait = faltering_heart
-				has_trait = fragile_bones
-				has_trait = withering_mind
-				has_trait = scarred
-				has_trait = maimed
-				has_trait = one_legged
-				has_trait = disfigured
-				has_trait = eunuch_1
-				has_trait = blind
-				has_trait = sickly
-				has_trait = infirm
-				has_trait = incapable
-				has_trait = leper
-				has_trait = wounded_1
-				has_trait = wounded_2
-				has_trait = wounded_3
-				has_trait = ill
-				has_trait = pneumonic
-				has_trait = gout_ridden
-				has_trait = typhus
-				has_trait = consumption
-				has_trait = measles
-				has_trait = cancer
-				has_trait = great_pox
-				has_trait = smallpox
-				has_trait = bubonic_plague
-				has_trait = lovers_pox
-				has_trait = early_great_pox
-				has_trait = dysentery
-				has_trait = ergotism
-				has_trait = albino
-				has_trait = lisping
-				has_trait = stuttering
-				has_trait = giant
-				has_trait = scaly
-				has_trait = clubfooted
-				has_trait = dwarf
-				has_trait = hunchbacked
-				has_trait = infertile
-				has_trait = impotent
-				has_trait = wheezing
-				has_trait = spindly
-				has_trait = bleeder
-				has_trait = weak
-				has_trait = dull
-				has_trait = beauty_bad_1
-				has_trait = beauty_bad_2
-				has_trait = beauty_bad_3
-				has_trait = intellect_bad_1
-				has_trait = intellect_bad_2
-				has_trait = intellect_bad_3
-				has_trait = physique_bad_1
-				has_trait = physique_bad_2
-				has_trait = physique_bad_3
-				has_trait = inbred
-				has_trait = adulterer
-				has_trait = fornicator
-				has_trait = incestuous
-				has_trait = sodomite
-				has_trait = deviant
-				has_trait = cannibal
-				has_trait = witch
-				has_trait = excommunicated
-				has_trait = murderer
-				has_trait = kinslayer_1
-				has_trait = kinslayer_2
-				has_trait = kinslayer_3
-				has_trait = beardless_eunuch
-				has_character_modifier = rejected_from_marriage_bed_modifier
-				has_character_modifier = dr_seal
-				has_character_modifier = dr_debuff
-				has_character_modifier = stanky_modifier
-				has_character_modifier = confused_modifier
-				has_character_modifier = stress_smelling_of_sweat
-				has_character_modifier = party_baron_murdered_the_joy_of_life_modifier
-				has_character_modifier = totally_lost_modifier
-				has_character_modifier = bad_omen_modifier
-				has_character_modifier = lost_in_lust_modifier
-				has_character_modifier = intrigue_starved_and_deprived_modifier
+				bci_has_bad_trait_trigger = yes
 			}
 		}
 	}
@@ -1663,409 +1566,105 @@ bci_heal = {
 		}
 		else = {
 			scope:recipient = {
-		if = {
-			limit = { scope:drunkard = yes }
-			remove_trait = drunkard
-		}
-		if = {
-			limit = { scope:hashishiyah = yes }
-			remove_trait = hashishiyah
-		}
-		if = {
-			limit = { scope:rakish = yes }
-			remove_trait = rakish
-		}
-		if = {
-			limit = { scope:reclusive = yes }
-			remove_trait = reclusive
-		}
-		if = {
-			limit = { scope:irritable = yes }
-			remove_trait = irritable
-		}
-		if = {
-			limit = { scope:flagellant = yes }
-			remove_trait = flagellant
-		}
-		if = {
-			limit = { scope:profligate = yes }
-			remove_trait = profligate
-		}
-		if = {
-			limit = { scope:improvident = yes }
-			remove_trait = improvident
-		}
-		if = {
-			limit = { scope:contrite = yes }
-			remove_trait = contrite
-		}
-		if = {
-			limit = { scope:comfort_eater = yes }
-			remove_trait = comfort_eater
-		}
-		if = {
-			limit = { scope:inappetetic = yes }
-			remove_trait = inappetetic
-		}
-		if = {
-			limit = { scope:depressed_1 = yes }
-			remove_trait = depressed_1
-		}
-		if = {
-			limit = { scope:depressed_genetic = yes }
-			remove_trait = depressed_genetic
-		}
-		if = {
-			limit = { scope:lunatic_1 = yes }
-			remove_trait = lunatic_1
-		}
-		if = {
-			limit = { scope:lunatic_genetic = yes }
-			remove_trait = lunatic_genetic
-		}
-		if = {
-			limit = { scope:possessed_1 = yes }
-			remove_trait = possessed_1
-		}
-		if = {
-			limit = { scope:possessed_genetic = yes }
-			remove_trait = possessed_genetic
-		}
-		if = {
-			limit = { scope:one_eyed = yes }
-			remove_trait = one_eyed
-		}
-		if = {
-			limit = { scope:clouded_eyes = yes }
-			remove_trait = clouded_eyes
-		}
-		if = {
-			limit = { scope:faltering_heart = yes }
-			remove_trait = faltering_heart
-		}
-		if = {
-			limit = { scope:fragile_bones = yes }
-			remove_trait = fragile_bones
-		}
-		if = {
-			limit = { scope:withering_mind = yes }
-			remove_trait = withering_mind
-		}
-		if = {
-			limit = { scope:scarred = yes }
-			remove_trait = scarred
-		}
-		if = {
-			limit = { scope:maimed = yes }
-			remove_trait = maimed
-		}
-		if = {
-			limit = { scope:one_legged = yes }
-			remove_trait = one_legged
-		}
-		if = {
-			limit = { scope:disfigured = yes }
-			remove_trait = disfigured
-		}
-		if = {
-			limit = { scope:eunuch_1 = yes }
-			remove_trait = eunuch_1
-		}
-		if = {
-			limit = { scope:blind = yes }
-			remove_trait = blind
-		}
-		if = {
-			limit = { scope:sickly = yes }
-			remove_trait = sickly
-		}
-		if = {
-			limit = { scope:infirm = yes }
-			remove_trait = infirm
-		}
-		if = {
-			limit = { scope:incapable = yes }
-			remove_trait = incapable
-		}
-		if = {
-			limit = { scope:leper = yes }
-			remove_trait = leper
-		}
-		if = {
-			limit = { scope:wounded_1 = yes }
-			remove_trait = wounded_1
-		}
-		if = {
-			limit = { scope:wounded_2 = yes }
-			remove_trait = wounded_2
-		}
-		if = {
-			limit = { scope:wounded_3 = yes }
-			remove_trait = wounded_3
-		}
-		if = {
-			limit = { scope:ill = yes }
-			recover_from_disease_effect = { DISEASE = ill }
-		}
-		if = {
-			limit = { scope:pneumonic = yes }
-			recover_from_disease_effect = { DISEASE = pneumonic }
-		}
-		if = {
-			limit = { scope:gout_ridden = yes }
-			recover_from_disease_effect = { DISEASE = gout_ridden }
-		}
-		if = {
-			limit = { scope:typhus = yes }
-			recover_from_disease_effect = { DISEASE = typhus }
-		}
-		if = {
-			limit = { scope:consumption = yes }
-			recover_from_disease_effect = { DISEASE = consumption }
-		}
-		if = {
-			limit = { scope:measles = yes }
-			recover_from_disease_effect = { DISEASE = measles }
-		}
-		if = {
-			limit = { scope:cancer = yes }
-			recover_from_disease_effect = { DISEASE = cancer }
-		}
-		if = {
-			limit = { scope:great_pox = yes }
-			recover_from_disease_effect = { DISEASE = great_pox }
-		}
-		if = {
-			limit = { scope:smallpox = yes }
-			recover_from_disease_effect = { DISEASE = smallpox }
-		}
-		if = {
-			limit = { scope:bubonic_plague = yes }
-			recover_from_disease_effect = { DISEASE = bubonic_plague }
-		}
-		if = {
-			limit = { scope:lovers_pox = yes }
-			recover_from_disease_effect = { DISEASE = lovers_pox }
-		}
-		if = {
-			limit = { scope:early_great_pox = yes }
-			recover_from_disease_effect = { DISEASE = early_great_pox }
-		}
-		if = {
-			limit = { scope:dysentery = yes }
-			recover_from_disease_effect = { DISEASE = dysentery }
-		}
-		if = {
-			limit = { scope:ergotism = yes }
-			recover_from_disease_effect = { DISEASE = ergotism }
-		}
-		if = {
-			limit = { scope:albino = yes }
-			remove_trait = albino
-		}
-		if = {
-			limit = { scope:lisping = yes }
-			remove_trait = lisping
-		}
-		if = {
-			limit = { scope:stuttering = yes }
-			remove_trait = stuttering
-		}
-		if = {
-			limit = { scope:giant = yes }
-			remove_trait = giant
-		}
-		if = {
-			limit = { scope:scaly = yes }
-			remove_trait = scaly
-		}
-		if = {
-			limit = { scope:clubfooted = yes }
-			remove_trait = clubfooted
-		}
-		if = {
-			limit = { scope:dwarf = yes }
-			remove_trait = dwarf
-		}
-		if = {
-			limit = { scope:hunchbacked = yes }
-			remove_trait = hunchbacked
-		}
-		if = {
-			limit = { scope:infertile = yes }
-			remove_trait = infertile
-		}
-		if = {
-			limit = { scope:impotent = yes }
-			remove_trait = impotent
-		}
-		if = {
-			limit = { scope:wheezing = yes }
-			remove_trait = wheezing
-		}
-		if = {
-			limit = { scope:spindly = yes }
-			remove_trait = spindly
-		}
-		if = {
-			limit = { scope:bleeder = yes }
-			remove_trait = bleeder
-		}
-		if = {
-			limit = { scope:weak = yes }
-			remove_trait = weak
-		}
-		if = {
-			limit = { scope:dull = yes }
-			remove_trait = dull
-		}
-		if = {
-			limit = { scope:beauty_bad_1 = yes }
-			remove_trait = beauty_bad_1
-		}
-		if = {
-			limit = { scope:beauty_bad_2 = yes }
-			remove_trait = beauty_bad_2
-		}
-		if = {
-			limit = { scope:beauty_bad_3 = yes }
-			remove_trait = beauty_bad_3
-		}
-		if = {
-			limit = { scope:intellect_bad_1 = yes }
-			remove_trait = intellect_bad_1
-		}
-		if = {
-			limit = { scope:intellect_bad_2 = yes }
-			remove_trait = intellect_bad_2
-		}
-		if = {
-			limit = { scope:intellect_bad_3 = yes }
-			remove_trait = intellect_bad_3
-		}
-		if = {
-			limit = { scope:physique_bad_1 = yes }
-			remove_trait = physique_bad_1
-		}
-		if = {
-			limit = { scope:physique_bad_2 = yes }
-			remove_trait = physique_bad_2
-		}
-		if = {
-			limit = { scope:physique_bad_3 = yes }
-			remove_trait = physique_bad_3
-		}
-		if = {
-			limit = { scope:inbred = yes }
-			remove_trait = inbred
-		}
-		if = {
-			limit = { scope:adulterer = yes }
-			remove_trait = adulterer
-		}
-		if = {
-			limit = { scope:fornicator = yes }
-			remove_trait = fornicator
-		}
-		if = {
-			limit = { scope:incestuous = yes }
-			remove_trait = incestuous
-		}
-		if = {
-			limit = { scope:sodomite = yes }
-			remove_trait = sodomite
-		}
-		if = {
-			limit = { scope:deviant = yes }
-			remove_trait = deviant
-		}
-		if = {
-			limit = { scope:cannibal = yes }
-			remove_trait = cannibal
-		}
-		if = {
-			limit = { scope:witch = yes }
-			remove_trait = witch
-		}
-		if = {
-			limit = { scope:excommunicated = yes }
-			remove_trait = excommunicated
-		}
-		if = {
-			limit = { scope:murderer = yes }
-			remove_trait = murderer
-		}
-		if = {
-			limit = { scope:kinslayer_1 = yes }
-			remove_trait = kinslayer_1
-		}
-		if = {
-			limit = { scope:kinslayer_2 = yes }
-			remove_trait = kinslayer_2
-		}
-		if = {
-			limit = { scope:kinslayer_3 = yes }
-			remove_trait = kinslayer_3
-		}
-		if = {
-			limit = { scope:beardless_eunuch = yes }
-			remove_trait = beardless_eunuch
-		}
-		if = {
-			limit = { scope:rejected_from_marriage_bed_modifier = yes }
-			remove_character_modifier = rejected_from_marriage_bed_modifier
-		}
-		if = {
-			limit = { scope:dr_seal = yes }
-			remove_character_modifier = dr_seal
-		}
-		if = {
-			limit = { scope:dr_debuff = yes }
-			remove_character_modifier = dr_debuff
-		}
-		if = {
-			limit = { scope:stanky_modifier = yes }
-			remove_character_modifier = stanky_modifier
-		}
-		if = {
-			limit = { scope:confused_modifier = yes }
-			remove_character_modifier = confused_modifier
-		}
-		if = {
-			limit = { scope:stress_smelling_of_sweat = yes }
-			remove_character_modifier = stress_smelling_of_sweat
-		}
-		if = {
-			limit = { scope:party_baron_murdered_the_joy_of_life_modifier = yes }
-			remove_character_modifier = party_baron_murdered_the_joy_of_life_modifier
-		}
-		if = {
-			limit = { scope:totally_lost_modifier = yes }
-			remove_character_modifier = totally_lost_modifier
-		}
-		if = {
-			limit = { scope:bad_omen_modifier = yes }
-			remove_character_modifier = bad_omen_modifier
-		}
-		if = {
-			limit = { scope:lost_in_lust_modifier = yes }
-			remove_character_modifier = lost_in_lust_modifier
-		}
-		if = {
-			limit = { scope:intrigue_starved_and_deprived_modifier = yes }
-			remove_character_modifier = intrigue_starved_and_deprived_modifier
-		}
-		}
+				bci_heal_selected_trait_effect = { T = drunkard }
+				bci_heal_selected_trait_effect = { T = hashishiyah }
+				bci_heal_selected_trait_effect = { T = rakish }
+				bci_heal_selected_trait_effect = { T = reclusive }
+				bci_heal_selected_trait_effect = { T = irritable }
+				bci_heal_selected_trait_effect = { T = flagellant }
+				bci_heal_selected_trait_effect = { T = profligate }
+				bci_heal_selected_trait_effect = { T = improvident }
+				bci_heal_selected_trait_effect = { T = contrite }
+				bci_heal_selected_trait_effect = { T = comfort_eater }
+				bci_heal_selected_trait_effect = { T = inappetetic }
+				bci_heal_selected_trait_effect = { T = depressed_1 }
+				bci_heal_selected_trait_effect = { T = depressed_genetic }
+				bci_heal_selected_trait_effect = { T = lunatic_1 }
+				bci_heal_selected_trait_effect = { T = lunatic_genetic }
+				bci_heal_selected_trait_effect = { T = possessed_1 }
+				bci_heal_selected_trait_effect = { T = possessed_genetic }
+				bci_heal_selected_trait_effect = { T = one_eyed }
+				bci_heal_selected_trait_effect = { T = clouded_eyes }
+				bci_heal_selected_trait_effect = { T = faltering_heart }
+				bci_heal_selected_trait_effect = { T = fragile_bones }
+				bci_heal_selected_trait_effect = { T = withering_mind }
+				bci_heal_selected_trait_effect = { T = scarred }
+				bci_heal_selected_trait_effect = { T = maimed }
+				bci_heal_selected_trait_effect = { T = one_legged }
+				bci_heal_selected_trait_effect = { T = disfigured }
+				bci_heal_selected_trait_effect = { T = eunuch_1 }
+				bci_heal_selected_trait_effect = { T = blind }
+				bci_heal_selected_trait_effect = { T = sickly }
+				bci_heal_selected_trait_effect = { T = infirm }
+				bci_heal_selected_trait_effect = { T = incapable }
+				bci_heal_selected_trait_effect = { T = leper }
+				bci_heal_selected_trait_effect = { T = wounded_1 }
+				bci_heal_selected_trait_effect = { T = wounded_2 }
+				bci_heal_selected_trait_effect = { T = wounded_3 }
+				bci_heal_selected_disease_effect = { T = ill }
+				bci_heal_selected_disease_effect = { T = pneumonic }
+				bci_heal_selected_disease_effect = { T = gout_ridden }
+				bci_heal_selected_disease_effect = { T = typhus }
+				bci_heal_selected_disease_effect = { T = consumption }
+				bci_heal_selected_disease_effect = { T = measles }
+				bci_heal_selected_disease_effect = { T = cancer }
+				bci_heal_selected_disease_effect = { T = great_pox }
+				bci_heal_selected_disease_effect = { T = smallpox }
+				bci_heal_selected_disease_effect = { T = bubonic_plague }
+				bci_heal_selected_disease_effect = { T = lovers_pox }
+				bci_heal_selected_disease_effect = { T = early_great_pox }
+				bci_heal_selected_disease_effect = { T = dysentery }
+				bci_heal_selected_disease_effect = { T = ergotism }
+				bci_heal_selected_trait_effect = { T = albino }
+				bci_heal_selected_trait_effect = { T = lisping }
+				bci_heal_selected_trait_effect = { T = stuttering }
+				bci_heal_selected_trait_effect = { T = giant }
+				bci_heal_selected_trait_effect = { T = scaly }
+				bci_heal_selected_trait_effect = { T = clubfooted }
+				bci_heal_selected_trait_effect = { T = dwarf }
+				bci_heal_selected_trait_effect = { T = hunchbacked }
+				bci_heal_selected_trait_effect = { T = infertile }
+				bci_heal_selected_trait_effect = { T = impotent }
+				bci_heal_selected_trait_effect = { T = wheezing }
+				bci_heal_selected_trait_effect = { T = spindly }
+				bci_heal_selected_trait_effect = { T = bleeder }
+				bci_heal_selected_trait_effect = { T = weak }
+				bci_heal_selected_trait_effect = { T = dull }
+				bci_heal_selected_trait_effect = { T = beauty_bad_1 }
+				bci_heal_selected_trait_effect = { T = beauty_bad_2 }
+				bci_heal_selected_trait_effect = { T = beauty_bad_3 }
+				bci_heal_selected_trait_effect = { T = intellect_bad_1 }
+				bci_heal_selected_trait_effect = { T = intellect_bad_2 }
+				bci_heal_selected_trait_effect = { T = intellect_bad_3 }
+				bci_heal_selected_trait_effect = { T = physique_bad_1 }
+				bci_heal_selected_trait_effect = { T = physique_bad_2 }
+				bci_heal_selected_trait_effect = { T = physique_bad_3 }
+				bci_heal_selected_trait_effect = { T = inbred }
+				bci_heal_selected_trait_effect = { T = adulterer }
+				bci_heal_selected_trait_effect = { T = fornicator }
+				bci_heal_selected_trait_effect = { T = incestuous }
+				bci_heal_selected_trait_effect = { T = sodomite }
+				bci_heal_selected_trait_effect = { T = deviant }
+				bci_heal_selected_trait_effect = { T = cannibal }
+				bci_heal_selected_trait_effect = { T = witch }
+				bci_heal_selected_trait_effect = { T = excommunicated }
+				bci_heal_selected_trait_effect = { T = murderer }
+				bci_heal_selected_trait_effect = { T = kinslayer_1 }
+				bci_heal_selected_trait_effect = { T = kinslayer_2 }
+				bci_heal_selected_trait_effect = { T = kinslayer_3 }
+				bci_heal_selected_trait_effect = { T = beardless_eunuch }
+				bci_heal_selected_modifier_effect = { T = rejected_from_marriage_bed_modifier }
+				bci_heal_selected_modifier_effect = { T = dr_seal }
+				bci_heal_selected_modifier_effect = { T = dr_debuff }
+				bci_heal_selected_modifier_effect = { T = stanky_modifier }
+				bci_heal_selected_modifier_effect = { T = confused_modifier }
+				bci_heal_selected_modifier_effect = { T = stress_smelling_of_sweat }
+				bci_heal_selected_modifier_effect = { T = party_baron_murdered_the_joy_of_life_modifier }
+				bci_heal_selected_modifier_effect = { T = totally_lost_modifier }
+				bci_heal_selected_modifier_effect = { T = bad_omen_modifier }
+				bci_heal_selected_modifier_effect = { T = lost_in_lust_modifier }
+				bci_heal_selected_modifier_effect = { T = intrigue_starved_and_deprived_modifier }
+			}
 		}
 	}
 }
-
-
-
-
-
-
-
-
-
-

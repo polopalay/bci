@@ -240,3 +240,23 @@ bci_toggle_trait_effect = {
 		}
 	}
 }
+
+# bci_heal on_send: heal T when its send option (scope:T) is ticked.
+bci_heal_selected_trait_effect = {
+	if = {
+		limit = { scope:$T$ = yes }
+		remove_trait = $T$
+	}
+}
+bci_heal_selected_disease_effect = {
+	if = {
+		limit = { scope:$T$ = yes }
+		recover_from_disease_effect = { DISEASE = $T$ }
+	}
+}
+bci_heal_selected_modifier_effect = {
+	if = {
+		limit = { scope:$T$ = yes }
+		remove_character_modifier = $T$
+	}
+}
