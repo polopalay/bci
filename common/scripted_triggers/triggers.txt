@@ -172,3 +172,10 @@ bci_group_sex_partner_trigger = {
 		is_lowborn = yes
 	}
 }
+
+# DNA menu option: CHAR exists and is not the character being edited.
+# The menu is only reachable when scope:currency_scope passes bci_protected_dna_trigger = no (bci_events.8200).
+bci_dna_source_trigger = {
+	exists = $CHAR$
+	NOT = { scope:currency_scope = $CHAR$ }
+}

@@ -211,3 +211,32 @@ bci_lust_effect = {
 		set_personal_tenet = tenet_natural_primitivism
 	}
 }
+
+# Cheat menu helpers. All act on the character being edited (scope:currency_scope).
+bci_copy_dna_effect = {
+	scope:currency_scope = { copy_inheritable_appearance_from = $CHAR$ }
+}
+
+bci_toggle_nickname_effect = {
+	scope:currency_scope = {
+		if = {
+			limit = { has_nickname = $NICK$ }
+			remove_nickname = yes
+		}
+		else = {
+			give_nickname = $NICK$
+		}
+	}
+}
+
+bci_toggle_trait_effect = {
+	scope:currency_scope = {
+		if = {
+			limit = { has_trait = $TRAIT$ }
+			remove_trait = $TRAIT$
+		}
+		else = {
+			add_trait = $TRAIT$
+		}
+	}
+}
